@@ -1,0 +1,16 @@
+﻿﻿﻿﻿﻿﻿﻿﻿group,n,nirf_ranked,unranked,tsc_mean_ranked,tsc_mean_unranked,perm_p_tsc,rho_tsc_vs_best_nirf_rank,rho_p,eoi_mean_ranked,eoi_mean_unranked
+Technology institutes,67,35,32,51.4,35.7,0.0015,0.47,0.005,29.7,21.7
+Management institutes,19,18,1,47.9,53.8,,0.395,0.1059,33.1,33
+Medical institutes,11,1,10,31.1,32.6,,,,1.5,18.9
+Specialised institutes,14,1,13,48.3,34.1,,,,22.5,21
+Central universities,48,9,39,58,42,0.045,-0.033,0.958,36.2,22.2
+State universities,264,24,240,43.3,30.9,0.0005,0.1,0.6207,19,16.9
+All,423,88,335,48.9,32.9,0.0005,0.281,0.008,27.7,18.2
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,
+"Mean LIBRA score of libraries in NIRF 2025-ranked and unranked institutions; permutation p (2,000 relabellings) where both sides have 5 or more libraries; rho = Spearman of score against best NIRF rank. Context only, not weighted.",,,,,,,,,,

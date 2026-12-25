@@ -1,0 +1,24 @@
+﻿code,parameter head,weight,dimensions (weight),NIRF counterpart
+LRA,Learning Resources and Access,29,"D1 Access and discovery (11), D2 User services (10), D7 Digital services and innovation (8)","TLR: Teaching, Learning and Resources"
+RSV,Research Support and Visibility,21,"D4 Research support (11), D5 Research visibility (10)",RP: Research and Professional Practice
+ILO,Information Literacy and Learning Outcomes,17,"D3 Information literacy (11), D8 Events and reading culture (6)",GO: Graduation Outcomes
+OAI,Outreach and Inclusivity,15,"D6 Outreach and promotion (8), D9 Accessibility and inclusion (7)",OI: Outreach and Inclusivity
+TPS,"Transparency, People and Standards",18,"D10 Transparency and quality assurance (10), D11 Library staff information (8)",PR: Perception (replaced by published evidence; no opinion survey)
+indicator,label,NIRF source,text rule (case-insensitive),share of scored libraries
+N1,"SWAYAM, NPTEL or MOOC support",TLR-OE: Online Education,"(?:librar\w*|e-?resources?|learning resources?|collections?|access|videos?).{0,90}?(?:swayam|nptel|e-?pg ?pathshala|moocs?)\b|\b(?:swayam|nptel|e-?pg ?pathshala|moocs?).{0,50}?(?:videos?|courses? (?:available|through|via)|local chapter|study cent(?:re|er)|e-?content)",0.208
+N2,"Indian Knowledge System, manuscripts or rare books",TLR-MIR: Indian Knowledge System and regional languages,manuscripts? (collection|section|library|unit)|rare (books?|collections?)|palm[- ]leaf|(indian knowledge systems?|\biks\b) (collection|corner|section|books|resources)|indology (collection|section|books),0.165
+N3,Library budget or expenditure published,TLR-FRU: Financial Resources and their Utilisation,library (budget|expenditure|grants?)\b|(total|annual) expenditure on (books|journals|library|e-?resources)|budget (allocation|allotted) (for|to) (the )?library|library fund\b|(e-?books|e-?journals|books) expenditure,0.017
+N4,"Usage statistics published (footfall, circulation, e-resource use)",GO / data transparency: verifiable outcome data,footfall|\bgate[- ]?counts?\b|(usage|circulation|download|visitors?) statistics|usage reports?|e-?resources? usage (statistics|reports?)|number of (visitors|users|books issued) (per|in|during),0.04
+N5,Patent and IPR information service,RP-IPR: IPR and Patents,patents? (search|databases?|information|literature)|\bderwent\b|patentscope|espacenet|questel|orbit intelligence|intellectual property (rights )?(information|resources) (service|centre|center),0.033
+N6,Book bank or textbook support for students in need,OI-ESCS: Economically and Socially Challenged Students,book[- ]bank|text ?book (lending|bank|scheme)|sc/?st book|books? for (economically|socially) (weaker|backward),0.139
+NIRF parameter considered,decision and reason,,,
+PR Perception survey,"Opinion surveys reward reputation and size, not service; LIBRA uses only published evidence. The LibQUAL+ style survey stays separate and unranked.",,,
+"SS Student strength, FSR Faculty-student ratio, FQE Faculty qualification","These measure the institution, not its library.",,,
+FRU Expenditure per student,Not published in the same way by every library; disclosure of a library budget is reported instead (N3).,,,
+"PU, QP Publications and citations","These measure faculty output. LIBRA keeps the library role: repository, researcher profiles and research metrics support (D4, D5).",,,
+PSDGs SDG publications,"Tested as a text rule; most matches were institution menus or publication titles, so it was not adopted.",,,
+NIRF or NAAC data reporting by the library,"Tested as a text rule; most matches were institution-wide NAAC menus, so it was not adopted.",,,
+"GUE, GPHD Examination and PhD outcomes",Institution outcomes; the library part (Shodhganga thesis support) is already check RS6.,,,
+PCS Facilities for physically challenged students,Already measured by check X1 (accessibility and assistive technology).,,,
+"RD, WD Region and women diversity",Student body measures; not a library service.,,,
+Source,https://www.nirfindia.org/Home/Parameter (checked 2026-12-24),,,

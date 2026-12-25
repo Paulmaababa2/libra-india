@@ -1,0 +1,398 @@
+{
+ "version": "4.0.2",
+ "release": "4.0.2",
+ "captured": "2026-12-23",
+ "built": "2026-12-24T21:54:20Z",
+ "zip": {
+  "file": "LIBRA_India_v4.0.2_all_files.zip",
+  "bytes": 4853758,
+  "sha256": "ce53ebc01b0ccf5ae404e808aa474520d6411264543811efa5cb849f9040d73d"
+ },
+ "corrections": 121,
+ "files": [
+  {
+   "file": "LIBRA_India_2026.xlsx",
+   "format": "Excel",
+   "title": "Complete workbook",
+   "desc": "All tables in one workbook (29 sheets), with filters, frozen headers and a self-check sheet with live formulas",
+   "bytes": 2228922,
+   "sha256": "ab6012623b386e53e19596539ff7e0e3731b267f2929d1406cfcb3cabfd5ee1c"
+  },
+  {
+   "file": "LIBRA_India_Findings_and_Data_Report.docx",
+   "format": "Word",
+   "title": "Findings and data report",
+   "desc": "Principal findings with the tables needed to check them, peer-group leaders, state summary, corrections and limitations",
+   "bytes": 69207,
+   "sha256": "1044b90856635df4a22cc184cf3d0ac4750e1b49566b69bd34cf329faff14cee"
+  },
+  {
+   "file": "LIBRA_India_method_and_coverage.docx",
+   "format": "Word",
+   "title": "Method and coverage note",
+   "desc": "Purpose, coverage, criteria, procedure, validation, Berlin Principles, map, limitations, audit and findings",
+   "bytes": 66275,
+   "sha256": "bbb45ec5512c4c03c8351b49c8da6257194ee70f64b09a7e0da95c5cb9cbe0dd"
+  },
+  {
+   "file": "data_dictionary.csv",
+   "format": "CSV",
+   "title": "Data dictionary",
+   "desc": "Meaning of every column in the main tables",
+   "bytes": 2210,
+   "sha256": "64f90a48cd13b7a7b6909b2e23c8278e3e0e4b579b3cdcc84d5dc3dd864472ef"
+  },
+  {
+   "file": "libraries_scores.csv",
+   "format": "CSV",
+   "title": "Libraries and scores",
+   "desc": "423 scored libraries: place in peer group, score, band, 11 dimension scores (D11 library staff included), page address, capture time, map position, stated holdings",
+   "bytes": 174622,
+   "sha256": "7355aeb439544d742463a13e176cd70274a4c2fa0fdeedfccac5e379ec5a7efe"
+  },
+  {
+   "file": "evidence_marks.csv",
+   "format": "CSV",
+   "title": "Evidence marks",
+   "desc": "Every check for every library (1 found, 0 not found, N/A not applicable) with the matching excerpt",
+   "bytes": 3990983,
+   "sha256": "d9fe6185cf9d603d9dd963211b7c2a65251cf9df3940bcbb3b604d07ce9d9dbe"
+  },
+  {
+   "file": "user_feedback.csv",
+   "format": "CSV",
+   "title": "User-feedback signals",
+   "desc": "Context layer, not weighted: feedback channel (U6), library testimonials, suggestion service, survey results and external-rating status for the 423 scored libraries",
+   "bytes": 99046,
+   "sha256": "ad798ecf0ecc5e15557d13b8d911c1d76c450d8b7f5d7c9c44fb74824ff309df"
+  },
+  {
+   "file": "register.csv",
+   "format": "CSV",
+   "title": "Register of 747 institutions",
+   "desc": "All listed government institutions with status, score where scored, website, library page and map position",
+   "bytes": 408353,
+   "sha256": "d7c17c9d572ddeec4c0cdbfedc0784490695fb3ca3cdefa3fc90480e81cb1f4a"
+  },
+  {
+   "file": "framework_criteria.csv",
+   "format": "CSV",
+   "title": "Framework criteria",
+   "desc": "Every check with Hindi label, weight, standard basis and the text pattern used",
+   "bytes": 33312,
+   "sha256": "172acc92d2e18240253fabaa4b4c0cba2ac94d7507f9199a4cc327f15f69b2a1"
+  },
+  {
+   "file": "findings.csv",
+   "format": "CSV",
+   "title": "Findings",
+   "desc": "Each finding as measure, value, denominator, method and how to reproduce it",
+   "bytes": 16760,
+   "sha256": "70d37441a3f3c8fe0c3d20dcbbd1af95748b5728c39e5f3d120b1941c6f8705e"
+  },
+  {
+   "file": "peer_groups.csv",
+   "format": "CSV",
+   "title": "Peer-group summary",
+   "desc": "Listed, scored, mean, median and highest score by peer group",
+   "bytes": 421,
+   "sha256": "84d8be7d0f7053ec04219ecab8c1e634574164379637ccc713d8d36b67a8ddf9"
+  },
+  {
+   "file": "states.csv",
+   "format": "CSV",
+   "title": "State summary",
+   "desc": "States with ten or more scored libraries",
+   "bytes": 561,
+   "sha256": "835f7c71cc76a441ffb74ab3b3f9d6348c705395b5f1a748647df9e6dd6b3f26"
+  },
+  {
+   "file": "item_statistics.csv",
+   "format": "CSV",
+   "title": "Item statistics",
+   "desc": "Prevalence and corrected item-total correlation for the 61 core checks, by peer group",
+   "bytes": 5504,
+   "sha256": "a9a8143b4f391deb8b52064ed6371128407af103a8445ee36062e25864600b52"
+  },
+  {
+   "file": "validation.csv",
+   "format": "CSV",
+   "title": "Validation",
+   "desc": "Coverage, reliability, hand audit and NIRF criterion checks",
+   "bytes": 2839,
+   "sha256": "53c567c829556a1b77c3bdd7a9a6a0a09dbed0edd1b4c198f5133a13e9bd9c6e"
+  },
+  {
+   "file": "berlin_principles.csv",
+   "format": "CSV",
+   "title": "Berlin Principles self-assessment",
+   "desc": "The 16 principles with status and how each is met",
+   "bytes": 2800,
+   "sha256": "6b1817098af5b64037b99eb40bfcc3b06c7fa5b8c999c8ad2e175176ef708a46"
+  },
+  {
+   "file": "data_corrections.csv",
+   "format": "CSV",
+   "title": "Corrections log",
+   "desc": "121 corrections (versions 3.1 to 4.0.1) with before, after and reason",
+   "bytes": 30864,
+   "sha256": "574deecd7739ce5c5d3fdacf942280b8bd240a3dfbb079fd0cb31ffc393f072e"
+  },
+  {
+   "file": "recheck_register.csv",
+   "format": "CSV",
+   "title": "Re-check register",
+   "desc": "171 institutions whose websites did not answer at first capture, with both check times, result, website used and its source",
+   "bytes": 37019,
+   "sha256": "2c095832ada9a285619d25423774d5782528649496f1198e41fbfec1d20949b8"
+  },
+  {
+   "file": "score_changes_v34.csv",
+   "format": "CSV",
+   "title": "Score changes in release 3.4",
+   "desc": "Every library whose score changed when linked library pages were read, with old and new score, place and the checks added",
+   "bytes": 48697,
+   "sha256": "d6d9c9117a4de607cd69b26e94b8266e1a869faa9a91e6c3e8b9ee9801c08988"
+  },
+  {
+   "file": "score_changes_v35.csv",
+   "format": "CSV",
+   "title": "Score changes in release 3.5",
+   "desc": "Every library with its 3.4 and 3.5 score, place and band and the checks newly evidenced in the 3.5 re-read (blank 3.4 values: library added in 3.5)",
+   "bytes": 48737,
+   "sha256": "f0b0c7ff370e90bd7f613abf84264748e683e58728e5ba1802bb216038ac8705"
+  },
+  {
+   "file": "library_audit_v35.csv",
+   "format": "CSV",
+   "title": "Library-by-library audit 3.5",
+   "desc": "For every scored library: pages read in 3.4 and 3.5, library home, portal and rendered pages, audit notes, M9 and M10, and score, band and place before and after",
+   "bytes": 107286,
+   "sha256": "c8f99345cfc15a6a5e0f0d3e5778c1e8b3a2ccc87d44682ac0a0f6243a88443b"
+  },
+  {
+   "file": "new_marks_evidence_v35.csv",
+   "format": "CSV",
+   "title": "New evidence 3.5",
+   "desc": "Every mark newly found in release 3.5 with the page address and the matching excerpt",
+   "bytes": 159228,
+   "sha256": "3c3d2c659181cb8de7e6f8e7dfe8d038918d56f4a86a518bbd54d9ef2234282d"
+  },
+  {
+   "file": "association_hosts.csv",
+   "format": "CSV",
+   "title": "ILA and CALIBER hosts",
+   "desc": "Institutions recorded as hosts of the ILA annual conference or the INFLIBNET CALIBER convention, 2016 to 2027, with the source document",
+   "bytes": 1694,
+   "sha256": "a2e540b51b5c82a4e771af3d9abbcf05e6c104dc2fbc326b58563ff92024454f"
+  },
+  {
+   "file": "pages_read.csv",
+   "format": "CSV",
+   "title": "Pages read",
+   "desc": "Every library page read for each scored library (main page and up to 12 linked library pages)",
+   "bytes": 335823,
+   "sha256": "48418ea8d5ab1b17e90961fc907041f4df16e9f88f4fc5dd3d9912ef4c764af5"
+  },
+  {
+   "file": "parameter_heads_and_improvement_plan.csv",
+   "format": "CSV",
+   "title": "Parameter heads and improvement plan",
+   "desc": "Five NIRF-style parameter heads for every library (regrouped dimensions, weights unchanged) and every unmet check with the marks it would add",
+   "bytes": 1004293,
+   "sha256": "1ac372a1b06a8f6cc584ba8d3c6c3faa08221bee6d9a5e35d4b75da6f6301e7d"
+  },
+  {
+   "file": "nirf_linked_indicators.csv",
+   "format": "CSV",
+   "title": "NIRF-linked indicators",
+   "desc": "Six indicators taken from NIRF sub-parameters, read on the same pages for every library, with the matching excerpt; reported, not weighted",
+   "bytes": 114317,
+   "sha256": "e813efdc3dfa1d088314edd5307fb5d3c93aaf6ffe40064e29832ec070bc3954"
+  },
+  {
+   "file": "nirf_mapping.csv",
+   "format": "CSV",
+   "title": "NIRF mapping",
+   "desc": "How NIRF parameters were mapped, which were adopted, which were not and why",
+   "bytes": 4066,
+   "sha256": "025017d0255cb1c542b89f812b0074484af0cf55437a5e543e67993e4290df44"
+  },
+  {
+   "file": "social_engagement.csv",
+   "format": "CSV",
+   "title": "Social media accounts",
+   "desc": "Every social media link on the pages read, classed as library or institution account, with YouTube and X figures where readable without login (24 Dec 2026)",
+   "bytes": 236694,
+   "sha256": "640b8e1cb6a9e1568213fcadeca650067932c0199fad066c2df3de8c937e16af"
+  },
+  {
+   "file": "engagement_index.csv",
+   "format": "CSV",
+   "title": "Engagement and Outreach Index",
+   "desc": "EOI (0 to 100) for every library with its eight components, peer-group place, LIBRA score and NIRF 2025 ranks; shown beside the score, not weighted",
+   "bytes": 51811,
+   "sha256": "dd4d289a2334c7303789f61e5fb763684e12d68f02b1a1159485f610c22a7994"
+  },
+  {
+   "file": "nirf_context.csv",
+   "format": "CSV",
+   "title": "NIRF context",
+   "desc": "Mean LIBRA score of libraries in NIRF-ranked and unranked institutions by peer group, with permutation p and Spearman rho; context only",
+   "bytes": 2540,
+   "sha256": "b14a7d036f8c01ee50811a1d050cc92370ced2bf968b77ba9ce2bfb54d604bf4"
+  },
+  {
+   "file": "self_check_template.csv",
+   "format": "CSV",
+   "title": "Self-check template",
+   "desc": "Academic library checklist; enter 1 where the service is shown (formulas work when opened in a spreadsheet)",
+   "bytes": 15291,
+   "sha256": "aac5999c13aaa6ae0b4b7fd6f258f974f7bfca5768655b06c8c1d483b43a2acd"
+  },
+  {
+   "file": "libra_full_data.json",
+   "format": "JSON",
+   "title": "Complete portal data",
+   "desc": "Everything the portal shows, in one machine-readable file",
+   "bytes": 3659393,
+   "sha256": "8cb3e88758107e838f64fcf04d013ea26bdbd6249a8484f255d9bc1ffbd19e52"
+  },
+  {
+   "file": "libra_register_points.geojson",
+   "format": "GeoJSON",
+   "title": "Map positions",
+   "desc": "747 institutions as points (WGS 84) with status, score and position source",
+   "bytes": 335506,
+   "sha256": "3fcb440f004b72805ae93ff02cf47be184b333fef4964d1216e18d1cc75dc4d5"
+  },
+  {
+   "file": "LIBRA_India_method_and_coverage.md",
+   "format": "Markdown",
+   "title": "Method note (plain text)",
+   "desc": "The method and coverage note as plain Markdown",
+   "bytes": 61994,
+   "sha256": "dc15f806888f5fc9b13e435a2a1518f2742e857a82d28982ec988c562e7bdc12"
+  },
+  {
+   "file": "compute_findings.py",
+   "format": "Python",
+   "title": "Findings computation script",
+   "desc": "Recomputes every finding from the JSON file with a fixed random seed (2026); run: python3 compute_findings.py",
+   "bytes": 5822,
+   "sha256": "8affde98966406eb9dba3d083e8bc3687c0775dfead87c55fc95df3a7ac32d2b"
+  },
+  {
+   "file": "libraries_technology.csv",
+   "format": "CSV",
+   "title": "Technology institutes: libraries",
+   "desc": "67 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 36614,
+   "sha256": "2a680a055f64fb9d03898a92aef663d33509683059ab0859fb6f7126a3fb6818"
+  },
+  {
+   "file": "libraries_management.csv",
+   "format": "CSV",
+   "title": "Management institutes: libraries",
+   "desc": "19 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 13014,
+   "sha256": "94e9d85b1294669ee992fa437a0e3e34bd494cdf6fa39a1ad7d888feba404b5e"
+  },
+  {
+   "file": "libraries_medical.csv",
+   "format": "CSV",
+   "title": "Medical institutes: libraries",
+   "desc": "11 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 9063,
+   "sha256": "582c801f24b3bd16c621635aad7482d6f2d5aaf36c591778e85ff730c385f4cd"
+  },
+  {
+   "file": "libraries_specialised.csv",
+   "format": "CSV",
+   "title": "Specialised institutes: libraries",
+   "desc": "14 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 10619,
+   "sha256": "619b0a79d5b71e92a56b6e5f523997d6b729347159872b1c83229209b21b8ae6"
+  },
+  {
+   "file": "libraries_central_universities.csv",
+   "format": "CSV",
+   "title": "Central universities: libraries",
+   "desc": "48 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 26455,
+   "sha256": "7570f7f592d46424463256db298eeb1a918fa450fafeaec92c78fe360d3fde3d"
+  },
+  {
+   "file": "libraries_state_universities.csv",
+   "format": "CSV",
+   "title": "State universities: libraries",
+   "desc": "264 libraries of this peer group in order of place, with score, dimensions, parameter heads, NIRF-linked indicators, EOI, NIRF 2025 context and all 67 checks",
+   "bytes": 131188,
+   "sha256": "c69598fb94f43a47e0b67dbd23190352a9040a841989bfb713550701d4066a09"
+  },
+  {
+   "file": "libraries_by_peer_group.xlsx",
+   "format": "Excel",
+   "title": "Libraries by peer group (workbook)",
+   "desc": "One sheet per peer group with the same columns as the peer-group CSV files, filters and frozen headers",
+   "bytes": 194131,
+   "sha256": "7e5125757309f4cdaec4d0a6f53e68b5c91bda51eb2e5f21cb94007d923d9150"
+  },
+  {
+   "file": "checks_long.csv",
+   "format": "CSV",
+   "title": "All checks, long format",
+   "desc": "One row per library and check (423 x 69 rows) with the matching excerpt; for pivot tables, R or Python",
+   "bytes": 4861681,
+   "sha256": "fd60115cd8f90b7de3a8fc362921c7c38b0a6b90e4e24b680799cb312bce3815"
+  },
+  {
+   "file": "score_changes_v39.csv",
+   "format": "CSV",
+   "title": "Score changes in release 3.9",
+   "desc": "Score, place and band of every library in releases 3.8 and 3.9, with the checks newly evidenced",
+   "bytes": 48962,
+   "sha256": "351daa664eae915ee4b3a100338cfaf4b44696217381ad1995bd454395cff454"
+  },
+  {
+   "file": "new_marks_evidence_v39.csv",
+   "format": "CSV",
+   "title": "New marks in release 3.9",
+   "desc": "Each check newly credited in release 3.9 with the page and the text that supports it",
+   "bytes": 54570,
+   "sha256": "22bd3dfb978b6ab51849c0577d44427cc09d9514e576889d034b44d6163ff721"
+  },
+  {
+   "file": "score_changes_v40.csv",
+   "format": "CSV",
+   "title": "Score changes in release 4.0",
+   "desc": "Score, place and band of every library in releases 3.9 and 4.0, with the checks newly evidenced",
+   "bytes": 48132,
+   "sha256": "5999b3ee3e6a7f1214996d613dbde09e494f619e62423878a7db7ab695545323"
+  },
+  {
+   "file": "new_marks_evidence_v40.csv",
+   "format": "CSV",
+   "title": "New marks in release 4.0",
+   "desc": "Each check newly credited in release 4.0 with the page or library document and the text that supports it",
+   "bytes": 9572,
+   "sha256": "3cfb9f6d3142ef1fea0a0880b3425e7f46fb779dfafc66a87b14f8f762e4f250"
+  },
+  {
+   "file": "global_benchmark_v40.csv",
+   "format": "CSV",
+   "title": "Global reference benchmark",
+   "desc": "Checks seen at five reference research libraries outside India (MIT, Cambridge, Toronto, UCLA, HKU), the global must-haves (met by at least 4 of 5) and the share of Indian libraries meeting each check",
+   "bytes": 13759,
+   "sha256": "67e3170491ea3943e7badc67f00be80ab6fb178140dfc36d11b37b1b584955ce"
+  },
+  {
+   "file": "README.txt",
+   "format": "Text",
+   "title": "Read me",
+   "desc": "What each file holds and how to verify checksums",
+   "bytes": 11001,
+   "sha256": "3dabd317371c7a43ccb09f767445c44b4633bab87d5bcbed932955d96164cd8c"
+  }
+ ]
+}

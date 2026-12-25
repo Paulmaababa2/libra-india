@@ -1,0 +1,60 @@
+﻿Measure,Value
+Government institutions listed,747
+Libraries scored,423
+Technology institutes scored (of 87 listed),67
+Management institutes scored (of 22 listed),19
+Medical institutes scored (of 27 listed),11
+Specialised institutes scored (of 31 listed),14
+Central universities scored (of 57 listed),48
+State universities scored (of 523 listed),264
+Core items,61
+Core dimensions,11
+"KR-20, 61 core items (academic libraries)",0.93
+"Cronbach alpha, 11 core dimensions (academic libraries)",0.891
+Bands: Exemplary / Strong / Developing / Emerging,11 / 45 / 74 / 293
+Library pages stating holdings,179
+Libraries read on more than one page,243
+Library pages read in total,2197
+Libraries added in release 3.5,18
+Libraries showing conferences or seminars (M9),21
+Libraries showing professional association engagement (M10),19
+Release 3.9: further linked service pages read,330
+Libraries showing user interaction and engagement (E1),20
+"Libraries showing a virtual tour, makerspace or learning commons (I6)",9
+Release 4.0: library documents (PDF) read,44
+Release 4.0: libraries with a library document read,36
+"Release 4.0: linked documents with no text layer (scanned, not read)",25
+Hand audit: libraries,13
+Hand audit: item agreement,0.898
+Hand audit: Spearman rho,0.857
+Hand audit: mean absolute difference (v3 stricter than v2 audit),7.9
+NIRF 2025 list,n / measure / rho / permutation p
+Overall,42 / TSC / 0.222 / 0.157
+Overall,42 / CSI / 0.248 / 0.114
+Overall,42 / TMI / 0.159 / 0.325
+Engineering,42 / TSC / 0.473 / 0.002
+Engineering,42 / CSI / 0.476 / 0.002
+Engineering,42 / TMI / 0.353 / 0.025
+Management,33 / TSC / 0.237 / 0.194
+Management,33 / CSI / 0.227 / 0.194
+Management,33 / TMI / 0.262 / 0.145
+University,31 / TSC / 0.023 / 0.895
+University,31 / CSI / 0.057 / 0.766
+University,31 / TMI / -0.078 / 0.672
+Coverage status,Institutions
+Scored,423
+No library page found from the homepage,138
+Website not reachable on repeated checks (23 Dec 2026),109
+Only the institution homepage was reachable,5
+Library site refuses access from outside India (checked 24 Dec 2026),4
+Page found was not about the library,19
+No website in the official list,31
+Website not reachable (checked 24 Dec 2026),1
+"Library page too short to judge (under 1,500 characters)",4
+"Verification pending: corrected website found, library not yet assessed",3
+Website refuses automated access (checked 24 Dec 2026),1
+"Duplicate listing: former name of IIEST Shibpur (in0729), still listed by UGC",1
+"Listed by UGC, now the Faculty of Dental Sciences of KGMU (in0299)",1
+"Page found was a departmental library, not the central library",1
+"Verification pending: added in the 4.0.1 audit, library not yet assessed",4
+"Verification pending: added in the coverage check (24 Dec 2026), library not yet assessed",2
