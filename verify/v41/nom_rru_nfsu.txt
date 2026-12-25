@@ -1,0 +1,5 @@
+[]
+[('23.2096108', '72.6627214', 'National Forensic Sciences University, NH147, Sector 9, Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat,')]
+[]
+[('23.1534381', '72.8737729', 'SubCentre, Lavad, Dehgam -Kapadvanj Road, Labdhi society, Dahegam, Dehgam Taluka, Gandhinagar, Gujarat, 382305')]
+[('23.2232877', '72.6492267', 'Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, India')]

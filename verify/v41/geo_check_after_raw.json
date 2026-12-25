@@ -1,0 +1,93 @@
+{
+ "missing": [],
+ "outside": [
+  [
+   "in0041",
+   "Pondicherry University",
+   "Puducherry",
+   [
+    "Tamil Nadu"
+   ],
+   11.9251,
+   79.5514,
+   "PIN 605014 (GeoNames postal codes)"
+  ],
+  [
+   "in0043",
+   "Rajiv Gandhi University",
+   "Arunachal Pradesh",
+   [
+    "Arunanchal Pradesh"
+   ],
+   27.1763,
+   93.7551,
+   "PIN 791112 (GeoNames postal codes)"
+  ],
+  [
+   "in0048",
+   "Sindhu Central University",
+   "Ladakh",
+   [
+    "Jammu & Kashmir"
+   ],
+   34.3669,
+   75.5907,
+   "PIN 194101 (GeoNames postal codes)"
+  ],
+  [
+   "in0074",
+   "Arunachal Pradesh University",
+   "Arunachal Pradesh",
+   [
+    "Arunanchal Pradesh"
+   ],
+   27.9463,
+   95.1843,
+   "PIN 791102 (GeoNames postal codes)"
+  ],
+  [
+   "in0424",
+   "Puducherry Technological University",
+   "Puducherry",
+   [
+    "Tamil Nadu"
+   ],
+   11.9251,
+   79.5514,
+   "PIN 605014 (GeoNames postal codes)"
+  ],
+  [
+   "in0544",
+   "University of Ladakh",
+   "Ladakh",
+   [
+    "Jammu & Kashmir"
+   ],
+   34.3669,
+   75.5907,
+   "PIN 194101 (GeoNames postal codes)"
+  ],
+  [
+   "in0690",
+   "National Institute of Technology, Arunachal Pradesh",
+   "Arunachal Pradesh",
+   [
+    "Arunanchal Pradesh"
+   ],
+   27.0418,
+   93.464,
+   "OpenStreetMap: National Institute of Technology, Arunachal P"
+  ],
+  [
+   "in0704",
+   "National Institute of Technology, Puducherry",
+   "Puducherry",
+   [
+    "Tamil Nadu"
+   ],
+   10.9902,
+   79.8444,
+   "OpenStreetMap: National Institute of Technology Puducherry ,"
+  ]
+ ]
+}

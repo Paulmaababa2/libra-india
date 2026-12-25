@@ -1,0 +1,70 @@
+﻿dimension,check,label,MIT Libraries,Cambridge University Libraries,University of Toronto Libraries,UCLA Library,HKU Libraries,reference_count,global_must_have,not_applicable_reason,share_of_indian_libraries,MIT Libraries page,Cambridge University Libraries page,University of Toronto Libraries page,UCLA Library page,HKU Libraries page
+D1,A1,Online catalogue (OPAC),1,1,0,1,1,4,1,,0.714,https://libguides.mit.edu/accessibility,https://www.libraries.cam.ac.uk/,,https://www.library.ucla.edu/help/services-resources/equipment-lending/,https://www.lib.hku.hk/general/contactus_staff.html
+D1,A2,Discovery search across collections,1,1,1,1,1,5,1,,0.286,https://libguides.mit.edu/directory,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/library/utml,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D1,A3,Remote / off-campus access,1,1,1,1,1,5,1,,0.544,https://libraries.mit.edu/borrow/,https://www.libraries.cam.ac.uk/services/connect-wi-fi,https://library.utoronto.ca/,https://www.library.ucla.edu/,https://www.lib.hku.hk/userinfo/staff.html
+D1,A4,A to Z list of e-journals and databases,1,1,1,1,1,5,1,,0.78,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://guides.library.utoronto.ca/librarysearchtips,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+D1,A5,e-Books collection page,1,0,1,1,1,4,1,,0.608,https://libraries.mit.edu/borrow/,,https://guides.library.utoronto.ca/librarysearchtips,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D1,A6,Opening hours published,1,1,1,1,1,5,1,,0.534,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D2,U1,Online account / renew / hold,1,1,1,1,1,5,1,,0.388,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services,https://library.utoronto.ca/,https://www.library.ucla.edu/help/services-resources/equipment-lending/,https://www.lib.hku.hk/
+D2,U3,Inter-library loan / document delivery,1,1,1,1,1,5,1,,0.307,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/use/how-to/borrow-library-resources,https://www.library.ucla.edu/help/services-resources/,https://www.lib.hku.hk/
+D2,U4,Ask-a-librarian / chat / reference,1,1,1,1,1,5,1,,0.43,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://guides.library.utoronto.ca/librarysearchtips,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+D2,U5,FAQ / help pages,1,1,1,1,1,5,1,,0.671,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/,https://www.lib.hku.hk/check_form/ask_a_librarian-form/
+D2,E1,User interaction and engagement evidenced (online or offline),0,0,0,0,0,0,0,,0.047,,,,,
+D3,L1,Orientation or induction for new users,0,0,1,1,1,3,0,,0.307,,,https://library.utoronto.ca/,https://guides.library.ucla.edu/index.php,https://www.lib.hku.hk/general/abouthkul/index.html
+D3,L2,"User training, workshops or awareness sessions",1,1,1,1,1,5,1,,0.686,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services,https://library.utoronto.ca/,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+D3,IL1,"Online tutorials, video or step-by-step guides",0,0,1,1,1,3,0,,0.243,,,https://guides.library.utoronto.ca/librarysearchtips,https://www.library.ucla.edu/help/services-resources/,https://www.lib.hku.hk/
+D3,IL2,"Subject or research guides, subject librarians",1,0,1,1,1,4,1,,0.144,https://libraries.mit.edu/research-support/,,https://library.utoronto.ca/,https://www.library.ucla.edu/,https://www.lib.hku.hk/general/contactus_staff.html
+D3,IL3,Training on e-resources and databases,0,0,0,0,0,0,0,,0.104,,,,,
+D3,IL4,Information or digital literacy programme or course,0,1,1,1,1,4,1,,0.118,,https://www.libraries.cam.ac.uk/services,https://library.utoronto.ca/library/robarts,https://www.library.ucla.edu/help/services-resources/,https://www.lib.hku.hk/general/contactus_staff.html
+D4,R4,Plagiarism checking and research-integrity service,1,0,0,1,1,3,0,,0.487,https://libraries.mit.edu/,,,https://www.library.ucla.edu/help/services-resources/,https://www.lib.hku.hk/
+D4,R8,Reference management and writing tools,1,0,1,1,1,4,1,,0.296,https://libraries.mit.edu/,,https://library.utoronto.ca/library/gerstein,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/general/contactus_staff.html
+D4,R7,"Publishing advice: open access, UGC-CARE, predatory journals",1,1,0,1,1,4,1,,0.501,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services/cambridge-collections-delivered/scan-and-deliver,,https://www.library.ucla.edu/help/services-resources/research-consultations/,https://www.lib.hku.hk/general/contactus_staff.html
+D4,R5,Research data management support,1,1,1,1,1,5,1,,0.118,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/library/utml,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D4,RS5,"Bibliometrics, citation analysis or research metrics",0,0,0,1,1,2,0,,0.111,,,,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/general/contactus_staff.html
+D4,RS6,Shodhganga thesis repository: link or submission guidance,,,,,,,0,Shodhganga is an Indian national service,0.426,,,,,
+D4,RS7,"Citation databases (Scopus, Web of Science and similar)",1,0,0,1,1,3,0,,0.274,https://libraries.mit.edu/,,,https://www.library.ucla.edu/help/services-resources/research-workshops/,https://libguides.lib.hku.hk/researchsupport
+D5,R1,Institutional repository,1,0,0,1,1,3,0,,0.487,https://dspace.mit.edu/home,,,https://www.library.ucla.edu/about/news/,https://www.lib.hku.hk/
+D5,R2,Theses and dissertations collection (ETD),1,1,1,1,1,5,1,,0.617,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services/cultural-heritage-imaging-laboratory,https://library.utoronto.ca/library/gerstein,https://guides.library.ucla.edu/az/databases,https://libguides.lib.hku.hk/turnitin
+D5,R3,"Faculty publications, research dashboard or IRINS",1,1,0,0,1,3,0,,0.411,https://dspace.mit.edu/home,https://www.libraries.cam.ac.uk/collections-and-archives/university-library-research-institute/about,,,https://libguides.lib.hku.hk/researchsupport
+D5,RV4,"Researcher profiles (ORCID, Vidwan, Google Scholar)",1,0,0,0,1,2,0,,0.217,https://libraries.mit.edu/,,,,https://libguides.lib.hku.hk/researchsupport
+D5,RV5,Open-access or repository deposit policy,1,0,0,0,0,1,0,,0.009,https://libraries.mit.edu/scholarly/,,,,
+D6,M1,Facebook (library account),0,1,0,0,1,2,0,,0.572,,https://www.libraries.cam.ac.uk/,,,https://www.lib.hku.hk/
+D6,M2,X / Twitter (library account),0,1,1,1,1,4,1,,0.544,,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/help/services-resources/equipment-lending/,https://www.lib.hku.hk/general/abouthkul/index.html
+D6,M3,Instagram (library account),1,1,1,0,1,4,1,,0.426,https://libguides.mit.edu/directory,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,,https://www.lib.hku.hk/
+D6,M4,YouTube (library account),1,1,1,0,1,4,1,,0.463,https://libguides.mit.edu/directory,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,,https://www.lib.hku.hk/
+D6,M5,LinkedIn (library account),1,1,0,0,1,3,0,,0.317,https://libguides.mit.edu/directory,https://www.libraries.cam.ac.uk/,,,https://www.lib.hku.hk/general/abouthkul/index.html
+D6,M6,"Other social platform (Bluesky, TikTok and similar)",1,1,1,0,0,3,0,,0.04,https://libraries.mit.edu/scholarly/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/library/gerstein,,
+D6,M7,"Newsletter, blog or alert service",1,1,1,1,1,5,1,,0.664,https://libraries.mit.edu/about/,https://www.libraries.cam.ac.uk/,https://guides.library.utoronto.ca/librarysearchtips,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+D6,M8,New arrivals or current awareness list,0,1,1,0,0,2,0,,0.35,,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/library/utml,,
+D6,M9,"Conferences, seminars or symposia organised or hosted by the library",0,0,0,1,0,1,0,,0.05,,,,https://www.library.ucla.edu/about/news/,
+D6,M10,"Professional association engagement (ILA, IASLIC, CALIBER and similar)",,,,,,,0,"ILA, IASLIC and CALIBER are Indian bodies",0.045,,,,,
+D7,I1,Online chat or virtual enquiry assistant,1,0,0,0,0,1,0,,0.187,https://libraries.mit.edu/news/in-the-media/,,,,
+D7,I2,Guidance on new research technologies,1,1,1,1,1,5,1,,0.298,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/general/contactus_staff.html
+D7,I4,Digital collections / digitised heritage,1,1,1,1,1,5,1,,0.669,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D7,I5,Mobile app or mobile catalogue,0,0,0,0,0,0,0,,0.206,,,,,
+D7,I6,"Library virtual tour, makerspace, innovation lab or learning commons",0,0,1,1,1,3,0,,0.021,,,https://library.utoronto.ca/library/gerstein,https://www.library.ucla.edu/help/services-resources/reserve-a-study-space/,https://www.lib.hku.hk/general/e-form/book-a-space.html
+D8,L3,Events calendar or programme,1,1,1,1,1,5,1,,0.664,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/visit/events-exhibitions/record-of-a-tenement-gentleman-01-24-27/,https://libguides.lib.hku.hk/researchsupport
+D8,L4,"Exhibitions, book clubs, cultural or reading programmes",1,1,1,1,1,5,1,,0.22,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/,https://www.lib.hku.hk/general/contactus_staff.html
+D9,X1,Accessibility statement / assistive technology,1,1,1,1,1,5,1,,0.39,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/help/services-resources/,https://www.lib.hku.hk/
+D9,X2,Access for external / public users,1,1,1,1,1,5,1,,0.69,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/use/service/library-accessibility,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+D9,X3,"Hindi, regional-language or multilingual content",,,,,,,0,Hindi and regional-language content is specific to India,0.667,,,,,
+D10,G1,Mission / about / history,1,1,1,1,1,5,1,,0.969,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D10,G2,"Rules, policies or guidelines",1,1,1,1,1,5,1,,0.953,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://guides.library.ucla.edu/az/databases,https://www.lib.hku.hk/
+D10,G3,Collection or service statistics published,0,1,0,1,1,3,0,,0.513,,https://www.libraries.cam.ac.uk/about,,https://www.library.ucla.edu/about/news/,https://www.lib.hku.hk/userinfo/public.html
+D10,U6,Feedback channel or user survey offered,1,1,0,1,1,4,1,,0.511,https://libguides.mit.edu/accessibility,https://www.libraries.cam.ac.uk/,,https://www.library.ucla.edu/about/news/,https://www.lib.hku.hk/
+D10,Q1,Annual report or library committee,0,0,0,0,1,1,0,,0.317,,,,,https://www.lib.hku.hk/
+D10,Q2,Citizen's Charter or published service standards,0,0,0,0,0,0,0,,0.035,,,,,
+D11,S1,Librarian named with designation,0,0,0,0,1,1,0,,0.383,,,,,https://lib.hku.hk/newsblog/?p=2080
+D11,S2,Library staff list or directory,1,1,1,1,1,5,1,,0.511,https://libraries.mit.edu/about/policies/library-use-policy/,https://www.libraries.cam.ac.uk/,https://library.utoronto.ca/,https://www.library.ucla.edu/help/services-resources/research-consultations/,https://www.lib.hku.hk/general/contactus_staff.html
+D11,S3,Professional qualifications of staff stated,,,,,,,0,"the pattern looks for Indian qualifications (M.Lib.I.Sc., UGC-NET)",0.118,,,,,
+D11,S4,Direct contact for library staff,1,1,1,1,1,5,1,,0.454,https://dspace.mit.edu/home,https://www.libraries.cam.ac.uk/services/connect-wi-fi,https://guides.library.utoronto.ca/librarysearchtips,https://www.library.ucla.edu/about/news/,https://www.lib.hku.hk/
+D11,S5,Staff training or professional development,0,0,0,1,1,2,0,,0.054,,,,https://www.library.ucla.edu/about/news/,https://lib.hku.hk/newsblog/?p=2056
+D11,S6,Staff strength or posts stated,0,1,0,0,0,1,0,,0.033,,https://www.libraries.cam.ac.uk/about/press-and-media,,,
+Module,U2,Purchase or book suggestion,1,0,0,1,1,3,0,,0.102,https://libraries.mit.edu/,,,https://www.library.ucla.edu/visit/events-exhibitions/record-of-a-tenement-gentleman-01-24-27/,https://www.lib.hku.hk/userinfo/staff.html
+Module,U7,Space / room booking,1,1,1,1,1,5,1,,0.095,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services,https://library.utoronto.ca/libraries,https://www.library.ucla.edu/,https://www.lib.hku.hk/
+Module,A7,Extended or 24x7 access,1,1,1,0,1,4,1,,0.227,https://libraries.mit.edu/,https://www.libraries.cam.ac.uk/services/borrowing-books,https://library.utoronto.ca/library/robarts,,https://www.lib.hku.hk/general/abouthkul/index.html
+Module,I3,Self-service technology (RFID / kiosk / book drop),1,1,0,0,1,3,0,,0.255,https://libraries.mit.edu/hours/,https://www.libraries.cam.ac.uk/services/borrowing-books,,,https://lib.hku.hk/newsblog/?p=2220
+Module,AC1,INFLIBNET or e-ShodhSindhu resources,,,,,,,0,INFLIBNET is an Indian national service,0.296,,,,,
+Module,AC2,One Nation One Subscription (ONOS) or N-LIST,,,,,,,0,ONOS and N-LIST are Indian national schemes,0.511,,,,,
+Module,AC3,Previous question-paper archive,,,,,,,0,question-paper archives are an Indian examination practice,0.232,,,,,
+Module,AC4,National Digital Library of India (NDLI) link or club,,,,,,,0,NDLI is an Indian national service,0.397,,,,,

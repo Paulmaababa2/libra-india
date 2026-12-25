@@ -1,0 +1,233 @@
+{
+ "dup_names": [
+  [
+   "in0063",
+   "Agriculture University"
+  ],
+  [
+   "in0064",
+   "Agriculture University"
+  ],
+  [
+   "in0172",
+   "Dr. B. R. Ambedkar University"
+  ],
+  [
+   "in0174",
+   "Dr. B.R Ambedkar Open University"
+  ],
+  [
+   "in0176",
+   "Dr. B.R. Ambedkar University"
+  ],
+  [
+   "in0177",
+   "Dr. B.R. Ambedkar University"
+  ],
+  [
+   "in0178",
+   "Dr. B.R.Ambedkar Open University"
+  ],
+  [
+   "in0258",
+   "Jawaharlal Nehru Technological University"
+  ],
+  [
+   "in0259",
+   "Jawaharlal Nehru Technological University"
+  ],
+  [
+   "in0359",
+   "Mahatma Gandhi University"
+  ],
+  [
+   "in0360",
+   "Mahatma Gandhi University"
+  ],
+  [
+   "in0389",
+   "National Law University"
+  ],
+  [
+   "in0390",
+   "National Law University"
+  ],
+  [
+   "in0391",
+   "National Law University"
+  ],
+  [
+   "in0721",
+   "School of Planning and Architecture"
+  ],
+  [
+   "in0722",
+   "School of Planning and Architecture"
+  ],
+  [
+   "in0723",
+   "School of Planning and Architecture"
+  ]
+ ],
+ "dup_web": [
+  [
+   "in0299",
+   "King Georges Medical University",
+   "kgmcindia.edu"
+  ],
+  [
+   "in0536",
+   "U.P.King George's University of Dental Sciences",
+   "kgmcindia.edu"
+  ],
+  [
+   "in0128",
+   "Captain Williamson Sangma State University",
+   "null"
+  ],
+  [
+   "in0214",
+   "Guru Jambheshwar University",
+   "null"
+  ],
+  [
+   "in0356",
+   "Mahatma Gandhi Divyang University",
+   "null"
+  ],
+  [
+   "in0372",
+   "Marathi Bhasha Vidyapeeth, Riddhapur, Amravati",
+   "null"
+  ],
+  [
+   "in0374",
+   "Marwar Medical University",
+   "null"
+  ],
+  [
+   "in0444",
+   "Rajiv Gandhi University of Knowledge Technologies",
+   "rgukt.in"
+  ],
+  [
+   "in0445",
+   "Rajiv Gandhi University of Knowledge Technology",
+   "rgukt.in"
+  ],
+  [
+   "in0187",
+   "Dr. Ram Manohar Lohia Awadh University",
+   "rmlau.ac.in"
+  ],
+  [
+   "in0189",
+   "Dr. Ram Manohar Lohiya National Law University",
+   "rmlau.ac.in"
+  ]
+ ],
+ "dup_lib": [],
+ "states": {
+  "Uttar Pradesh": 62,
+  "Assam": 36,
+  "Manipur": 8,
+  "Delhi": 23,
+  "Andhra Pradesh": 42,
+  "Gujarat": 41,
+  "Haryana": 28,
+  "Himachal Pradesh": 13,
+  "Jammu and Kashmir": 15,
+  "Jharkhand": 20,
+  "Karnataka": 51,
+  "Kerala": 22,
+  "Odisha": 32,
+  "Punjab": 21,
+  "Rajasthan": 37,
+  "Bihar": 31,
+  "Tamil Nadu": 34,
+  "Madhya Pradesh": 39,
+  "Telangana": 27,
+  "Chhattisgarh": 21,
+  "Uttarakhand": 17,
+  "Maharashtra": 41,
+  "Mizoram": 2,
+  "Nagaland": 2,
+  "Meghalaya": 5,
+  "Puducherry": 4,
+  "Arunachal Pradesh": 3,
+  "Sikkim": 4,
+  "Ladakh": 2,
+  "Tripura": 5,
+  "West Bengal": 49,
+  "Goa": 3,
+  "Chandigarh": 2
+ },
+ "types_funding": {
+  "Central universities | Central Government": 57,
+  "State universities | State Government": 523,
+  "Technology institutes | Central Government": 86,
+  "Management institutes | Central Government": 22,
+  "Medical institutes | Central Government": 23,
+  "Specialised institutes | Central Government": 30,
+  "Technology institutes | Central Government (Ministry of Education)": 1
+ },
+ "src": {
+  "UGC, Getuniversity_details (https://www.ugc.gov.in/universitydetails/u": 580,
+  "Wikipedia, Institutes of National Importance (list follows Ministry of": 161,
+  "Earlier GLPIR audit; deemed university funded by the Ministry of Educa": 1
+ },
+ "badurl": [
+  [
+   "in0128",
+   "http://Null"
+  ],
+  [
+   "in0214",
+   "http://NULL"
+  ],
+  [
+   "in0353",
+   "http://http://mpsvvujjain.org"
+  ],
+  [
+   "in0356",
+   "http://Null"
+  ],
+  [
+   "in0372",
+   "http://Null"
+  ],
+  [
+   "in0374",
+   "http://Null"
+  ],
+  [
+   "in0422",
+   "http://'http://www.uhsr.ac.in"
+  ],
+  [
+   "in0555",
+   "http://NA"
+  ]
+ ],
+ "name_ws": [
+  [
+   "in0276",
+   "Karnatak  University"
+  ],
+  [
+   "in0277",
+   "Karnataka  State Law University"
+  ],
+  [
+   "in0278",
+   "Karnataka  State Open University"
+  ]
+ ],
+ "lib_not_in_reg": [],
+ "lib_reg_mismatch": [],
+ "scored_status": [
+  423,
+  423
+ ]
+}

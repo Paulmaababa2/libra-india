@@ -1,0 +1,122 @@
+{
+ "in0333": {
+  "q": "Maharaja Bir Bikram University Agartala",
+  "hit": null
+ },
+ "in0359": {
+  "q": "Mahatma Gandhi University Medinipur",
+  "hit": null
+ },
+ "in0371": {
+  "q": "Manonmaniam Sundaranar University",
+  "hit": [
+   "8.7655469",
+   "77.6510044",
+   "Manonmaniam Sundaranar University, Tirunelveli - Shencottai - Kollam Road, Gandhi Nagar, Tirunelveli, Tamil Nadu, 627001, India",
+   "amenity",
+   "university"
+  ]
+ },
+ "in0443": {
+  "q": "Rajiv Gandhi University of Health Sciences Bengaluru",
+  "hit": [
+   "12.9262860",
+   "77.5923238",
+   "Rajiv Gandhi University of Health Sciences, 32nd Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "building",
+   "university"
+  ]
+ },
+ "in0478": {
+  "q": "Shree Somnath Sanskrit University",
+  "hit": null
+ },
+ "in0489": {
+  "q": "SNDT Women's University",
+  "hit": [
+   "18.5086596",
+   "73.8275846",
+   "SNDT Women's University, Karve Road, Erandwane, Pune, Pune City Subdistrict, Pune, Maharashtra, 411038, India",
+   "amenity",
+   "university"
+  ]
+ },
+ "in0521": {
+  "q": "Indian Institute of Engineering Science and Technology Shibpur",
+  "hit": [
+   "22.5550570",
+   "88.3058486",
+   "Indian Institute of Engineering Science and Technology, Shibpur, Hamilton Avenue, Shibpur, Howrah, Greater Kolkata, Howrah, West Bengal, 711103, India",
+   "amenity",
+   "university"
+  ]
+ },
+ "in0529": {
+  "q": "The West Bengal National University of Juridical Science",
+  "hit": null
+ },
+ "in0639": {
+  "q": "Indian Institute of Information Technology Manipur",
+  "hit": null
+ },
+ "in0678": {
+  "q": "National Institute of Technology Sikkim",
+  "hit": null
+ },
+ "in0682": {
+  "q": "National Institute of Technology Uttarakhand",
+  "hit": null
+ },
+ "in0702": {
+  "q": "National Institute of Technology Nagaland",
+  "hit": null
+ },
+ "in0709": {
+  "q": "National Institute of Design Assam",
+  "hit": null
+ },
+ "in0710": {
+  "q": "National Institute of Design Haryana",
+  "hit": null
+ },
+ "in0711": {
+  "q": "National Institute of Design Madhya Pradesh",
+  "hit": null
+ },
+ "in0721": {
+  "q": "School of Planning and Architecture",
+  "hit": null
+ },
+ "in0723": {
+  "q": "School of Planning and Architecture",
+  "hit": null
+ },
+ "in0726": {
+  "q": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+  "hit": null
+ },
+ "in0727": {
+  "q": "Jawaharlal Institute of Postgraduate Medical Education and Research",
+  "hit": null
+ },
+ "in0730": {
+  "q": "Dakshina Bharat Hindi Prachar Sabha",
+  "hit": null
+ },
+ "in0733": {
+  "q": "Academy of Scientific and Innovative Research Ghaziabad",
+  "hit": null
+ },
+ "in0734": {
+  "q": "Footwear Design and Development Institute",
+  "hit": null
+ },
+ "in0735": {
+  "q": "India International Arbitration Centre",
+  "hit": null
+ },
+ "in0739": {
+  "q": "Tribhuvan Sahkari University",
+  "hit": null
+ }
+}

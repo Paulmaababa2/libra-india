@@ -1,0 +1,84 @@
+﻿No.,Finding,Measure,Value,Denominator (n),Method,How to reproduce
+1,Only half of government institution libraries have an assessable public web presence,Institutions with a readable central library page,423,747,Count of register status = Scored,Register sheet: filter Status = Scored
+1,Only half of government institution libraries have an assessable public web presence,Share scored,0.566,747,Scored / listed,Register sheet
+1,Only half of government institution libraries have an assessable public web presence,Website not reachable on repeated checks (23 Dec 2026),109,747,Count by status,Register sheet: Status
+1,Only half of government institution libraries have an assessable public web presence,No library page found from the homepage,138,747,Count by status,Register sheet: Status
+1,Only half of government institution libraries have an assessable public web presence,No website in the official list,31,747,Count by status,Register sheet: Status
+2,Centrally funded academic libraries show more services than state university libraries,"Mean score, centrally funded academic libraries",43.2,159,Mean TSC; academic module; funding = Central Government,"Libraries sheet: Module = Academic, Peer group not State universities"
+2,Centrally funded academic libraries show more services than state university libraries,"Mean score, state university libraries",31.7,264,Mean TSC,Libraries sheet: Peer group = State universities
+2,Centrally funded academic libraries show more services than state university libraries,Difference (points),11.5,423,Difference in means,As above
+2,Centrally funded academic libraries show more services than state university libraries,Bootstrap 95% CI of the difference,7.7 to 15.1,423,"Percentile bootstrap, 5,000 resamples, seed 2026",insights.py
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D1 Access and discovery (central 70.0 vs state 50.4),19.6,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D4 Research support (central 43.5 vs state 24.5),19,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D9 Accessibility and inclusion (central 67.5 vs state 52.7),14.9,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D5 Research visibility (central 42.6 vs state 30.2),12.5,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D6 Outreach and promotion (central 42.4 vs state 30.1),12.3,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D7 Digital services and innovation (central 35.0 vs state 23.2),11.8,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D2 User services (central 43.9 vs state 32.7),11.2,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D3 Information literacy (central 32.4 vs state 23.3),9.1,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D11 Library staff information (central 31.4 vs state 22.5),8.9,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D10 Transparency and quality assurance (central 59.0 vs state 52.5),6.5,423,Difference in mean dimension score,Libraries sheet: dimension columns
+2,Centrally funded academic libraries show more services than state university libraries,Gap in D8 Events and reading culture (central 47.8 vs state 42.0),5.8,423,Difference in mean dimension score,Libraries sheet: dimension columns
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Academic libraries with no information literacy evidence (D3 = 0),100,423,Count D3 = 0,Libraries sheet: D3 column
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Academic libraries with no research support evidence (D4 = 0),128,423,Count D4 = 0,Libraries sheet: D4 column
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Academic libraries with no research visibility evidence (D5 = 0),108,423,Count D5 = 0,Libraries sheet: D5 column
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Academic libraries with none of the three,33,423,Count D3 = D4 = D5 = 0,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Technology institutes: mean D3 / D4 / D5,32.1 / 46.1 / 46.6,67,Mean dimension score by peer group,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Management institutes: mean D3 / D4 / D5,29.0 / 45.1 / 44.2,19,Mean dimension score by peer group,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Medical institutes: mean D3 / D4 / D5,24.2 / 28.6 / 16.4,11,Mean dimension score by peer group,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Specialised institutes: mean D3 / D4 / D5,31.0 / 30.6 / 35.7,14,Mean dimension score by peer group,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",Central universities: mean D3 / D4 / D5,36.5 / 46.4 / 44.6,48,Mean dimension score by peer group,Libraries sheet
+3,"Research support, research visibility and information literacy are the weakest-evidenced areas",State universities: mean D3 / D4 / D5,23.3 / 24.5 / 30.2,264,Mean dimension score by peer group,Libraries sheet
+4,No library page publishes an open-access or deposit policy,Least visible: RV5 Open-access or repository deposit policy (%),0.9,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,"Least visible: I6 Library virtual tour, makerspace, innovation lab or learning commons (%)",2.1,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Least visible: S6 Staff strength or posts stated (%),3.3,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Least visible: Q2 Citizen's Charter or published service standards (%),3.5,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,"Least visible: M6 Other social platform (Bluesky, TikTok and similar) (%)",4,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,"Least visible: M10 Professional association engagement (ILA, IASLIC, CALIBER and similar) (%)",4.5,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Least visible: E1 User interaction and engagement evidenced (online or offline) (%),4.7,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,"Least visible: M9 Conferences, seminars or symposia organised or hosted by the library (%)",5,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Least visible: S5 Staff training or professional development (%),5.4,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Least visible: IL3 Training on e-resources and databases (%),10.4,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Most visible: G1 Mission / about / history (%),96.9,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,"Most visible: G2 Rules, policies or guidelines (%)",95.3,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Most visible: A4 A to Z list of e-journals and databases (%),78,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Most visible: A1 Online catalogue (OPAC) (%),71.4,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+4,No library page publishes an open-access or deposit policy,Most visible: X2 Access for external / public users (%),69,423,Share of scored libraries to which the check applies,Item statistics sheet: Prevalence
+5,Collection size says little about visible services,"Spearman rho, books and volumes vs score",0.181,136,"Spearman rank correlation; permutation test, 5,000 permutations, seed 2026; Books and volumes as stated on the library page; values below 100 or above 5,000,000 excluded as implausible.","Libraries sheet: Books and volumes, Score"
+5,Collection size says little about visible services,Permutation p,0.033,136,Two-sided,insights.py
+6,Libraries one to three published services from the next band,Libraries at most three checks from the next band,128,423,Ordered gain plan per library,"Library record, Next steps tab"
+6,Libraries one to three published services from the next band,"Of which, next band Exemplary",23,423,Count,As above
+6,Libraries one to three published services from the next band,"Of which, next band Strong",46,423,Count,As above
+6,Libraries one to three published services from the next band,"Of which, next band Developing",59,423,Count,As above
+6,Libraries one to three published services from the next band,Mean points to the next band (all libraries),16.2,423,Mean of threshold minus score,Libraries sheet
+7,Policy-linked services are unevenly visible,R4 Plagiarism-checking service,206,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,R1 Institutional repository,206,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,RS6 Shodhganga,180,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,AC2 ONOS or N-LIST,216,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,AC1 INFLIBNET or e-ShodhSindhu,125,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,RV5 Open-access or deposit policy,4,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,Q2 Citizen's Charter or service standards,15,423,Count of libraries with the check found,Evidence sheet: filter Item
+7,Policy-linked services are unevenly visible,Q1 Annual report or library committee,134,423,Count of libraries with the check found,Evidence sheet: filter Item
+8,Most libraries link at least one social media account,Library pages linking a social media account,287,423,Any of six platforms found,Libraries sheet: Library social media
+8,Most libraries link at least one social media account,"Newsletter, blog or alerts",281,423,Count,Evidence sheet
+8,Most libraries link at least one social media account,New arrivals list,148,423,Count,Evidence sheet
+9,Library service evidence shows no significant link with NIRF institutional rank,NIRF 2025 Overall: Spearman rho (p),0.222 (0.157),42,Score vs NIRF rank; permutation test,Validation sheet
+9,Library service evidence shows no significant link with NIRF institutional rank,NIRF 2025 Engineering: Spearman rho (p),0.473 (0.002),42,Score vs NIRF rank; permutation test,Validation sheet
+9,Library service evidence shows no significant link with NIRF institutional rank,NIRF 2025 Management: Spearman rho (p),0.237 (0.194),33,Score vs NIRF rank; permutation test,Validation sheet
+9,Library service evidence shows no significant link with NIRF institutional rank,NIRF 2025 University: Spearman rho (p),0.023 (0.895),31,Score vs NIRF rank; permutation test,Validation sheet
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",Libraries with at least one of six staff checks (D11),297,423,Count D11 > 0,Libraries sheet: D11 column
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",Libraries with none of the six staff checks,126,423,Count D11 = 0,Libraries sheet: D11 column
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S1 Librarian named with designation,162,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S2 Library staff list or directory,216,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S3 Professional qualifications of staff stated,50,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S4 Direct contact for library staff,192,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S5 Staff training or professional development,23,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",S6 Staff strength or posts stated,14,423,Count of libraries with the check found,Evidence sheet: filter Item
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",Librarian named and direct contact both shown,120,423,Count S1 and S4,Evidence sheet
+10,"Most library pages show some staff information, but qualifications and training are rarely stated",Mean D11 score,25.9,423,Mean dimension score (0 to 100),Libraries sheet: D11 column
+10,"Most library pages show some staff information, but qualifications and training are rarely stated","Spearman rho, D11 vs rest of score",0.676,423,"Spearman rank correlation; permutation test, 5,000 permutations, seed 2026 (p < 0.001)",insights.py
+1,Re-check of websites not reachable on 23 December 2026,"Websites re-checked (second round, 23 December 2026, 23:18 to 23:57 UTC)",171,171,"Second check with address variants, parent or ministry site and hand-verified current addresses",Re-check sheet
+1,Re-check of websites not reachable on 23 December 2026,Library page found and scored,31,171,"Second check with address variants, parent or ministry site and hand-verified current addresses",Re-check sheet
+1,Re-check of websites not reachable on 23 December 2026,"Homepage reached, no library page",21,171,"Second check with address variants, parent or ministry site and hand-verified current addresses",Re-check sheet
+1,Re-check of websites not reachable on 23 December 2026,Still not reachable,119,171,"Second check with address variants, parent or ministry site and hand-verified current addresses",Re-check sheet
+1,Re-check of websites not reachable on 23 December 2026,Website address corrected,26,171,"Second check with address variants, parent or ministry site and hand-verified current addresses",Re-check sheet

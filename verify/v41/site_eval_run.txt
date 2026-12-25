@@ -1,0 +1,108 @@
+{
+"requests": 27,
+"total_kb": 4973.6,
+"largest": [
+[
+"http://localhost:4173/data/libra.json",
+3650561,
+200
+],
+[
+"http://localhost:4173/assets/img/slides/kgp.webp",
+195778,
+200
+],
+[
+"http://localhost:4173/assets/app.js",
+189220,
+200
+],
+[
+"http://localhost:4173/assets/img/slides/uoh.webp",
+163054,
+200
+],
+[
+"s.gstatic.com/s/sourceserif4/v15/vEFI2_tTDB4M7-auWDN0ahZJW1gb8tc.woff2",
+122360,
+200
+],
+[
+"/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5TV_9qo.woff2",
+120056,
+200
+],
+[
+"http://localhost:4173/data/india_map.json",
+82322,
+200
+],
+[
+"http://localhost:4173/assets/img/slides/gndu.webp",
+81354,
+200
+]
+],
+"domContentLoaded_ms": 303,
+"load_ms": 488,
+"fcp_ms": 312,
+"bad_status": []
+}
+#/ {'scrollW': 375, 'W': 375, 'bad': ['DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide'], 'small_tap': 12}
+#/global {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'A.'], 'small_tap': 4}
+#/library/in0585?tab=plan {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 3}
+#/practice {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl gp-lt', 'THEAD.', 'TR.', 'TH.', 'A.'], 'small_tap': 1}
+#/desk {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/desk?tab=track {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 2}
+#/desk?tab=resp {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/desk?tab=plan {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/compare {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/compare?ids=in0585,in0603,in0726,in0723,in0000,in0284 {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl cmp-tbl', 'THEAD.', 'TR.', 'TH.', 'SPAN.cmp-tag'], 'small_tap': 120}
+#/compare?ids=in0585,in0001&show=diff {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl cmp-tbl', 'THEAD.', 'TR.', 'TH.', 'TBODY.'], 'small_tap': 36}
+#/improve {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 193}
+#/improve?lib=in0606 {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TBODY.'], 'small_tap': 59}
+#/cite {'scrollW': 375, 'W': 375, 'bad': ['DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide'], 'small_tap': 12}
+#/about {'scrollW': 375, 'W': 375, 'bad': ['DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide', 'DIV.ir-slide'], 'small_tap': 12}
+#/library/in0597?tab=indicators {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/library/in0597?tab=benchmark {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/library/in0597?tab=feedback {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/library/in0597?tab=report {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/library/in0597?tab=services {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/insights {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TBODY.'], 'small_tap': 13}
+#/downloads {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TH.'], 'small_tap': 61}
+#/explore?q=IIT {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 11}
+#/library/in0597 {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 3}
+#/library/in0585?tab=pages {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 3}
+#/library/in0585?tab=engage {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 3}
+#/library/in0001?tab=planner&add=A7 {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 4}
+#/library/in0054?tab=planner {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 4}
+#/library/in0284?tab=engage {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 2}
+#/library/in0100?tab=engage {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 1}
+#/method {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'CAPTION.', 'THEAD.', 'TR.', 'TH.num'], 'small_tap': 3}
+#/reply {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/rankings {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/parameters {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.num', 'TH.num'], 'small_tap': 12}
+#/library/in0585?tab=params {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 4}
+#/library/in0009?tab=params {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 4}
+#/rankings/technology {'scrollW': 375, 'W': 375, 'bad': ['A.', 'A.', 'A.', 'A.', 'TABLE.tbl ir-tbl'], 'small_tap': 143}
+#/rankings/state?rb=101-150 {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl ir-tbl', 'THEAD.', 'TR.', 'TH.num', 'TH.num'], 'small_tap': 159}
+#/rankings/medical?band=Developing {'scrollW': 375, 'W': 375, 'bad': ['A.', 'A.', 'A.', 'TABLE.tbl ir-tbl', 'THEAD.'], 'small_tap': 8}
+#/reply?lib=in0585 {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 1}
+#/reply?lib=in0009 {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 3}
+#/library/in0001 {'scrollW': 375, 'W': 375, 'bad': ['BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.', 'BUTTON.'], 'small_tap': 3}
+#/map {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/map?state=Kerala {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/dashboard {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TH.'], 'small_tap': 69}
+#/dashboard?group=State%20universities {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TH.'], 'small_tap': 44}
+#/register {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 11}
+#/item/A1 {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'THEAD.', 'TR.', 'TH.', 'TBODY.'], 'small_tap': 127}
+#/guide {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 5}
+#/check {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 138}
+#/ranking {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/checks {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl', 'CAPTION.', 'THEAD.', 'TR.', 'TH.num'], 'small_tap': 3}
+#/measure {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/survey {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/survey?tab=data {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/survey?tab=results {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 0}
+#/survey?tab=libqual {'scrollW': 375, 'W': 375, 'bad': ['TABLE.tbl sv-tbl sv-lq', 'THEAD.', 'TR.', 'TH.num', 'TH.num'], 'small_tap': 0}
+#/survey?tab=method {'scrollW': 375, 'W': 375, 'bad': [], 'small_tap': 3}

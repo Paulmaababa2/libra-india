@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LIBRA India">
+<path d="M9 60 Q8 60 8 59 V31 C8 19.5 17 11.5 32 4.5 C47 11.5 56 19.5 56 31 V59 Q56 60 55 60 Z" fill="#1a4480"/>
+<rect x="15" y="29.2" width="34" height="1.8" rx=".9" fill="#ffffff"/>
+<rect x="15.6" y="43" width="5.6" height="11" rx=".8" fill="#ffffff"/>
+<rect x="22.5" y="38.5" width="5.6" height="15.5" rx=".8" fill="#ffffff"/>
+<rect x="29.4" y="31" width="5.6" height="23" rx=".8" fill="#58b4ff"/>
+<rect x="36.3" y="37" width="5.6" height="17" rx=".8" fill="#ffffff"/>
+<g transform="rotate(13 48.6 54)"><rect x="43" y="41.5" width="5.6" height="12.5" rx=".8" fill="#2672de"/></g>
+<rect x="12" y="54" width="40" height="2.2" rx="1.1" fill="#ffffff"/>
+</svg>

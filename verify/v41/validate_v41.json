@@ -1,0 +1,102 @@
+[
+ {
+  "check": "V1 every website and library address is a well-formed http(s) URL",
+  "pass": true,
+  "detail": "none malformed"
+ },
+ {
+  "check": "V2 no placeholder values (Null, NA, TBD, lorem) in names or addresses",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V3 no two records share a display name",
+  "pass": true,
+  "detail": "all unique"
+ },
+ {
+  "check": "V4 shared website domains are only the flagged duplicate or merged listings",
+  "pass": true,
+  "detail": "only flagged pairs share a domain"
+ },
+ {
+  "check": "V5 every record has a verification level from the defined set",
+  "pass": true,
+  "detail": "{\"Verified\": 453, \"Partially verified\": 271, \"Verification pending\": 21}"
+ },
+ {
+  "check": "V6 every record carries a source and a check date",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V7 establishment year present only with a stated source; otherwise Not available",
+  "pass": true,
+  "detail": "164 with year"
+ },
+ {
+  "check": "V8 no year is attached to a UGC university (UGC list holds none)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V9 UGC status only on UGC universities and only 2(f) or 2(f) & 12B",
+  "pass": true,
+  "detail": "{\"2(f) & 12B\": 337, \"2(f)\": 241}"
+ },
+ {
+  "check": "V10 the four added Institutes exist, are pending and are logged",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V11 records with a corrected address keep the listed address and are logged",
+  "pass": true,
+  "detail": 37
+ },
+ {
+  "check": "V12 IIAC removed and recorded",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V13 unscored records are never in the ranked list",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V14 coverage equals register status counts and sums to the register",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "V15 peer-group listed counts equal register counts",
+  "pass": true,
+  "detail": "{\"Central universities\": 57, \"State universities\": 523, \"Technology institutes\": 87, \"Management institutes\": 22, \"Medical institutes\": 25, \"Specialised institutes\": 31}"
+ },
+ {
+  "check": "V16 stats row Government institutions listed = register size",
+  "pass": true,
+  "detail": 745
+ },
+ {
+  "check": "V17 every status has a Hindi label in the interface",
+  "pass": true,
+  "detail": "all statuses mapped"
+ },
+ {
+  "check": "V18 every map position lies within the India bounding box",
+  "pass": true,
+  "detail": "all inside"
+ },
+ {
+  "check": "V19 point-in-polygon: positions outside their state are only known base-map artefacts",
+  "pass": true,
+  "detail": "8 positions outside the drawn outline, all base-map artefacts; 0 unexplained"
+ },
+ {
+  "check": "V20 revision record present and matches the logged corrections",
+  "pass": true,
+  "detail": 63
+ }
+]
