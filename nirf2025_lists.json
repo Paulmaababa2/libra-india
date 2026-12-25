@@ -1,0 +1,2410 @@
+{
+ "Overall": [
+  {
+   "id": "IR-O-U-0456",
+   "name": "Indian Institute of Technology Madras",
+   "score": 87.31,
+   "rank": 1
+  },
+  {
+   "id": "IR-O-U-0220",
+   "name": "Indian Institute of Science",
+   "score": 85.0,
+   "rank": 2
+  },
+  {
+   "id": "IR-O-U-0306",
+   "name": "Indian Institute of Technology Bombay",
+   "score": 81.62,
+   "rank": 3
+  },
+  {
+   "id": "IR-O-I-1074",
+   "name": "Indian Institute of Technology Delhi",
+   "score": 80.67,
+   "rank": 4
+  },
+  {
+   "id": "IR-O-I-1075",
+   "name": "Indian Institute of Technology Kanpur",
+   "score": 77.25,
+   "rank": 5
+  },
+  {
+   "id": "IR-O-U-0573",
+   "name": "Indian Institute of Technology Kharagpur",
+   "score": 73.99,
+   "rank": 6
+  },
+  {
+   "id": "IR-O-U-0560",
+   "name": "Indian Institute of Technology Roorkee",
+   "score": 71.73,
+   "rank": 7
+  },
+  {
+   "id": "IR-O-N-15",
+   "name": "All India Institute of Medical Sciences, Delhi",
+   "score": 70.57,
+   "rank": 8
+  },
+  {
+   "id": "IR-O-U-0109",
+   "name": "Jawaharlal Nehru University",
+   "score": 69.62,
+   "rank": 9
+  },
+  {
+   "id": "IR-O-U-0500",
+   "name": "Banaras Hindu University",
+   "score": 68.71,
+   "rank": 10
+  },
+  {
+   "id": "IR-O-U-0053",
+   "name": "Indian Institute of Technology Guwahati",
+   "score": 67.67,
+   "rank": 11
+  },
+  {
+   "id": "IR-O-U-0013",
+   "name": "Indian Institute of Technology Hyderabad",
+   "score": 67.04,
+   "rank": 12
+  },
+  {
+   "id": "IR-O-U-0108",
+   "name": "Jamia Millia Islamia",
+   "score": 66.99,
+   "rank": 13
+  },
+  {
+   "id": "IR-O-U-0234",
+   "name": "Manipal Academy of Higher Education-Manipal",
+   "score": 66.86,
+   "rank": 14
+  },
+  {
+   "id": "IR-O-U-0120",
+   "name": "University of Delhi",
+   "score": 66.19,
+   "rank": 15
+  },
+  {
+   "id": "IR-O-U-0391",
+   "name": "Birla Institute of Technology & Science -Pilani",
+   "score": 65.06,
+   "rank": 16
+  },
+  {
+   "id": "IR-O-U-0436",
+   "name": "Amrita Vishwa Vidyapeetham",
+   "score": 64.97,
+   "rank": 17
+  },
+  {
+   "id": "IR-O-U-0575",
+   "name": "Jadavpur University",
+   "score": 64.34,
+   "rank": 18
+  },
+  {
+   "id": "IR-O-U-0496",
+   "name": "Aligarh Muslim University",
+   "score": 63.76,
+   "rank": 19
+  },
+  {
+   "id": "IR-O-U-0304",
+   "name": "Homi Bhabha National Institute",
+   "score": 63.03,
+   "rank": 20
+  },
+  {
+   "id": "IR-O-U-0490",
+   "name": "Vellore Institute of Technology",
+   "score": 62.88,
+   "rank": 21
+  },
+  {
+   "id": "IR-O-U-0473",
+   "name": "S.R.M. Institute of Science and Technology",
+   "score": 62.87,
+   "rank": 22
+  },
+  {
+   "id": "IR-O-I-1441",
+   "name": "Saveetha Institute of Medical and Technical Sciences",
+   "score": 62.23,
+   "rank": 23
+  },
+  {
+   "id": "IR-O-U-0101",
+   "name": "Indian Agricultural Research Institute",
+   "score": 61.59,
+   "rank": 24
+  },
+  {
+   "id": "IR-O-U-0363",
+   "name": "Siksha \\`O\\` Anusandhan",
+   "score": 61.01,
+   "rank": 25
+  },
+  {
+   "id": "IR-O-U-0042",
+   "name": "University of Hyderabad",
+   "score": 60.32,
+   "rank": 26
+  },
+  {
+   "id": "IR-O-U-0356",
+   "name": "Kalinga Institute of Industrial Technology",
+   "score": 60.13,
+   "rank": 27
+  },
+  {
+   "id": "IR-O-U-0273",
+   "name": "Indian Institute of Technology Indore",
+   "score": 60.13,
+   "rank": 27
+  },
+  {
+   "id": "IR-O-U-0439",
+   "name": "Anna University",
+   "score": 60.06,
+   "rank": 29
+  },
+  {
+   "id": "IR-O-U-0467",
+   "name": "National Institute of Technology Tiruchirappalli",
+   "score": 60.05,
+   "rank": 30
+  },
+  {
+   "id": "IR-O-U-0701",
+   "name": "Indian Institute of Technology (Banaras Hindu University) Varanasi",
+   "score": 60.03,
+   "rank": 31
+  },
+  {
+   "id": "IR-O-U-0747",
+   "name": "Chandigarh University",
+   "score": 59.55,
+   "rank": 32
+  },
+  {
+   "id": "IR-O-U-0079",
+   "name": "Post Graduate Institute of Medical Education and Research",
+   "score": 59.15,
+   "rank": 33
+  },
+  {
+   "id": "IR-O-U-0357",
+   "name": "National Institute of Technology Rourkela",
+   "score": 58.55,
+   "rank": 34
+  },
+  {
+   "id": "IR-O-U-0205",
+   "name": "Indian Institute of Technology (Indian School of Mines)",
+   "score": 58.33,
+   "rank": 35
+  },
+  {
+   "id": "IR-O-U-0064",
+   "name": "Indian Institute of Technology Patna",
+   "score": 57.63,
+   "rank": 36
+  },
+  {
+   "id": "IR-O-U-0497",
+   "name": "Amity University",
+   "score": 57.49,
+   "rank": 37
+  },
+  {
+   "id": "IR-O-U-0222",
+   "name": "JSS Academy of Higher Education and Research",
+   "score": 57.43,
+   "rank": 38
+  },
+  {
+   "id": "IR-O-U-0139",
+   "name": "Indian Institute of Technology Gandhinagar",
+   "score": 57.01,
+   "rank": 39
+  },
+  {
+   "id": "IR-O-U-0329",
+   "name": "Symbiosis International",
+   "score": 56.86,
+   "rank": 40
+  },
+  {
+   "id": "IR-O-U-0006",
+   "name": "Andhra University, Visakhapatnam",
+   "score": 56.62,
+   "rank": 41
+  },
+  {
+   "id": "IR-O-U-0260",
+   "name": "Kerala University",
+   "score": 56.26,
+   "rank": 42
+  },
+  {
+   "id": "IR-O-U-0368",
+   "name": "Jawaharlal Institute of Post Graduate Medical Education & Research",
+   "score": 56.23,
+   "rank": 43
+  },
+  {
+   "id": "IR-O-I-1480",
+   "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+   "score": 56.21,
+   "rank": 44
+  },
+  {
+   "id": "IR-O-U-0263",
+   "name": "National Institute of Technology Calicut",
+   "score": 56.16,
+   "rank": 45
+  },
+  {
+   "id": "IR-O-U-0020",
+   "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+   "score": 55.99,
+   "rank": 46
+  },
+  {
+   "id": "IR-O-U-0570",
+   "name": "Calcutta University",
+   "score": 55.91,
+   "rank": 47
+  },
+  {
+   "id": "IR-O-U-0458",
+   "name": "Kalasalingam Academy of Research and Education",
+   "score": 55.68,
+   "rank": 48
+  },
+  {
+   "id": "IR-O-U-0379",
+   "name": "Lovely Professional University",
+   "score": 55.49,
+   "rank": 49
+  },
+  {
+   "id": "IR-O-U-0253",
+   "name": "Cochin University of Science and Technology",
+   "score": 55.38,
+   "rank": 50
+  },
+  {
+   "id": "IR-O-U-0476",
+   "name": "Shanmugha Arts Science Technology & Research Academy",
+   "score": 55.32,
+   "rank": 51
+  },
+  {
+   "id": "IR-O-U-0052",
+   "name": "Gauhati University",
+   "score": 55.27,
+   "rank": 52
+  },
+  {
+   "id": "IR-O-U-0027",
+   "name": "Osmania University",
+   "score": 55.24,
+   "rank": 53
+  },
+  {
+   "id": "IR-O-U-0237",
+   "name": "National Institute of Technology Karnataka, Surathkal",
+   "score": 55.21,
+   "rank": 54
+  },
+  {
+   "id": "IR-O-U-0305",
+   "name": "Indian Institute of Science Education & Research Pune",
+   "score": 54.9,
+   "rank": 55
+  },
+  {
+   "id": "IR-O-U-0378",
+   "name": "Indian Institute of Technology Ropar",
+   "score": 54.76,
+   "rank": 56
+  },
+  {
+   "id": "IR-O-U-0078",
+   "name": "Panjab University",
+   "score": 54.65,
+   "rank": 57
+  },
+  {
+   "id": "IR-O-U-0184",
+   "name": "Indian Institute of Technology Mandi",
+   "score": 54.52,
+   "rank": 58
+  },
+  {
+   "id": "IR-O-U-0196",
+   "name": "University of Kashmir",
+   "score": 54.31,
+   "rank": 59
+  },
+  {
+   "id": "IR-O-U-0236",
+   "name": "National Institute of Mental Health & Neuro Sciences, Bangalore",
+   "score": 54.28,
+   "rank": 60
+  },
+  {
+   "id": "IR-O-U-0448",
+   "name": "Bharathidasan University",
+   "score": 53.82,
+   "rank": 61
+  },
+  {
+   "id": "IR-O-U-0098",
+   "name": "Delhi Technological University",
+   "score": 53.74,
+   "rank": 62
+  },
+  {
+   "id": "IR-O-U-0025",
+   "name": "National Institute of Technology Warangal",
+   "score": 53.23,
+   "rank": 63
+  },
+  {
+   "id": "IR-O-U-0308",
+   "name": "Institute of Chemical Technology",
+   "score": 53.22,
+   "rank": 64
+  },
+  {
+   "id": "IR-O-U-0564",
+   "name": "UPES",
+   "score": 53.22,
+   "rank": 64
+  },
+  {
+   "id": "IR-O-U-0395",
+   "name": "Indian Institute of Technology Jodhpur",
+   "score": 53.17,
+   "rank": 66
+  },
+  {
+   "id": "IR-O-U-0572",
+   "name": "Indian Institute of Science Education & Research Kolkata",
+   "score": 53.04,
+   "rank": 67
+  },
+  {
+   "id": "IR-O-I-1357",
+   "name": "University of Madras",
+   "score": 52.89,
+   "rank": 68
+  },
+  {
+   "id": "IR-O-U-0498",
+   "name": "Babasheb Bhimrao Ambedkar University",
+   "score": 52.71,
+   "rank": 69
+  },
+  {
+   "id": "IR-O-U-0377",
+   "name": "Indian Institute of Science Education & Research, Mohali",
+   "score": 52.68,
+   "rank": 70
+  },
+  {
+   "id": "IR-O-I-1110",
+   "name": "Dr. D. Y. Patil Vidyapeeth",
+   "score": 52.67,
+   "rank": 71
+  },
+  {
+   "id": "IR-O-U-0555",
+   "name": "Graphic Era University",
+   "score": 52.44,
+   "rank": 72
+  },
+  {
+   "id": "IR-O-U-0435",
+   "name": "Alagappa University",
+   "score": 52.27,
+   "rank": 73
+  },
+  {
+   "id": "IR-O-U-0107",
+   "name": "Jamia Hamdard",
+   "score": 52.2,
+   "rank": 74
+  },
+  {
+   "id": "IR-O-U-0272",
+   "name": "Indian Institute of Science Education & Research Bhopal",
+   "score": 51.99,
+   "rank": 75
+  },
+  {
+   "id": "IR-O-U-0447",
+   "name": "Bharathiar University",
+   "score": 51.96,
+   "rank": 76
+  },
+  {
+   "id": "IR-O-U-0410",
+   "name": "Malaviya National Institute of Technology",
+   "score": 51.88,
+   "rank": 77
+  },
+  {
+   "id": "IR-O-U-0691",
+   "name": "All India Institute of Medical Sciences Rishikesh",
+   "score": 51.77,
+   "rank": 78
+  },
+  {
+   "id": "IR-O-U-0262",
+   "name": "Mahatma Gandhi University, Kottayam",
+   "score": 51.73,
+   "rank": 79
+  },
+  {
+   "id": "IR-O-U-0355",
+   "name": "Indian Institute of Technology Bhubaneswar",
+   "score": 51.16,
+   "rank": 80
+  },
+  {
+   "id": "IR-O-U-0381",
+   "name": "Punjab Agricultural University",
+   "score": 51.03,
+   "rank": 81
+  },
+  {
+   "id": "IR-O-C-16604",
+   "name": "Sri Sivasubramaniya Nadar College of Engineering",
+   "score": 51.01,
+   "rank": 82
+  },
+  {
+   "id": "IR-O-U-0523",
+   "name": "King George\\`s Medical University",
+   "score": 50.94,
+   "rank": 83
+  },
+  {
+   "id": "IR-O-U-0295",
+   "name": "Datta Meghe Institute of Higher Education and Research",
+   "score": 50.92,
+   "rank": 84
+  },
+  {
+   "id": "IR-O-U-0642",
+   "name": "Shiv Nadar University",
+   "score": 50.8,
+   "rank": 85
+  },
+  {
+   "id": "IR-O-U-0334",
+   "name": "Visvesvaraya National Institute of Technology, Nagpur",
+   "score": 50.14,
+   "rank": 86
+  },
+  {
+   "id": "IR-O-U-0195",
+   "name": "University of Jammu",
+   "score": 50.11,
+   "rank": 87
+  },
+  {
+   "id": "IR-O-U-0485",
+   "name": "Tamil Nadu Agricultural University",
+   "score": 50.03,
+   "rank": 88
+  },
+  {
+   "id": "IR-O-U-0014",
+   "name": "International Institute of Information Technology Hyderabad",
+   "score": 49.91,
+   "rank": 89
+  },
+  {
+   "id": "IR-O-U-0446",
+   "name": "Bharath Institute of Higher Education & Research",
+   "score": 49.85,
+   "rank": 90
+  },
+  {
+   "id": "IR-O-U-0323",
+   "name": "Savitribai Phule Pune University",
+   "score": 49.83,
+   "rank": 91
+  },
+  {
+   "id": "IR-O-U-0318",
+   "name": "Mumbai University",
+   "score": 49.8,
+   "rank": 92
+  },
+  {
+   "id": "IR-O-U-0474",
+   "name": "Sathyabama Institute of Science and Technology",
+   "score": 49.79,
+   "rank": 93
+  },
+  {
+   "id": "IR-O-U-0200",
+   "name": "Sher-e-Kashmir University of Agricultural Science and Technology of Kashmir",
+   "score": 49.75,
+   "rank": 94
+  },
+  {
+   "id": "IR-O-N-10",
+   "name": "SVKM\\`s Narsee Monjee Institute of Management Studies",
+   "score": 49.66,
+   "rank": 95
+  },
+  {
+   "id": "IR-O-U-0217",
+   "name": "Christ University",
+   "score": 49.65,
+   "rank": 96
+  },
+  {
+   "id": "IR-O-U-0055",
+   "name": "National Institute of Technology Silchar",
+   "score": 49.51,
+   "rank": 97
+  },
+  {
+   "id": "IR-O-U-0749",
+   "name": "Manipal University Jaipur",
+   "score": 49.38,
+   "rank": 98
+  },
+  {
+   "id": "IR-O-U-0739",
+   "name": "Madan Mohan Malaviya University of Technology",
+   "score": 49.11,
+   "rank": 99
+  },
+  {
+   "id": "IR-O-U-0688",
+   "name": "All India Institute of Medical Sciences Bhubaneswar",
+   "score": 49.04,
+   "rank": 100
+  }
+ ],
+ "Engineering": [
+  {
+   "id": "IR-E-U-0456",
+   "name": "Indian Institute of Technology Madras",
+   "score": 88.72,
+   "rank": 1
+  },
+  {
+   "id": "IR-E-I-1074",
+   "name": "Indian Institute of Technology Delhi",
+   "score": 85.74,
+   "rank": 2
+  },
+  {
+   "id": "IR-E-U-0306",
+   "name": "Indian Institute of Technology Bombay",
+   "score": 83.65,
+   "rank": 3
+  },
+  {
+   "id": "IR-E-I-1075",
+   "name": "Indian Institute of Technology Kanpur",
+   "score": 81.82,
+   "rank": 4
+  },
+  {
+   "id": "IR-E-U-0573",
+   "name": "Indian Institute of Technology Kharagpur",
+   "score": 78.69,
+   "rank": 5
+  },
+  {
+   "id": "IR-E-U-0560",
+   "name": "Indian Institute of Technology Roorkee",
+   "score": 75.44,
+   "rank": 6
+  },
+  {
+   "id": "IR-E-U-0013",
+   "name": "Indian Institute of Technology Hyderabad",
+   "score": 72.31,
+   "rank": 7
+  },
+  {
+   "id": "IR-E-U-0053",
+   "name": "Indian Institute of Technology Guwahati",
+   "score": 72.24,
+   "rank": 8
+  },
+  {
+   "id": "IR-E-U-0467",
+   "name": "National Institute of Technology Tiruchirappalli",
+   "score": 68.14,
+   "rank": 9
+  },
+  {
+   "id": "IR-E-U-0701",
+   "name": "Indian Institute of Technology (Banaras Hindu University) Varanasi",
+   "score": 67.24,
+   "rank": 10
+  },
+  {
+   "id": "IR-E-U-0391",
+   "name": "Birla Institute of Technology & Science -Pilani",
+   "score": 67.02,
+   "rank": 11
+  },
+  {
+   "id": "IR-E-U-0273",
+   "name": "Indian Institute of Technology Indore",
+   "score": 66.65,
+   "rank": 12
+  },
+  {
+   "id": "IR-E-U-0357",
+   "name": "National Institute of Technology Rourkela",
+   "score": 66.62,
+   "rank": 13
+  },
+  {
+   "id": "IR-E-U-0473",
+   "name": "S.R.M. Institute of Science and Technology",
+   "score": 65.83,
+   "rank": 14
+  },
+  {
+   "id": "IR-E-U-0205",
+   "name": "Indian Institute of Technology (Indian School of Mines)",
+   "score": 65.37,
+   "rank": 15
+  },
+  {
+   "id": "IR-E-U-0490",
+   "name": "Vellore Institute of Technology",
+   "score": 65.25,
+   "rank": 16
+  },
+  {
+   "id": "IR-E-U-0237",
+   "name": "National Institute of Technology Karnataka, Surathkal",
+   "score": 64.59,
+   "rank": 17
+  },
+  {
+   "id": "IR-E-U-0575",
+   "name": "Jadavpur University",
+   "score": 64.54,
+   "rank": 18
+  },
+  {
+   "id": "IR-E-U-0064",
+   "name": "Indian Institute of Technology Patna",
+   "score": 64.52,
+   "rank": 19
+  },
+  {
+   "id": "IR-E-U-0439",
+   "name": "Anna University",
+   "score": 63.51,
+   "rank": 20
+  },
+  {
+   "id": "IR-E-U-0263",
+   "name": "National Institute of Technology Calicut",
+   "score": 63.05,
+   "rank": 21
+  },
+  {
+   "id": "IR-E-U-0363",
+   "name": "Siksha \\`O\\` Anusandhan",
+   "score": 62.58,
+   "rank": 22
+  },
+  {
+   "id": "IR-E-U-0436",
+   "name": "Amrita Vishwa Vidyapeetham",
+   "score": 62.46,
+   "rank": 23
+  },
+  {
+   "id": "IR-E-U-0108",
+   "name": "Jamia Millia Islamia",
+   "score": 62.42,
+   "rank": 24
+  },
+  {
+   "id": "IR-E-U-0139",
+   "name": "Indian Institute of Technology Gandhinagar",
+   "score": 62.31,
+   "rank": 25
+  },
+  {
+   "id": "IR-E-U-0184",
+   "name": "Indian Institute of Technology Mandi",
+   "score": 62.08,
+   "rank": 26
+  },
+  {
+   "id": "IR-E-U-0395",
+   "name": "Indian Institute of Technology Jodhpur",
+   "score": 61.31,
+   "rank": 27
+  },
+  {
+   "id": "IR-E-U-0025",
+   "name": "National Institute of Technology Warangal",
+   "score": 61.05,
+   "rank": 28
+  },
+  {
+   "id": "IR-E-I-1480",
+   "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+   "score": 60.97,
+   "rank": 29
+  },
+  {
+   "id": "IR-E-U-0098",
+   "name": "Delhi Technological University",
+   "score": 60.85,
+   "rank": 30
+  },
+  {
+   "id": "IR-E-U-0747",
+   "name": "Chandigarh University",
+   "score": 60.46,
+   "rank": 31
+  },
+  {
+   "id": "IR-E-U-0378",
+   "name": "Indian Institute of Technology Ropar",
+   "score": 59.66,
+   "rank": 32
+  },
+  {
+   "id": "IR-E-U-0458",
+   "name": "Kalasalingam Academy of Research and Education",
+   "score": 59.03,
+   "rank": 33
+  },
+  {
+   "id": "IR-E-U-0496",
+   "name": "Aligarh Muslim University",
+   "score": 59.01,
+   "rank": 34
+  },
+  {
+   "id": "IR-E-U-0020",
+   "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+   "score": 58.95,
+   "rank": 35
+  },
+  {
+   "id": "IR-E-U-0356",
+   "name": "Kalinga Institute of Industrial Technology",
+   "score": 58.79,
+   "rank": 36
+  },
+  {
+   "id": "IR-E-U-0497",
+   "name": "Amity University",
+   "score": 58.53,
+   "rank": 37
+  },
+  {
+   "id": "IR-E-U-0014",
+   "name": "International Institute of Information Technology Hyderabad",
+   "score": 58.45,
+   "rank": 38
+  },
+  {
+   "id": "IR-E-U-0355",
+   "name": "Indian Institute of Technology Bhubaneswar",
+   "score": 58.22,
+   "rank": 39
+  },
+  {
+   "id": "IR-E-U-0476",
+   "name": "Shanmugha Arts Science Technology & Research Academy",
+   "score": 58.02,
+   "rank": 40
+  },
+  {
+   "id": "IR-E-U-0308",
+   "name": "Institute of Chemical Technology",
+   "score": 57.96,
+   "rank": 41
+  },
+  {
+   "id": "IR-E-U-0410",
+   "name": "Malaviya National Institute of Technology",
+   "score": 57.45,
+   "rank": 42
+  },
+  {
+   "id": "IR-E-U-0564",
+   "name": "UPES",
+   "score": 56.99,
+   "rank": 43
+  },
+  {
+   "id": "IR-E-U-0334",
+   "name": "Visvesvaraya National Institute of Technology, Nagpur",
+   "score": 56.58,
+   "rank": 44
+  },
+  {
+   "id": "IR-E-I-1441",
+   "name": "Saveetha Institute of Medical and Technical Sciences",
+   "score": 56.55,
+   "rank": 45
+  },
+  {
+   "id": "IR-E-U-0329",
+   "name": "Symbiosis International",
+   "score": 56.22,
+   "rank": 46
+  },
+  {
+   "id": "IR-E-C-16604",
+   "name": "Sri Sivasubramaniya Nadar College of Engineering",
+   "score": 56.08,
+   "rank": 47
+  },
+  {
+   "id": "IR-E-U-0379",
+   "name": "Lovely Professional University",
+   "score": 55.99,
+   "rank": 48
+  },
+  {
+   "id": "IR-E-U-0577",
+   "name": "National Institute of Technology Durgapur",
+   "score": 55.94,
+   "rank": 49
+  },
+  {
+   "id": "IR-E-U-0055",
+   "name": "National Institute of Technology Silchar",
+   "score": 55.91,
+   "rank": 50
+  },
+  {
+   "id": "IR-E-U-0202",
+   "name": "Birla Institute of Technology",
+   "score": 55.28,
+   "rank": 51
+  },
+  {
+   "id": "IR-E-U-0555",
+   "name": "Graphic Era University",
+   "score": 55.26,
+   "rank": 52
+  },
+  {
+   "id": "IR-E-U-0072",
+   "name": "National Institute of Technology Patna",
+   "score": 53.89,
+   "rank": 53
+  },
+  {
+   "id": "IR-E-U-0584",
+   "name": "Indian Institute of Engineering Science and Technology, Shibpur",
+   "score": 53.63,
+   "rank": 54
+  },
+  {
+   "id": "IR-E-U-0374",
+   "name": "Dr. B R Ambedkar National Institute of Technology, Jalandhar",
+   "score": 53.38,
+   "rank": 55
+  },
+  {
+   "id": "IR-E-U-0906",
+   "name": "Indian Institute of Technology Jammu",
+   "score": 53.08,
+   "rank": 56
+  },
+  {
+   "id": "IR-E-U-0844",
+   "name": "Indian Institute of Technology, Tirupati",
+   "score": 52.73,
+   "rank": 57
+  },
+  {
+   "id": "IR-E-U-0749",
+   "name": "Manipal University Jaipur",
+   "score": 52.69,
+   "rank": 58
+  },
+  {
+   "id": "IR-E-C-7252",
+   "name": "Manipal Institute of Technology",
+   "score": 52.55,
+   "rank": 59
+  },
+  {
+   "id": "IR-E-U-0739",
+   "name": "Madan Mohan Malaviya University of Technology",
+   "score": 52.45,
+   "rank": 60
+  },
+  {
+   "id": "IR-E-U-0255",
+   "name": "Indian Institute of Space Science and Technology",
+   "score": 52.44,
+   "rank": 61
+  },
+  {
+   "id": "IR-E-U-0530",
+   "name": "Motilal Nehru National Institute of Technology",
+   "score": 52.15,
+   "rank": 62
+  },
+  {
+   "id": "IR-E-U-0105",
+   "name": "Indraprastha Institute of Information Technology",
+   "score": 51.33,
+   "rank": 63
+  },
+  {
+   "id": "IR-E-U-0878",
+   "name": "Indian Institute of Technology Palakkad",
+   "score": 51.2,
+   "rank": 64
+  },
+  {
+   "id": "IR-E-U-0622",
+   "name": "National Institute of Technology Delhi",
+   "score": 50.79,
+   "rank": 65
+  },
+  {
+   "id": "IR-E-U-0149",
+   "name": "Sardar Vallabhbhai National Institute of Technology",
+   "score": 50.77,
+   "rank": 66
+  },
+  {
+   "id": "IR-E-C-37013",
+   "name": "PSG College of Technology",
+   "score": 50.64,
+   "rank": 67
+  },
+  {
+   "id": "IR-E-U-0474",
+   "name": "Sathyabama Institute of Science and Technology",
+   "score": 50.64,
+   "rank": 67
+  },
+  {
+   "id": "IR-E-U-0221",
+   "name": "International Institute of Information Technology Bangalore",
+   "score": 50.46,
+   "rank": 69
+  },
+  {
+   "id": "IR-E-C-6379",
+   "name": "Netaji Subhas University of Technology (NSUT)",
+   "score": 50.43,
+   "rank": 70
+  },
+  {
+   "id": "IR-E-U-0389",
+   "name": "Banasthali Vidyapith",
+   "score": 50.38,
+   "rank": 71
+  },
+  {
+   "id": "IR-E-U-0946",
+   "name": "Indian Institute of Technology Bhilai",
+   "score": 50.37,
+   "rank": 72
+  },
+  {
+   "id": "IR-E-U-0197",
+   "name": "National Institute of Technology Srinagar",
+   "score": 50.23,
+   "rank": 73
+  },
+  {
+   "id": "IR-E-U-0042",
+   "name": "University of Hyderabad",
+   "score": 49.36,
+   "rank": 74
+  },
+  {
+   "id": "IR-E-C-1331",
+   "name": "M. S. Ramaiah Institute of Technology",
+   "score": 49.26,
+   "rank": 75
+  },
+  {
+   "id": "IR-E-U-0217",
+   "name": "Christ University",
+   "score": 49.03,
+   "rank": 76
+  },
+  {
+   "id": "IR-E-U-0899",
+   "name": "Indian Institute of Technology Dharwad",
+   "score": 48.61,
+   "rank": 77
+  },
+  {
+   "id": "IR-E-U-0535",
+   "name": "Rajiv Gandhi Institute of Petroleum Technology",
+   "score": 48.52,
+   "rank": 78
+  },
+  {
+   "id": "IR-E-U-0384",
+   "name": "Sant Longowal Institute of Engineering & Technology",
+   "score": 48.42,
+   "rank": 79
+  },
+  {
+   "id": "IR-E-U-0043",
+   "name": "Vignan's Foundation for Science, Technology and Research",
+   "score": 48.27,
+   "rank": 80
+  },
+  {
+   "id": "IR-E-U-0284",
+   "name": "Maulana Azad National Institute of Technology",
+   "score": 48.26,
+   "rank": 81
+  },
+  {
+   "id": "IR-E-U-0207",
+   "name": "National Institute of Technology, Jamshedpur",
+   "score": 48.25,
+   "rank": 82
+  },
+  {
+   "id": "IR-E-U-0619",
+   "name": "National Institute of Technology Meghalaya",
+   "score": 48.21,
+   "rank": 83
+  },
+  {
+   "id": "IR-E-U-0223",
+   "name": "Jain university,Bangalore",
+   "score": 48.01,
+   "rank": 84
+  },
+  {
+   "id": "IR-E-U-0172",
+   "name": "National Institute of Technology Kurukshetra",
+   "score": 47.98,
+   "rank": 85
+  },
+  {
+   "id": "IR-E-U-0092",
+   "name": "National Institute of Technology, Raipur",
+   "score": 47.59,
+   "rank": 86
+  },
+  {
+   "id": "IR-E-U-0489",
+   "name": "Vel Tech Rangarajan Dr. Sagunthala R & D Institute of Science and Technology",
+   "score": 47.43,
+   "rank": 87
+  },
+  {
+   "id": "IR-E-C-24004",
+   "name": "AU College of Engineering (A)",
+   "score": 47.37,
+   "rank": 88
+  },
+  {
+   "id": "IR-E-U-0373",
+   "name": "Chitkara University",
+   "score": 47.34,
+   "rank": 89
+  },
+  {
+   "id": "IR-E-U-1257",
+   "name": "COEP Technological University",
+   "score": 47.31,
+   "rank": 90
+  },
+  {
+   "id": "IR-E-C-19754",
+   "name": "SR University",
+   "score": 47.16,
+   "rank": 91
+  },
+  {
+   "id": "IR-E-U-0297",
+   "name": "Defence Institute of Advanced Technology",
+   "score": 46.98,
+   "rank": 92
+  },
+  {
+   "id": "IR-E-U-0078",
+   "name": "Panjab University",
+   "score": 46.9,
+   "rank": 93
+  },
+  {
+   "id": "IR-E-U-0017",
+   "name": "Jawaharlal Nehru Technological University",
+   "score": 46.74,
+   "rank": 94
+  },
+  {
+   "id": "IR-E-C-30045",
+   "name": "C.V. Raman Global University, Odisha",
+   "score": 46.62,
+   "rank": 95
+  },
+  {
+   "id": "IR-E-U-0267",
+   "name": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management",
+   "score": 46.25,
+   "rank": 96
+  },
+  {
+   "id": "IR-E-U-0189",
+   "name": "National Institute of Technology Hamirpur",
+   "score": 46.1,
+   "rank": 97
+  },
+  {
+   "id": "IR-E-U-0147",
+   "name": "Pandit Deendayal Energy University",
+   "score": 45.97,
+   "rank": 98
+  },
+  {
+   "id": "IR-E-U-0621",
+   "name": "National Institute of Technology Puducherry",
+   "score": 45.83,
+   "rank": 99
+  },
+  {
+   "id": "IR-E-C-36995",
+   "name": "Sri Krishna College of Engineering and Technology",
+   "score": 45.55,
+   "rank": 100
+  }
+ ],
+ "Management": [
+  {
+   "id": "IR-M-S-8890",
+   "name": "Indian Institute of Management Ahmedabad",
+   "score": 83.29,
+   "rank": 1
+  },
+  {
+   "id": "IR-M-S-8903",
+   "name": "Indian Institute of Management Bangalore",
+   "score": 81.56,
+   "rank": 2
+  },
+  {
+   "id": "IR-M-S-8909",
+   "name": "Indian Institute of Management Kozhikode",
+   "score": 79.85,
+   "rank": 3
+  },
+  {
+   "id": "IR-M-I-1074",
+   "name": "Indian Institute of Technology Delhi",
+   "score": 78.94,
+   "rank": 4
+  },
+  {
+   "id": "IR-M-S-8959",
+   "name": "Indian Institute of Management Lucknow",
+   "score": 77.97,
+   "rank": 5
+  },
+  {
+   "id": "IR-M-S-8931",
+   "name": "Indian Institute of Management, Mumbai",
+   "score": 77.58,
+   "rank": 6
+  },
+  {
+   "id": "IR-M-S-8972",
+   "name": "Indian Institute of Management Calcutta",
+   "score": 77.34,
+   "rank": 7
+  },
+  {
+   "id": "IR-M-S-8918",
+   "name": "Indian Institute of Management Indore",
+   "score": 75.68,
+   "rank": 8
+  },
+  {
+   "id": "IR-M-I-1170",
+   "name": "Management Development Institute",
+   "score": 71.96,
+   "rank": 9
+  },
+  {
+   "id": "IR-M-S-132",
+   "name": "XLRI - Xavier School of Management",
+   "score": 70.63,
+   "rank": 10
+  },
+  {
+   "id": "IR-M-C-19343",
+   "name": "Symbiosis Institute of Business Management",
+   "score": 67.9,
+   "rank": 11
+  },
+  {
+   "id": "IR-M-U-0573",
+   "name": "Indian Institute of Technology Kharagpur",
+   "score": 66.97,
+   "rank": 12
+  },
+  {
+   "id": "IR-M-U-0456",
+   "name": "Indian Institute of Technology Madras",
+   "score": 66.5,
+   "rank": 13
+  },
+  {
+   "id": "IR-M-U-0306",
+   "name": "Indian Institute of Technology Bombay",
+   "score": 65.82,
+   "rank": 14
+  },
+  {
+   "id": "IR-M-S-8868",
+   "name": "Indian Institute of Management Raipur",
+   "score": 65.03,
+   "rank": 15
+  },
+  {
+   "id": "IR-M-S-8948",
+   "name": "Indian Institute of Management Tiruchirappalli",
+   "score": 64.95,
+   "rank": 16
+  },
+  {
+   "id": "IR-M-U-0102",
+   "name": "Indian Institute of Foreign Trade",
+   "score": 62.93,
+   "rank": 17
+  },
+  {
+   "id": "IR-M-S-8904",
+   "name": "Indian Institute of Management Ranchi",
+   "score": 62.77,
+   "rank": 18
+  },
+  {
+   "id": "IR-M-S-8895",
+   "name": "Indian Institute of Management Rohtak",
+   "score": 62.6,
+   "rank": 19
+  },
+  {
+   "id": "IR-M-I-1044",
+   "name": "S. P. Jain Institute of Management and Research",
+   "score": 62.06,
+   "rank": 20
+  },
+  {
+   "id": "IR-M-S-8942",
+   "name": "Indian Institute of Management Udaipur",
+   "score": 61.79,
+   "rank": 21
+  },
+  {
+   "id": "IR-M-U-0560",
+   "name": "Indian Institute of Technology Roorkee",
+   "score": 61.77,
+   "rank": 22
+  },
+  {
+   "id": "IR-M-S-8967",
+   "name": "Indian Institute of Management Kashipur",
+   "score": 61.74,
+   "rank": 23
+  },
+  {
+   "id": "IR-M-N-10",
+   "name": "SVKM\\`s Narsee Monjee Institute of Management Studies",
+   "score": 60.99,
+   "rank": 24
+  },
+  {
+   "id": "IR-M-S-15962",
+   "name": "Indian Institute of Management",
+   "score": 60.88,
+   "rank": 25
+  },
+  {
+   "id": "IR-M-U-0436",
+   "name": "Amrita Vishwa Vidyapeetham",
+   "score": 60.25,
+   "rank": 26
+  },
+  {
+   "id": "IR-M-I-1075",
+   "name": "Indian Institute of Technology Kanpur",
+   "score": 60.15,
+   "rank": 27
+  },
+  {
+   "id": "IR-M-U-0108",
+   "name": "Jamia Millia Islamia",
+   "score": 60.06,
+   "rank": 28
+  },
+  {
+   "id": "IR-M-U-1007",
+   "name": "Indian Institute of Management Visakhapatnam",
+   "score": 59.95,
+   "rank": 29
+  },
+  {
+   "id": "IR-M-S-394",
+   "name": "Institute of Management Technology",
+   "score": 59.85,
+   "rank": 30
+  },
+  {
+   "id": "IR-M-U-1006",
+   "name": "Indian Institute of Management Bodh Gaya",
+   "score": 59.65,
+   "rank": 31
+  },
+  {
+   "id": "IR-M-U-0747",
+   "name": "Chandigarh University",
+   "score": 59.4,
+   "rank": 32
+  },
+  {
+   "id": "IR-M-S-14875",
+   "name": "MICA",
+   "score": 59.22,
+   "rank": 33
+  },
+  {
+   "id": "IR-M-S-6",
+   "name": "Indian Institute of Management Sambalpur",
+   "score": 58.59,
+   "rank": 34
+  },
+  {
+   "id": "IR-M-U-1004",
+   "name": "Indian Institute of Management Jammu (IIMJ)",
+   "score": 58.5,
+   "rank": 35
+  },
+  {
+   "id": "IR-M-U-0564",
+   "name": "UPES",
+   "score": 58.33,
+   "rank": 36
+  },
+  {
+   "id": "IR-M-N-16",
+   "name": "Great Lakes Institute of Management",
+   "score": 58.05,
+   "rank": 37
+  },
+  {
+   "id": "IR-M-S-8937",
+   "name": "Indian Institute of Management Shillong",
+   "score": 57.7,
+   "rank": 38
+  },
+  {
+   "id": "IR-M-S-156",
+   "name": "T. A. Pai Management Institute Manipal",
+   "score": 57.13,
+   "rank": 39
+  },
+  {
+   "id": "IR-M-I-1064",
+   "name": "IMI Delhi",
+   "score": 56.59,
+   "rank": 40
+  },
+  {
+   "id": "IR-M-S-3283",
+   "name": "Jaipuria Institute of Management",
+   "score": 56.46,
+   "rank": 41
+  },
+  {
+   "id": "IR-M-I-1408",
+   "name": "IMI Kolkata",
+   "score": 55.42,
+   "rank": 42
+  },
+  {
+   "id": "IR-M-S-87",
+   "name": "Goa Institute of Management",
+   "score": 55.27,
+   "rank": 43
+  },
+  {
+   "id": "IR-M-U-0379",
+   "name": "Lovely Professional University",
+   "score": 55.0,
+   "rank": 44
+  },
+  {
+   "id": "IR-M-U-0715",
+   "name": "XIM University",
+   "score": 54.73,
+   "rank": 45
+  },
+  {
+   "id": "IR-M-U-0012",
+   "name": "ICFAI Foundation for Higher Education, Hyderabad",
+   "score": 54.4,
+   "rank": 46
+  },
+  {
+   "id": "IR-M-I-1480",
+   "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+   "score": 54.4,
+   "rank": 46
+  },
+  {
+   "id": "IR-M-U-0205",
+   "name": "Indian Institute of Technology (Indian School of Mines)",
+   "score": 54.34,
+   "rank": 48
+  },
+  {
+   "id": "IR-M-U-0497",
+   "name": "Amity University",
+   "score": 54.15,
+   "rank": 49
+  },
+  {
+   "id": "IR-M-S-17295",
+   "name": "Great Lakes Institute of Management",
+   "score": 54.08,
+   "rank": 50
+  },
+  {
+   "id": "IR-M-S-15911",
+   "name": "Indian Institute of Management Sirmaur",
+   "score": 54.03,
+   "rank": 51
+  },
+  {
+   "id": "IR-M-U-0555",
+   "name": "Graphic Era University",
+   "score": 53.98,
+   "rank": 52
+  },
+  {
+   "id": "IR-M-U-0146",
+   "name": "Nirma University",
+   "score": 53.48,
+   "rank": 53
+  },
+  {
+   "id": "IR-M-S-92",
+   "name": "Institute of Rural Management Anand",
+   "score": 53.34,
+   "rank": 54
+  },
+  {
+   "id": "IR-M-S-331",
+   "name": "Loyola Institute of Business Administration",
+   "score": 53.12,
+   "rank": 55
+  },
+  {
+   "id": "IR-M-U-0473",
+   "name": "S.R.M. Institute of Science and Technology",
+   "score": 52.74,
+   "rank": 56
+  },
+  {
+   "id": "IR-M-U-0217",
+   "name": "Christ University",
+   "score": 52.47,
+   "rank": 57
+  },
+  {
+   "id": "IR-M-U-0467",
+   "name": "National Institute of Technology Tiruchirappalli",
+   "score": 52.47,
+   "rank": 57
+  },
+  {
+   "id": "IR-M-I-1066",
+   "name": "Fore School of Management",
+   "score": 52.23,
+   "rank": 59
+  },
+  {
+   "id": "IR-M-U-0500",
+   "name": "Banaras Hindu University",
+   "score": 52.14,
+   "rank": 60
+  },
+  {
+   "id": "IR-M-S-354",
+   "name": "Birla Institute of Management Technology",
+   "score": 52.09,
+   "rank": 61
+  },
+  {
+   "id": "IR-M-U-0410",
+   "name": "Malaviya National Institute of Technology",
+   "score": 52.07,
+   "rank": 62
+  },
+  {
+   "id": "IR-M-I-1441",
+   "name": "Saveetha Institute of Medical and Technical Sciences",
+   "score": 52.01,
+   "rank": 63
+  },
+  {
+   "id": "IR-M-S-16881",
+   "name": "Indian Institute of Management, Amritsar",
+   "score": 51.7,
+   "rank": 64
+  },
+  {
+   "id": "IR-M-S-220",
+   "name": "K.J.Somaiya Institute of Management",
+   "score": 51.28,
+   "rank": 65
+  },
+  {
+   "id": "IR-M-U-0363",
+   "name": "Siksha \\`O\\` Anusandhan",
+   "score": 50.88,
+   "rank": 66
+  },
+  {
+   "id": "IR-M-S-419",
+   "name": "Jaipuria Institute of Management, Lucknow",
+   "score": 50.86,
+   "rank": 67
+  },
+  {
+   "id": "IR-M-U-0356",
+   "name": "Kalinga Institute of Industrial Technology",
+   "score": 50.68,
+   "rank": 68
+  },
+  {
+   "id": "IR-M-U-0496",
+   "name": "Aligarh Muslim University",
+   "score": 49.95,
+   "rank": 69
+  },
+  {
+   "id": "IR-M-U-0020",
+   "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+   "score": 49.89,
+   "rank": 70
+  },
+  {
+   "id": "IR-M-U-0213",
+   "name": "Alliance University",
+   "score": 49.85,
+   "rank": 71
+  },
+  {
+   "id": "IR-M-I-1132",
+   "name": "Institute of Management Technology",
+   "score": 49.38,
+   "rank": 72
+  },
+  {
+   "id": "IR-M-U-0223",
+   "name": "Jain university,Bangalore",
+   "score": 49.28,
+   "rank": 73
+  },
+  {
+   "id": "IR-M-S-309",
+   "name": "Jaipuria Institute of Management",
+   "score": 49.26,
+   "rank": 74
+  },
+  {
+   "id": "IR-M-S-19472",
+   "name": "Prin. L.N. Welingkar Institute of Management Development and Research (PGDM)",
+   "score": 49.08,
+   "rank": 75
+  },
+  {
+   "id": "IR-M-U-0099",
+   "name": "Guru Gobind Singh Indraprastha University",
+   "score": 48.88,
+   "rank": 76
+  },
+  {
+   "id": "IR-M-U-0735",
+   "name": "BML Munjal University",
+   "score": 48.41,
+   "rank": 77
+  },
+  {
+   "id": "IR-M-U-0373",
+   "name": "Chitkara University",
+   "score": 48.3,
+   "rank": 78
+  },
+  {
+   "id": "IR-M-U-0498",
+   "name": "Babasheb Bhimrao Ambedkar University",
+   "score": 48.13,
+   "rank": 79
+  },
+  {
+   "id": "IR-M-C-36557",
+   "name": "Thiagarajar School of Management",
+   "score": 48.05,
+   "rank": 80
+  },
+  {
+   "id": "IR-M-U-0749",
+   "name": "Manipal University Jaipur",
+   "score": 47.56,
+   "rank": 81
+  },
+  {
+   "id": "IR-M-U-0253",
+   "name": "Cochin University of Science and Technology",
+   "score": 47.47,
+   "rank": 82
+  },
+  {
+   "id": "IR-M-U-0739",
+   "name": "Madan Mohan Malaviya University of Technology",
+   "score": 47.46,
+   "rank": 83
+  },
+  {
+   "id": "IR-M-C-37013",
+   "name": "PSG College of Technology",
+   "score": 47.38,
+   "rank": 84
+  },
+  {
+   "id": "IR-M-U-0263",
+   "name": "National Institute of Technology Calicut",
+   "score": 47.3,
+   "rank": 85
+  },
+  {
+   "id": "IR-M-S-78",
+   "name": "New Delhi Institute of Management",
+   "score": 47.25,
+   "rank": 86
+  },
+  {
+   "id": "IR-M-U-0107",
+   "name": "Jamia Hamdard",
+   "score": 47.1,
+   "rank": 87
+  },
+  {
+   "id": "IR-M-U-0439",
+   "name": "Anna University",
+   "score": 46.92,
+   "rank": 88
+  },
+  {
+   "id": "IR-M-U-0147",
+   "name": "Pandit Deendayal Energy University",
+   "score": 46.81,
+   "rank": 89
+  },
+  {
+   "id": "IR-M-C-32855",
+   "name": "Jagan Institute of Management Studies",
+   "score": 46.63,
+   "rank": 90
+  },
+  {
+   "id": "IR-M-S-164",
+   "name": "Rajagiri Business School",
+   "score": 46.62,
+   "rank": 91
+  },
+  {
+   "id": "IR-M-U-0078",
+   "name": "Panjab University",
+   "score": 46.31,
+   "rank": 92
+  },
+  {
+   "id": "IR-M-U-0267",
+   "name": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management",
+   "score": 46.3,
+   "rank": 93
+  },
+  {
+   "id": "IR-M-I-1124",
+   "name": "IMI Bhubaneswar",
+   "score": 46.24,
+   "rank": 94
+  },
+  {
+   "id": "IR-M-S-14553",
+   "name": "National Institute of Agricultural Extension Management",
+   "score": 45.48,
+   "rank": 95
+  },
+  {
+   "id": "IR-M-N-4",
+   "name": "Bharathidasan Institute of Management",
+   "score": 45.36,
+   "rank": 96
+  },
+  {
+   "id": "IR-M-U-0202",
+   "name": "Birla Institute of Technology",
+   "score": 45.25,
+   "rank": 97
+  },
+  {
+   "id": "IR-M-U-0395",
+   "name": "Indian Institute of Technology Jodhpur",
+   "score": 45.02,
+   "rank": 98
+  },
+  {
+   "id": "IR-M-I-1048",
+   "name": "Institute of Management Technology, Nagpur",
+   "score": 44.93,
+   "rank": 99
+  },
+  {
+   "id": "IR-M-U-0524",
+   "name": "University of Lucknow",
+   "score": 44.53,
+   "rank": 100
+  }
+ ],
+ "University": [
+  {
+   "id": "IR-O-U-0220",
+   "name": "Indian Institute of Science",
+   "score": 85.05,
+   "rank": 1
+  },
+  {
+   "id": "IR-O-U-0109",
+   "name": "Jawaharlal Nehru University",
+   "score": 71.0,
+   "rank": 2
+  },
+  {
+   "id": "IR-O-U-0234",
+   "name": "Manipal Academy of Higher Education-Manipal",
+   "score": 69.25,
+   "rank": 3
+  },
+  {
+   "id": "IR-O-U-0108",
+   "name": "Jamia Millia Islamia",
+   "score": 69.1,
+   "rank": 4
+  },
+  {
+   "id": "IR-O-U-0120",
+   "name": "University of Delhi",
+   "score": 67.38,
+   "rank": 5
+  },
+  {
+   "id": "IR-O-U-0500",
+   "name": "Banaras Hindu University",
+   "score": 67.28,
+   "rank": 6
+  },
+  {
+   "id": "IR-O-U-0391",
+   "name": "Birla Institute of Technology & Science -Pilani",
+   "score": 67.24,
+   "rank": 7
+  },
+  {
+   "id": "IR-O-U-0436",
+   "name": "Amrita Vishwa Vidyapeetham",
+   "score": 67.05,
+   "rank": 8
+  },
+  {
+   "id": "IR-O-U-0575",
+   "name": "Jadavpur University",
+   "score": 65.42,
+   "rank": 9
+  },
+  {
+   "id": "IR-O-U-0496",
+   "name": "Aligarh Muslim University",
+   "score": 65.35,
+   "rank": 10
+  },
+  {
+   "id": "IR-O-U-0473",
+   "name": "S.R.M. Institute of Science and Technology",
+   "score": 65.26,
+   "rank": 11
+  },
+  {
+   "id": "IR-O-U-0304",
+   "name": "Homi Bhabha National Institute",
+   "score": 65.08,
+   "rank": 12
+  },
+  {
+   "id": "IR-O-I-1441",
+   "name": "Saveetha Institute of Medical and Technical Sciences",
+   "score": 65.04,
+   "rank": 13
+  },
+  {
+   "id": "IR-O-U-0490",
+   "name": "Vellore Institute of Technology",
+   "score": 64.64,
+   "rank": 14
+  },
+  {
+   "id": "IR-O-U-0363",
+   "name": "Siksha \\`O\\` Anusandhan",
+   "score": 63.14,
+   "rank": 15
+  },
+  {
+   "id": "IR-O-U-0101",
+   "name": "Indian Agricultural Research Institute",
+   "score": 62.89,
+   "rank": 16
+  },
+  {
+   "id": "IR-O-U-0356",
+   "name": "Kalinga Institute of Industrial Technology",
+   "score": 62.87,
+   "rank": 17
+  },
+  {
+   "id": "IR-O-U-0042",
+   "name": "University of Hyderabad",
+   "score": 61.83,
+   "rank": 18
+  },
+  {
+   "id": "IR-O-U-0747",
+   "name": "Chandigarh University",
+   "score": 61.27,
+   "rank": 19
+  },
+  {
+   "id": "IR-O-U-0439",
+   "name": "Anna University",
+   "score": 61.22,
+   "rank": 20
+  },
+  {
+   "id": "IR-O-U-0222",
+   "name": "JSS Academy of Higher Education and Research",
+   "score": 60.0,
+   "rank": 21
+  },
+  {
+   "id": "IR-O-U-0497",
+   "name": "Amity University",
+   "score": 59.68,
+   "rank": 22
+  },
+  {
+   "id": "IR-O-U-0006",
+   "name": "Andhra University, Visakhapatnam",
+   "score": 59.2,
+   "rank": 23
+  },
+  {
+   "id": "IR-O-U-0329",
+   "name": "Symbiosis International",
+   "score": 59.16,
+   "rank": 24
+  },
+  {
+   "id": "IR-O-U-0260",
+   "name": "Kerala University",
+   "score": 59.05,
+   "rank": 25
+  },
+  {
+   "id": "IR-O-I-1480",
+   "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-university)",
+   "score": 58.87,
+   "rank": 26
+  },
+  {
+   "id": "IR-O-U-0020",
+   "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+   "score": 58.87,
+   "rank": 26
+  },
+  {
+   "id": "IR-O-U-0458",
+   "name": "Kalasalingam Academy of Research and Education",
+   "score": 58.37,
+   "rank": 28
+  },
+  {
+   "id": "IR-O-U-0476",
+   "name": "Shanmugha Arts Science Technology & Research Academy",
+   "score": 58.06,
+   "rank": 29
+  },
+  {
+   "id": "IR-O-U-0027",
+   "name": "Osmania University",
+   "score": 57.94,
+   "rank": 30
+  },
+  {
+   "id": "IR-O-U-0379",
+   "name": "Lovely Professional University",
+   "score": 57.77,
+   "rank": 31
+  },
+  {
+   "id": "IR-O-U-0253",
+   "name": "Cochin University of Science and Technology",
+   "score": 57.55,
+   "rank": 32
+  },
+  {
+   "id": "IR-O-U-0052",
+   "name": "Gauhati University",
+   "score": 57.37,
+   "rank": 33
+  },
+  {
+   "id": "IR-O-U-0196",
+   "name": "University of Kashmir",
+   "score": 57.13,
+   "rank": 34
+  },
+  {
+   "id": "IR-O-U-0078",
+   "name": "Panjab University",
+   "score": 56.88,
+   "rank": 35
+  },
+  {
+   "id": "IR-O-U-0448",
+   "name": "Bharathidasan University",
+   "score": 55.85,
+   "rank": 36
+  },
+  {
+   "id": "IR-O-U-0498",
+   "name": "Babasheb Bhimrao Ambedkar University",
+   "score": 55.55,
+   "rank": 37
+  },
+  {
+   "id": "IR-O-I-1357",
+   "name": "University of Madras",
+   "score": 55.23,
+   "rank": 38
+  },
+  {
+   "id": "IR-O-U-0570",
+   "name": "Calcutta University",
+   "score": 55.17,
+   "rank": 39
+  },
+  {
+   "id": "IR-O-U-0308",
+   "name": "Institute of Chemical Technology",
+   "score": 55.13,
+   "rank": 40
+  },
+  {
+   "id": "IR-O-I-1110",
+   "name": "Dr. D. Y. Patil Vidyapeeth",
+   "score": 54.9,
+   "rank": 41
+  },
+  {
+   "id": "IR-O-U-0098",
+   "name": "Delhi Technological University",
+   "score": 54.88,
+   "rank": 42
+  },
+  {
+   "id": "IR-O-U-0262",
+   "name": "Mahatma Gandhi University, Kottayam",
+   "score": 54.61,
+   "rank": 43
+  },
+  {
+   "id": "IR-O-U-0435",
+   "name": "Alagappa University",
+   "score": 54.45,
+   "rank": 44
+  },
+  {
+   "id": "IR-O-U-0564",
+   "name": "UPES",
+   "score": 54.44,
+   "rank": 45
+  },
+  {
+   "id": "IR-O-U-0447",
+   "name": "Bharathiar University",
+   "score": 54.42,
+   "rank": 46
+  },
+  {
+   "id": "IR-O-U-0107",
+   "name": "Jamia Hamdard",
+   "score": 54.1,
+   "rank": 47
+  },
+  {
+   "id": "IR-O-U-0555",
+   "name": "Graphic Era University",
+   "score": 53.92,
+   "rank": 48
+  },
+  {
+   "id": "IR-O-U-0295",
+   "name": "Datta Meghe Institute of Higher Education and Research",
+   "score": 53.91,
+   "rank": 49
+  },
+  {
+   "id": "IR-O-U-0523",
+   "name": "King George\\`s Medical University",
+   "score": 53.13,
+   "rank": 50
+  },
+  {
+   "id": "IR-O-U-0195",
+   "name": "University of Jammu",
+   "score": 53.01,
+   "rank": 51
+  },
+  {
+   "id": "IR-O-N-10",
+   "name": "SVKM\\`s Narsee Monjee Institute of Management Studies",
+   "score": 52.54,
+   "rank": 52
+  },
+  {
+   "id": "IR-O-U-0474",
+   "name": "Sathyabama Institute of Science and Technology",
+   "score": 52.52,
+   "rank": 53
+  },
+  {
+   "id": "IR-O-U-0318",
+   "name": "Mumbai University",
+   "score": 52.48,
+   "rank": 54
+  },
+  {
+   "id": "IR-O-U-0014",
+   "name": "International Institute of Information Technology Hyderabad",
+   "score": 52.34,
+   "rank": 55
+  },
+  {
+   "id": "IR-O-U-0323",
+   "name": "Savitribai Phule Pune University",
+   "score": 52.33,
+   "rank": 56
+  },
+  {
+   "id": "IR-O-U-0642",
+   "name": "Shiv Nadar University",
+   "score": 52.18,
+   "rank": 57
+  },
+  {
+   "id": "IR-O-U-0749",
+   "name": "Manipal University Jaipur",
+   "score": 51.57,
+   "rank": 58
+  },
+  {
+   "id": "IR-O-I-1361",
+   "name": "Bharati Vidyapeeth",
+   "score": 51.37,
+   "rank": 59
+  },
+  {
+   "id": "IR-O-I-1486",
+   "name": "Sri Ramachandra Institute of Higher Education and Research",
+   "score": 51.35,
+   "rank": 60
+  },
+  {
+   "id": "IR-O-U-0451",
+   "name": "Chettinad Academy of Research and Education",
+   "score": 51.06,
+   "rank": 61
+  },
+  {
+   "id": "IR-O-U-0223",
+   "name": "Jain university,Bangalore",
+   "score": 50.95,
+   "rank": 62
+  },
+  {
+   "id": "IR-O-U-0217",
+   "name": "Christ University",
+   "score": 50.92,
+   "rank": 63
+  },
+  {
+   "id": "IR-O-U-0381",
+   "name": "Punjab Agricultural University",
+   "score": 50.84,
+   "rank": 64
+  },
+  {
+   "id": "IR-O-U-0215",
+   "name": "Bangalore University",
+   "score": 50.72,
+   "rank": 65
+  },
+  {
+   "id": "IR-O-U-0389",
+   "name": "Banasthali Vidyapith",
+   "score": 50.65,
+   "rank": 66
+  },
+  {
+   "id": "IR-O-U-0370",
+   "name": "Sri Balaji Vidyapeeth Mahatma Gandhi Medical College Campus",
+   "score": 50.46,
+   "rank": 67
+  },
+  {
+   "id": "IR-O-U-0739",
+   "name": "Madan Mohan Malaviya University of Technology",
+   "score": 50.35,
+   "rank": 68
+  },
+  {
+   "id": "IR-O-U-0190",
+   "name": "Shoolini University of Biotechnology and Management Sciences",
+   "score": 50.16,
+   "rank": 69
+  },
+  {
+   "id": "IR-O-U-0043",
+   "name": "Vignan's Foundation for Science, Technology and Research",
+   "score": 50.06,
+   "rank": 70
+  },
+  {
+   "id": "IR-O-U-0235",
+   "name": "Mysore University",
+   "score": 49.98,
+   "rank": 71
+  },
+  {
+   "id": "IR-O-U-0331",
+   "name": "Tata Institute of Social Sciences",
+   "score": 49.89,
+   "rank": 72
+  },
+  {
+   "id": "IR-O-U-0485",
+   "name": "Tamil Nadu Agricultural University",
+   "score": 49.8,
+   "rank": 73
+  },
+  {
+   "id": "IR-O-U-0136",
+   "name": "Gujarat University",
+   "score": 49.74,
+   "rank": 74
+  },
+  {
+   "id": "IR-O-U-0200",
+   "name": "Sher-e-Kashmir University of Agricultural Science and Technology of Kashmir",
+   "score": 49.7,
+   "rank": 75
+  },
+  {
+   "id": "IR-O-U-0446",
+   "name": "Bharath Institute of Higher Education & Research",
+   "score": 49.59,
+   "rank": 76
+  },
+  {
+   "id": "IR-O-U-0372",
+   "name": "Central University of Punjab",
+   "score": 49.53,
+   "rank": 77
+  },
+  {
+   "id": "IR-O-U-0373",
+   "name": "Chitkara University",
+   "score": 49.32,
+   "rank": 78
+  },
+  {
+   "id": "IR-O-U-0056",
+   "name": "Tezpur University",
+   "score": 49.31,
+   "rank": 79
+  },
+  {
+   "id": "IR-O-U-0239",
+   "name": "NITTE",
+   "score": 49.26,
+   "rank": 80
+  },
+  {
+   "id": "IR-O-U-0017",
+   "name": "Jawaharlal Nehru Technological University",
+   "score": 49.22,
+   "rank": 81
+  },
+  {
+   "id": "IR-O-U-0345",
+   "name": "Mizoram University",
+   "score": 49.21,
+   "rank": 82
+  },
+  {
+   "id": "IR-O-U-0449",
+   "name": "Central University of Tamil Nadu",
+   "score": 49.13,
+   "rank": 83
+  },
+  {
+   "id": "IR-O-U-0003",
+   "name": "Acharya Nagarjuna University",
+   "score": 49.08,
+   "rank": 84
+  },
+  {
+   "id": "IR-O-U-0463",
+   "name": "Madurai Kamaraj University",
+   "score": 49.07,
+   "rank": 85
+  },
+  {
+   "id": "IR-O-U-0168",
+   "name": "Maharishi Markandeshwar",
+   "score": 49.07,
+   "rank": 85
+  },
+  {
+   "id": "IR-O-U-0541",
+   "name": "Sharda University",
+   "score": 49.0,
+   "rank": 87
+  },
+  {
+   "id": "IR-O-U-0011",
+   "name": "Gandhi Institute of Technology And Management (GITAM)",
+   "score": 48.79,
+   "rank": 88
+  },
+  {
+   "id": "IR-O-U-0392",
+   "name": "Central University of Rajasthan",
+   "score": 48.47,
+   "rank": 89
+  },
+  {
+   "id": "IR-O-U-0384",
+   "name": "Sant Longowal Institute of Engineering & Technology",
+   "score": 48.43,
+   "rank": 90
+  },
+  {
+   "id": "IR-O-U-0321",
+   "name": "Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai",
+   "score": 48.41,
+   "rank": 91
+  },
+  {
+   "id": "IR-O-U-0202",
+   "name": "Birla Institute of Technology",
+   "score": 48.25,
+   "rank": 92
+  },
+  {
+   "id": "IR-O-U-0099",
+   "name": "Guru Gobind Singh Indraprastha University",
+   "score": 48.01,
+   "rank": 93
+  },
+  {
+   "id": "IR-O-U-0470",
+   "name": "Periyar University",
+   "score": 47.98,
+   "rank": 94
+  },
+  {
+   "id": "IR-O-U-0248",
+   "name": "University of Agricultural Sciences, Bangalore",
+   "score": 47.95,
+   "rank": 95
+  },
+  {
+   "id": "IR-O-U-0169",
+   "name": "Manav Rachna International Institute of Research & Studies",
+   "score": 47.3,
+   "rank": 96
+  },
+  {
+   "id": "IR-O-U-0050",
+   "name": "Assam University-Silchar",
+   "score": 47.28,
+   "rank": 97
+  },
+  {
+   "id": "IR-O-U-0524",
+   "name": "University of Lucknow",
+   "score": 47.26,
+   "rank": 98
+  },
+  {
+   "id": "IR-O-U-0444",
+   "name": "Avinashilingam Institute for Home Science & Higher Education for Women",
+   "score": 47.09,
+   "rank": 99
+  },
+  {
+   "id": "IR-O-U-0105",
+   "name": "Indraprastha Institute of Information Technology",
+   "score": 47.07,
+   "rank": 100
+  }
+ ]
+}

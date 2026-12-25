@@ -1,0 +1,17 @@
+import re
+IL3_ADD=(r"|(information|digital|e-?resource)s? literacy (programme|program|session|course|training)s?[^.]{0,80}?(e-?resources?|databases?|e-?journals?)"
+ r"|(training|workshop|webinar|demonstration|hands-on|orientation) (session |programme |program )?(on|for) (the )?(use of |effective use of |accessing )?"
+ r"(scc online|manupatra|westlaw|lexis ?nexis|hein ?online|scifinder|j-?gate|n-?list|e-?shodh ?sindhu|onos|one nation one subscription|proquest|ebsco|clinical ?key|uptodate|indiastat|cmie|prowess|capitaline|emis|sciencedirect|science direct|nature|acs|rsc|aip|aps|iop|asme|asce|acm|mathscinet|pubmed|myloft|remotexs|knimbus)"
+ r"|assistance in the use of electronic resources|e-?resources? (training|awareness|literacy|orientation|user education)")
+E1=dict(id='E1',label='User interaction and engagement evidenced (online or offline)',hi='उपयोगकर्ता संवाद एवं सहभागिता के प्रमाण (ऑनलाइन या ऑफ़लाइन)',
+ rx=r"\bfootfall|\bgate ?count\b|walk-?ins? (per|a|each) (day|month)|\b\d[\d,]*\+?\s*(users|readers|visitors|students|participants|attendees|scholars|members|faculty members)\s+(have\s+)?(visited|attended|participated|benefited|benefitted|were trained|trained|registered|joined|took part)"
+    r"|(attended|participated) by\s+(over |more than |about |around |nearly )?\d|(no\.?|number) of (participants|attendees|users trained)\s*[:\-\u2013]?\s*\d|(no\.?|number) of (users|readers) visited|readers? visited daily|visitors in (the )?library"
+    r"|\b\d[\d,]*\+?\s*(queries|enquiries|reference questions|chat sessions|chats)\s+(were\s+)?(answered|resolved|received|handled)|chat (sessions|transcripts)|chatbot (queries|conversations|interactions|usage)"
+    r"|\buser'?s? (meet|interaction meet|interface meet|conclave|interaction session|awareness meet)s?\b|readers'? (meet|forum)\b|meet the librarian|interaction (session|programme|meeting) with (the )?(users|students|faculty|readers|research scholars)"
+    r"|action taken on (user |users'? |readers'? |library )?feedback|you said,? we did|(user|users'|readers'?|library) feedback (analysis|report|summary|outcomes?)|(results|findings|analysis) of (the )?(user|reader|library|readers'?) (satisfaction )?survey|user satisfaction (index|score|survey results)",
+ std='ISO 11620:2023 (user satisfaction, library visits and user attendance at events); ISO 16439:2014 (methods for assessing the impact of libraries: solicited and observed evidence); ACRL Standards for Libraries in Higher Education 2026 (Principle 6, Space, and user engagement)')
+I6=dict(id='I6',label='Library virtual tour, makerspace, innovation lab or learning commons',hi='पुस्तकालय का आभासी भ्रमण, मेकरस्पेस, नवाचार प्रयोगशाला या लर्निंग कॉमन्स',
+ rx=r"\blibrar(y|ies)\b[^.]{0,15}?(virtual tour|walk-?through|360.? ?(degree )?tour)|virtual tour of (the )?(central |main )?library"
+    r"|\blibrar(y|ies)\b[^.]{0,50}?(maker ?space|innovation (lab|hub|corner)|fab ?lab|learning commons|information commons|research commons|digital scholarship (lab|centre|center|space)|3d printer|media lab|e-?content (studio|lab)|recording studio|podcast studio)"
+    r"|(maker ?space|innovation (lab|corner)|learning commons|information commons|3d printer|media lab|recording studio|podcast studio)[^.]{0,30}?\b(in|at|of) the (central |main )?library",
+ std='IFLA Trend Report 2024 (libraries as spaces for creation and new technologies); ACRL Standards for Libraries in Higher Education 2026 (Principle 6, Space; Principle 7, Technology)')

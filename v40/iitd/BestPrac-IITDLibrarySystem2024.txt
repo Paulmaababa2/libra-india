@@ -1,0 +1,73 @@
+Best Practices @ IITD Library System
+13k +
+USERS
+73k +
+E-JOURNALS &
+DATABASES
+5
+ACADEMIC
+TOOLS
+37
+CENTRAL & UNIT
+LIBRARIES
+300k +
+IITD Faculty and Staff Authored Books
+Data Analysis & Interpretation for different
+Institute/Govt. purposes
+Served as National Resource Centre in Library &
+Information Sciences (ARPIT), MoE, GoI, 2019-21
+Only Library to offer the NPTEL Course from
+IITs/IISc
+Digitally Transformed and Interactive Library
+Website using Drupal
+Cloud-based Integrated Library Management
+System with RFID
+Library App
+Chatbot
+Coral ERMS
+Faculty Profiling System (IRINS)
+Link to Digital Resources from the WebOPAC/Website/IR,
+etc.
+Video Library Services
+Staff Recharge Programs
+Use of API
+Remote Login with Kerberos ID, using VPN and Shibboleth
+Resource Sharing Facility and Exchange Programs
+Online Book Recommendation Systems: ERP & KOHA
+based
+Single Window Discovery and Federated Search
+eNews Clipping Services
+Digital Display of Newly Arrived Books,
+Pathfinders/Subject Bibliographies
+Judicious Use of Social Networking
+Virtual Library Tour, Virtual Book Exhibitions
+Outreach and Skill Development Programs
+Migration from Commercial ILMS to Open-Source
+KOHA, etc.
+The first eNewsletter, “Between The Lines” and the
+first RFID-based ID were introduced by the Central
+Library in IIT Delhi
+KOHA with ERM and
+API
+Online Book Recommendation System
+in Koha with Google Books API
+Institutional Repository @ IIT Delhi with
+DSpace 7.6
+AI-based Chatbot
+implementation: BibDAIL+
+ERM using CORAL Library App
+Remote Access to E-Resources
+(INFED)
+RFID Technology in Library QR Code based Feedback
+System
+CĹAN- IITD Central Library-interns
+Alumni Network
+Data Support Services (DSS)
+Library Internships and Fellows
+Programs
+Library Literary Club (LLC) NPTEL Course 2024
+CENTRAL LIBRARY
+Best Practices
+Library Services & Initiatives
+hodlibrary@iitd.ac.in https://library.iitd.ac.in
+LIBRARY HOLDINGS

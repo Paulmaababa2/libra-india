@@ -1,0 +1,391 @@
+{
+ "in0166": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Diamond Harbour Women's University",
+  "url": "https://dhwu.ac.in/centrallibrary.php",
+  "chars": 8178
+ },
+ "in0086": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Awadesh Pratap Singh University",
+  "url": "https://apsurewa.ac.in/Facilities/Central-Library",
+  "chars": 11134
+ },
+ "in0155": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Deen Dayal Upadhyay Gorakhpur University",
+  "url": "https://ddugu.ac.in/lib-library-collection.php",
+  "chars": 25495
+ },
+ "in0234": {
+  "ok": false,
+  "reasons": [
+   "address variant leads to a different site (home title does not name the institution)"
+  ],
+  "log": 4,
+  "name": "Indian Institute of Teacher Education",
+  "url": "https://iite.edu.in/library.php",
+  "chars": 26352
+ },
+ "in0286": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
+  "url": "https://nmu.ac.in/knowledge_resource_center",
+  "chars": 6933
+ },
+ "in0246": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Jadavpur University",
+  "url": "https://julibrary.jdvu.ac.in/",
+  "chars": 4618
+ },
+ "in0339": {
+  "ok": false,
+  "reasons": [
+   "page text under 500 characters",
+   "institution name not found on page (0/2 name words)",
+   "no library wording on page",
+   "address variant leads to a different site (home title does not name the institution)"
+  ],
+  "log": 4,
+  "name": "Maharaja Sriram Chandra Bhanja Deo University(Earlier North Orissa University)",
+  "url": "https://nou.ac.in/library.php",
+  "chars": 1
+ },
+ "in0377": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Mohanlal Sukhadia University",
+  "url": "https://mlsu.ac.in/Central-Library",
+  "chars": 28273
+ },
+ "in0391": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "National Law University",
+  "url": "https://nludelhi.ac.in/faculty-type/library-officials/",
+  "chars": 21867
+ },
+ "in0503": {
+  "ok": false,
+  "reasons": [
+   "address variant leads to a different site (home title does not name the institution)"
+  ],
+  "log": 4,
+  "name": "Sri Venkateswara Veterinary University",
+  "url": "https://svvu.ac.in/academic-facilities.php#library",
+  "chars": 39835
+ },
+ "in0400": {
+  "ok": false,
+  "reasons": [
+   "institution name not found on page (0/2 name words)",
+   "address variant leads to a different site (home title does not name the institution)"
+  ],
+  "log": 4,
+  "name": "Nizam's Institute of Medical Sciences",
+  "url": "https://www.nims.ac.in/library.html",
+  "chars": 6672
+ },
+ "in0677": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "National Institute of Technology, Rourkela",
+  "url": "https://library.nitrkl.ac.in/",
+  "chars": 29526
+ },
+ "in0438": {
+  "ok": false,
+  "reasons": [
+   "department of library science, not the library"
+  ],
+  "log": 4,
+  "name": "Rajasthan University",
+  "url": "https://lis.uniraj.ac.in",
+  "chars": 4754
+ },
+ "in0682": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "National Institute of Technology, Uttarakhand",
+  "url": "https://nituk.ac.in/library/home",
+  "chars": 9458
+ },
+ "in0584": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "Indian Institute of Technology, Bhilai",
+  "url": "https://www.iitbhilai.ac.in/index.php/library",
+  "chars": 8965
+ },
+ "in0698": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "National Institute of Technology, Kurukshetra",
+  "url": "https://nitkkr.ac.in/library/",
+  "chars": 41736
+ },
+ "in0713": {
+  "ok": true,
+  "reasons": [],
+  "log": 4,
+  "name": "National Institute of Food Technology, Entrepreneurship and Management, Thanjavur",
+  "url": "https://www.niftem-t.ac.in/index.php/library",
+  "chars": 11416,
+  "hand_review": "listed iifpt.edu.in redirects to niftem-t.ac.in (institute renamed NIFTEM-Thanjavur); library page confirmed by reading"
+ },
+ "in0107": {
+  "ok": false,
+  "reasons": [
+   "page text under 500 characters",
+   "no library wording on page"
+  ],
+  "log": 6,
+  "name": "Bhupendra Narayan Mandal University",
+  "url": "https://bnmu.ac.in/library.php",
+  "chars": 44
+ },
+ "in0089": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Baba Farid University of Health Sciences",
+  "url": "https://bfuhslibrary.in/",
+  "chars": 3597
+ },
+ "in0290": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Kerala Agricultural Unviersity",
+  "url": "http://library.kau.in/",
+  "chars": 8028
+ },
+ "in0168": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Doon University",
+  "url": "https://doonuniversity.ac.in/central-library",
+  "chars": 13753
+ },
+ "in0179": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Dr. Babasaheb Ambedkar Marathwada University",
+  "url": "https://www.bamu.ac.in/campus/institutional-excellence/krc-library/",
+  "chars": 143101
+ },
+ "in0242": {
+  "ok": false,
+  "reasons": [
+   "the Wikipedia match was IIIT Hyderabad, a different institution from IIIT Bhubaneswar; not used"
+  ],
+  "log": 5,
+  "name": "International Institute of Information Technology (IIIT)",
+  "url": "https://www.iiit.ac.in/library/",
+  "chars": 10107,
+  "hand_review": "the Wikipedia match was IIIT Hyderabad, a different institution from IIIT Bhubaneswar; not used"
+ },
+ "in0363": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Mahatma Phule Krishi Vidyapeeth",
+  "url": "https://mpkv.ac.in/Library/About",
+  "chars": 9882
+ },
+ "in0185": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Dr. Punjabrao Deshmukh Krishi Vidyapeeth",
+  "url": "https://www.pdkv.ac.in/?page_id=1772",
+  "chars": 8293
+ },
+ "in0384": {
+  "ok": false,
+  "reasons": [
+   "page text under 500 characters",
+   "no library wording on page"
+  ],
+  "log": 5,
+  "name": "Nalanda Open University",
+  "url": "https://nou.ac.in/library.php",
+  "chars": 1
+ },
+ "in0201": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Gondwana University",
+  "url": "https://www.unigug.ac.in/index.php/library",
+  "chars": 14114
+ },
+ "in0482": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Shri Mata Vaishno Devi University",
+  "url": "https://smvdu.ac.in/campus-life/library/",
+  "chars": 45546
+ },
+ "in0506": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Swami Ramanand Teerth Marathwada University",
+  "url": "https://srtmun.ac.in/sub-c-latur/library-latur-sub-centre/",
+  "chars": 32240
+ },
+ "in0510": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Tamil Nadu Fisheries University",
+  "url": "https://tnjfu.ac.in/library",
+  "chars": 22102
+ },
+ "in0458": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Sampurnanand Sanskrit Vishwavidyalaya",
+  "url": "https://ssvv.ac.in/library",
+  "chars": 12345
+ },
+ "in0680": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "National Institute of Technology, Srinagar",
+  "url": "https://nitsri.ac.in/Department/Deptindex.aspx?page=a&ItemID=io&nDeptID=ck",
+  "chars": 9389
+ },
+ "in0747": {
+  "ok": false,
+  "reasons": [
+   "institution name not found on page (0/2 name words)",
+   "no library wording on page"
+  ],
+  "log": 5,
+  "name": "Prime Ministers' Museum and Library",
+  "url": "https://pmsangrahalaya.gov.in/",
+  "chars": 557
+ },
+ "in0663": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "All India Institute of Medical Sciences, Gorakhpur",
+  "url": "https://aiimsgorakhpur.edu.in/central-library/",
+  "chars": 9604
+ },
+ "in0647": {
+  "ok": true,
+  "reasons": [],
+  "log": 5,
+  "name": "Indian Institute of Information Technology, Tiruchirappalli",
+  "url": "https://www.iiitt.ac.in/library",
+  "chars": 2809
+ },
+ "in0156": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "Delhi Pharmaceutical Sciences & Research University",
+  "url": "https://dpsru.edu.in/dpsruLibrary",
+  "chars": 3750
+ },
+ "in0273": {
+  "ok": false,
+  "reasons": [
+   "address answers with a server test page, not a library page"
+  ],
+  "log": 6,
+  "name": "Kannur University",
+  "url": "http://hgcl.kannuruniversity.ac.in/",
+  "chars": 2140,
+  "hand_review": "address answers with a server test page, not a library page"
+ },
+ "in0263": {
+  "ok": false,
+  "reasons": [
+   "E-Library menu item points back to a placeholder page"
+  ],
+  "log": 6,
+  "name": "Jharkhand State Open University",
+  "url": "https://jsou.ac.in/schools-faculties/",
+  "chars": 28246,
+  "hand_review": "E-Library menu item points back to a placeholder page"
+ },
+ "in0302": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "Kolhan University",
+  "url": "https://www.kolhanuniversity.ac.in/student-services",
+  "chars": 7878
+ },
+ "in0410": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "Palamuru University",
+  "url": "https://palamuruuniversity.ac.in/p/library",
+  "chars": 23025
+ },
+ "in0017": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "Central University of Punjab",
+  "url": "http://library.cup.edu.in/",
+  "chars": 2061
+ },
+ "in0690": {
+  "ok": false,
+  "reasons": [
+   "page found is a purchase notice about the library, not the library page"
+  ],
+  "log": 6,
+  "name": "National Institute of Technology, Arunachal Pradesh",
+  "url": "https://www.nitap.ac.in/notices/notice-inviting-quotation-for-supply-and-installation-for-integrated-rfid-system-at-central-library-of-nit-arunachal-pradesh/",
+  "chars": 5867,
+  "hand_review": "page found is a purchase notice about the library, not the library page"
+ },
+ "in0709": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "National Institute of Design, Assam",
+  "url": "https://nidj.ac.in/hi/campus/library/",
+  "chars": 9138
+ },
+ "in0739": {
+  "ok": true,
+  "reasons": [],
+  "log": 6,
+  "name": "Tribhuvan Sahkari University[N 7]",
+  "url": "https://irma.ac.in/about-irma/infrastructure-and-services/library",
+  "chars": 9942,
+  "hand_review": "IRMA is now Tribhuvan Sahkari University; homepage links tsu.ac.in; library page under About IRMA > Infrastructure and services"
+ }
+}

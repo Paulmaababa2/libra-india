@@ -1,0 +1,884 @@
+{
+ "in0062": {
+  "status": "no_match",
+  "title": "Adikavi Nannaya University",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0107": {
+  "status": "ok",
+  "title": "Bhupendra Narayan Mandal University",
+  "overlap": 1.0,
+  "website": "http://bnmu.ac.in/"
+ },
+ "in0128": {
+  "status": "no_match",
+  "title": "Williamson A. Sangma",
+  "overlap": 0.67,
+  "website": null
+ },
+ "in0075": {
+  "status": "ok",
+  "title": "Aryabhatta Knowledge University",
+  "overlap": 1.0,
+  "website": "http://akubihar.ac.in/"
+ },
+ "in0138": {
+  "status": "no_match",
+  "title": "List of institutions of higher education in Chhattisgarh",
+  "overlap": 0.33,
+  "website": null
+ },
+ "in0154": {
+  "status": "no_match",
+  "title": "Chhotu Ram",
+  "overlap": 0.33,
+  "website": null
+ },
+ "in0179": {
+  "status": "ok",
+  "title": "Dr. Babasaheb Ambedkar Marathwada University",
+  "overlap": 1.0,
+  "website": "http://bamu.ac.in/"
+ },
+ "in0094": {
+  "status": "ok",
+  "title": "Bangalore University",
+  "overlap": 1.0,
+  "website": "http://bangaloreuniversity.ac.in/"
+ },
+ "in0168": {
+  "status": "ok",
+  "title": "Doon University",
+  "overlap": 1.0,
+  "website": "https://www.doonuniversity.ac.in/"
+ },
+ "in0089": {
+  "status": "ok",
+  "title": "Baba Farid University of Health Sciences",
+  "overlap": 1.0,
+  "website": "https://bfuhs.ggsmch.org/"
+ },
+ "in0077": {
+  "status": "no_match",
+  "title": "Rajiv Gandhi",
+  "overlap": 0.4,
+  "website": null
+ },
+ "in0160": {
+  "status": "ok",
+  "title": "Delhi Technological University",
+  "overlap": 1.0,
+  "website": "http://www.dtu.ac.in/"
+ },
+ "in0100": {
+  "status": "ok",
+  "title": "Berhampur University",
+  "overlap": 1.0,
+  "website": "https://www.buodisha.edu.in/"
+ },
+ "in0105": {
+  "status": "ok",
+  "title": "Bhatkhande Sanskriti Vishwavidyalaya",
+  "overlap": 1.0,
+  "website": "http://bhatkhandeuniversity.ac.in/"
+ },
+ "in0070": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0029": {
+  "status": "ok",
+  "title": "Jamia Millia Islamia",
+  "overlap": 1.0,
+  "website": "https://jmi.ac.in/"
+ },
+ "in0078": {
+  "status": "no_match",
+  "title": "Assam Science  - Search results",
+  "overlap": 0.67,
+  "website": null
+ },
+ "in0017": {
+  "status": "ok",
+  "title": "Central University of Punjab",
+  "overlap": 1.0,
+  "website": "http://www.cup.edu.in/"
+ },
+ "in0019": {
+  "status": "ok",
+  "title": "Central University of South Bihar",
+  "overlap": 1.0,
+  "website": "http://cusb.ac.in/"
+ },
+ "in0068": {
+  "status": "ok",
+  "title": "Anand Agricultural University",
+  "overlap": 1.0,
+  "website": "http://www.aau.in/"
+ },
+ "in0145": {
+  "status": "ok",
+  "title": "Cochin University of Science and Technology",
+  "overlap": 0.75,
+  "website": "http://www.cusat.ac.in/"
+ },
+ "in0071": {
+  "status": "ok",
+  "title": "Andhra University",
+  "overlap": 1.0,
+  "website": "http://andhrauniversity.edu.in/"
+ },
+ "in0291": {
+  "status": "ok",
+  "title": "University of Kerala",
+  "overlap": 1.0,
+  "website": "https://keralauniversity.ac.in/"
+ },
+ "in0209": {
+  "status": "ok",
+  "title": "Gujarat University of Transplantation Sciences",
+  "overlap": 1.0,
+  "website": "https://www.guts.ac.in/"
+ },
+ "in0359": {
+  "status": "no_match",
+  "title": "Mahatma Gandhi University",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0096": {
+  "status": "no_match",
+  "title": "Mohamed Barakatullah Bhopali",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0287": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0251": {
+  "status": "ok",
+  "title": "Jai Narain Vyas University",
+  "overlap": 1.0,
+  "website": "https://jnvu.co.in/"
+ },
+ "in0356": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0353": {
+  "status": "no_match",
+  "title": "List of Sanskrit universities in India",
+  "overlap": 0.17,
+  "website": null
+ },
+ "in0263": {
+  "status": "ok",
+  "title": "Jharkhand State Open University",
+  "overlap": 1.0,
+  "website": "https://jsou.ac.in/"
+ },
+ "in0374": {
+  "status": "no_match",
+  "title": "Kingdom of Marwar",
+  "overlap": 0.5,
+  "website": "http://www.maharajajodhpur.com/"
+ },
+ "in0248": {
+  "status": "ok",
+  "title": "Jagadguru Rambhadracharya Divyanga University",
+  "overlap": 0.67,
+  "website": "https://www.jrdsu.up.gov.in/"
+ },
+ "in0217": {
+  "status": "ok",
+  "title": "Gurucharan University",
+  "overlap": 1.0,
+  "website": "https://www.gurucharanuniversity.ac.in/"
+ },
+ "in0201": {
+  "status": "ok",
+  "title": "Gondwana University",
+  "overlap": 1.0,
+  "website": "https://unigug.ac.in/"
+ },
+ "in0273": {
+  "status": "ok",
+  "title": "Kannur University",
+  "overlap": 1.0,
+  "website": "http://www.kannuruniversity.ac.in/"
+ },
+ "in0214": {
+  "status": "no_match",
+  "title": "Guru Jambheshwar",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0372": {
+  "status": "no_match",
+  "title": "Marathi Bhasha Vidyapeeth, Riddhapur, Amravati - Search results",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0271": {
+  "status": "ok",
+  "title": "Kameshwar Singh Darbhanga Sanskrit University",
+  "overlap": 0.8,
+  "website": "https://ksdsu.bihar.gov.in/"
+ },
+ "in0376": {
+  "status": "no_match",
+  "title": "Mazharul Haque (activist",
+  "overlap": 0.4,
+  "website": null
+ },
+ "in0384": {
+  "status": "ok",
+  "title": "Nalanda Open University",
+  "overlap": 1.0,
+  "website": "http://www.nou.ac.in/"
+ },
+ "in0302": {
+  "status": "ok",
+  "title": "Kolhan University",
+  "overlap": 1.0,
+  "website": "https://www.kolhanuniversity.ac.in/"
+ },
+ "in0278": {
+  "status": "ok",
+  "title": "Karnataka State Open University",
+  "overlap": 1.0,
+  "website": "https://ksoumysuru.ac.in/"
+ },
+ "in0363": {
+  "status": "ok",
+  "title": "Mahatma Phule Krishi Vidyapeeth",
+  "overlap": 1.0,
+  "website": "http://www.mpkv.ac.in/"
+ },
+ "in0308": {
+  "status": "ok",
+  "title": "Krishna Kanta Handiqui State Open University",
+  "overlap": 1.0,
+  "website": "https://kkhsou.ac.in/web/"
+ },
+ "in0413": {
+  "status": "ok",
+  "title": "Pandit Sundarlal Sharma (Open) University",
+  "overlap": 1.0,
+  "website": "http://www.pssou.ac.in/"
+ },
+ "in0343": {
+  "status": "no_match",
+  "title": "Maharana Pratap",
+  "overlap": 0.5,
+  "website": null
+ },
+ "in0437": {
+  "status": "ok",
+  "title": "Rajasthan Technical University",
+  "overlap": 1.0,
+  "website": "http://www.rtu.ac.in/"
+ },
+ "in0458": {
+  "status": "ok",
+  "title": "Sampurnanand Sanskrit Vishwavidyalaya",
+  "overlap": 1.0,
+  "website": "http://www.ssvv.ac.in/"
+ },
+ "in0467": {
+  "status": "no_match",
+  "title": "Vallabhbhai Patel",
+  "overlap": 0.17,
+  "website": null
+ },
+ "in0352": {
+  "status": "ok",
+  "title": "Maharshi Dayanand University",
+  "overlap": 1.0,
+  "website": "https://mdu.ac.in/"
+ },
+ "in0425": {
+  "status": "no_match",
+  "title": "Economy of Punjab, India",
+  "overlap": 0.5,
+  "website": null
+ },
+ "in0080": {
+  "status": "ok",
+  "title": "Assam Veterinary and Fishery University",
+  "overlap": 1.0,
+  "website": "http://www.avfu.ac.in/"
+ },
+ "in0469": {
+  "status": "ok",
+  "title": "Saurashtra University",
+  "overlap": 1.0,
+  "website": "http://www.saurashtrauniversity.edu/"
+ },
+ "in0173": {
+  "status": "ok",
+  "title": "Dr. B. R. Ambedkar University of Social Sciences",
+  "overlap": 1.0,
+  "website": "https://brauss.mp.gov.in/"
+ },
+ "in0472": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0277": {
+  "status": "ok",
+  "title": "Karnataka State Law University",
+  "overlap": 1.0,
+  "website": "http://kslu.karnataka.gov.in/"
+ },
+ "in0300": {
+  "status": "no_match",
+  "title": "Unified University and College Management System",
+  "overlap": 0.0,
+  "website": "https://uucms.karnataka.gov.in/Login/Index_Eng"
+ },
+ "in0344": {
+  "status": "no_match",
+  "title": "Unified University and College Management System",
+  "overlap": 0.0,
+  "website": "https://uucms.karnataka.gov.in/Login/Index_Eng"
+ },
+ "in0313": {
+  "status": "ok",
+  "title": "Kurukshetra University",
+  "overlap": 1.0,
+  "website": "http://www.kuk.ac.in/"
+ },
+ "in0059": {
+  "status": "ok",
+  "title": "Acharya N. G. Ranga Agricultural University",
+  "overlap": 0.67,
+  "website": "https://angrau.ac.in/"
+ },
+ "in0317": {
+  "status": "ok",
+  "title": "Lalit Narayan Mithila University",
+  "overlap": 1.0,
+  "website": "https://www.lnmu.ac.in/"
+ },
+ "in0193": {
+  "status": "ok",
+  "title": "Dr. Y.S.R. Horticultural University",
+  "overlap": 1.0,
+  "website": "https://www.drysrhu.ap.gov.in/"
+ },
+ "in0345": {
+  "status": "no_match",
+  "title": "Ministry of Animal Husbandry (Maharashtra",
+  "overlap": 0.5,
+  "website": null
+ },
+ "in0367": {
+  "status": "no_match",
+  "title": "Mandya University",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0510": {
+  "status": "ok",
+  "title": "Tamil Nadu Fisheries University",
+  "overlap": 1.0,
+  "website": "https://www.tnjfu.ac.in/"
+ },
+ "in0486": {
+  "status": "ok",
+  "title": "Sidho Kanho Birsha University",
+  "overlap": 1.0,
+  "website": "https://www.skbu.ac.in/"
+ },
+ "in0521": {
+  "status": "no_match",
+  "title": "IIEST, Shibpur",
+  "overlap": 0.0,
+  "website": "https://www.iiests.ac.in/"
+ },
+ "in0423": {
+  "status": "no_match",
+  "title": "Ravishankar Shukla",
+  "overlap": 1.0,
+  "website": null
+ },
+ "in0531": {
+  "status": "ok",
+  "title": "Thiruvalluvar University",
+  "overlap": 1.0,
+  "website": "https://www.tvu.edu.in/"
+ },
+ "in0422": {
+  "status": "ok",
+  "title": "Pandit Bhagwat Dayal Sharma Post Graduate Institute of Medical Sciences",
+  "overlap": 0.8,
+  "website": "http://www.pgimsrohtak.ac.in/"
+ },
+ "in0387": {
+  "status": "no_match",
+  "title": "NLIU Bhopal",
+  "overlap": 0.0,
+  "website": "http://www.nliu.ac.in/"
+ },
+ "in0555": {
+  "status": "no_match",
+  "title": "Uttarakhand",
+  "overlap": 0.5,
+  "website": "http://uk.gov.in/"
+ },
+ "in0247": {
+  "status": "no_match",
+  "title": "Rambhadracharya",
+  "overlap": 0.0,
+  "website": "http://www.jagadgururambhadracharya.org/"
+ },
+ "in0294": {
+  "status": "ok",
+  "title": "Kerala University of Health Sciences",
+  "overlap": 1.0,
+  "website": "http://kuhs.ac.in/"
+ },
+ "in0236": {
+  "status": "no_match",
+  "title": "Indira Gandhi University",
+  "overlap": 0.5,
+  "website": null
+ },
+ "in0109": {
+  "status": "ok",
+  "title": "Bidhan Chandra Krishi Viswavidyalaya",
+  "overlap": 0.75,
+  "website": "https://www.bckv.edu.in/"
+ },
+ "in0270": {
+  "status": "ok",
+  "title": "Kamdhenu University",
+  "overlap": 1.0,
+  "website": "https://www.kamdhenuuni.edu.in/"
+ },
+ "in0267": {
+  "status": "ok",
+  "title": "Kakatiya University",
+  "overlap": 1.0,
+  "website": "http://www.kakatiya.ac.in/"
+ },
+ "in0410": {
+  "status": "no_match",
+  "title": "Mahbubnagar",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0170": {
+  "status": "ok",
+  "title": "Dr. A. P. J. Abdul Kalam Technical University, Lucknow",
+  "overlap": 1.0,
+  "website": "http://aktu.ac.in/"
+ },
+ "in0306": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0396": {
+  "status": "no_match",
+  "title": "Navsari",
+  "overlap": 0.5,
+  "website": "https://navsari.nic.in/"
+ },
+ "in0185": {
+  "status": "ok",
+  "title": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth",
+  "overlap": 0.75,
+  "website": "http://www.pdkv.ac.in/"
+ },
+ "in0394": {
+  "status": "no_match",
+  "title": "Kochi",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0328": {
+  "status": "ok",
+  "title": "Madhya Pradesh Medical Science University",
+  "overlap": 1.0,
+  "website": "http://www.mpmsu.edu.in/"
+ },
+ "in0257": {
+  "status": "no_match",
+  "title": "List of state universities in India",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0358": {
+  "status": "no_match",
+  "title": "Bhilai",
+  "overlap": 0.0,
+  "website": "http://www.bhilainagarnigam.com/"
+ },
+ "in0230": {
+  "status": "ok",
+  "title": "Himachal Pradesh University",
+  "overlap": 1.0,
+  "website": "http://www.hpuniv.ac.in/"
+ },
+ "in0371": {
+  "status": "no_match",
+  "title": "Manonmaniam Sundaranar University",
+  "overlap": 0.5,
+  "website": "http://www.msuniv.ac.in/"
+ },
+ "in0333": {
+  "status": "ok",
+  "title": "Maharaja Bir Bikram University",
+  "overlap": 1.0,
+  "website": "https://mbbuniversity.ac.in/"
+ },
+ "in0242": {
+  "status": "ok",
+  "title": "International Institute of Information Technology, Hyderabad",
+  "overlap": 0.75,
+  "website": "http://www.iiit.ac.in/"
+ },
+ "in0379": {
+  "status": "ok",
+  "title": "University of Mumbai",
+  "overlap": 1.0,
+  "website": "http://mu.ac.in/"
+ },
+ "in0354": {
+  "status": "no_match",
+  "title": "Mahatma Gandhi Kashi Vidyapith",
+  "overlap": 0.5,
+  "website": "https://www.mgkvp.ac.in/"
+ },
+ "in0564": {
+  "status": "no_match",
+  "title": "Osmania University College for Women",
+  "overlap": 0.25,
+  "website": "https://www.oucwkoti.ac.in/"
+ },
+ "in0576": {
+  "status": "no_match",
+  "title": "Higher education in West Bengal",
+  "overlap": 0.43,
+  "website": null
+ },
+ "in0577": {
+  "status": "no_match",
+  "title": "Yashwantrao Chavan",
+  "overlap": 0.2,
+  "website": null
+ },
+ "in0184": {
+  "status": "ok",
+  "title": "Dr. NTR University of Health Sciences",
+  "overlap": 1.0,
+  "website": "https://drntr.uhsap.in/"
+ },
+ "in0647": {
+  "status": "ok",
+  "title": "Indian Institute of Information Technology, Tiruchirappalli",
+  "overlap": 1.0,
+  "website": "http://www.iiitt.ac.in/"
+ },
+ "in0618": {
+  "status": "no_match",
+  "title": "Institutes of National Importance",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0403": {
+  "status": "ok",
+  "title": "Odia University",
+  "overlap": 1.0,
+  "website": "https://odiauniversity.ac.in/"
+ },
+ "in0136": {
+  "status": "ok",
+  "title": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+  "overlap": 1.0,
+  "website": "http://www.hillagric.ac.in/"
+ },
+ "in0748": {
+  "status": "ok",
+  "title": "The Asiatic Society",
+  "overlap": 1.0,
+  "website": "https://www.asiaticsociety.culture.gov.in/"
+ },
+ "in0560": {
+  "status": "ok",
+  "title": "Veer Kunwar Singh University",
+  "overlap": 1.0,
+  "website": "http://www.vksu.ac.in/"
+ },
+ "in0290": {
+  "status": "ok",
+  "title": "Kerala Agricultural University",
+  "overlap": 0.67,
+  "website": "http://kau.in/"
+ },
+ "in0406": {
+  "status": "ok",
+  "title": "Odisha University of Health Sciences",
+  "overlap": 1.0,
+  "website": "https://www.ouhs.ac.in/"
+ },
+ "in0409": {
+  "status": "no_match",
+  "title": "Madras High Court",
+  "overlap": 0.0,
+  "website": "https://hcmadras.tn.gov.in/"
+ },
+ "in0750": {
+  "status": "ok",
+  "title": "Harekrushna Mahtab State Library",
+  "overlap": 1.0,
+  "website": "http://hkmsl.gov.in/"
+ },
+ "in0544": {
+  "status": "ok",
+  "title": "University of Ladakh",
+  "overlap": 1.0,
+  "website": "https://uol.ac.in/"
+ },
+ "in0549": {
+  "status": "ok",
+  "title": "Utkal University of Culture",
+  "overlap": 1.0,
+  "website": "http://uuc.ac.in/"
+ },
+ "in0658": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Bhopal",
+  "overlap": 1.0,
+  "website": "http://www.aiimsbhopal.edu.in/"
+ },
+ "in0705": {
+  "status": "ok",
+  "title": "Visvesvaraya National Institute of Technology Nagpur",
+  "overlap": 1.0,
+  "website": "http://vnit.ac.in/"
+ },
+ "in0660": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Bibinagar",
+  "overlap": 1.0,
+  "website": "https://aiimsbibinagar.edu.in/"
+ },
+ "in0663": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Gorakhpur",
+  "overlap": 1.0,
+  "website": "https://aiimsgorakhpur.edu.in/"
+ },
+ "in0558": {
+  "status": "ok",
+  "title": "Veer Bahadur Singh Purvanchal University",
+  "overlap": 1.0,
+  "website": "http://www.vbspu.ac.in/"
+ },
+ "in0718": {
+  "status": "ok",
+  "title": "National Institute of Pharmaceutical Education and Research, Kolkata",
+  "overlap": 1.0,
+  "website": "http://niperkolkata.edu.in/"
+ },
+ "in0673": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Rajkot",
+  "overlap": 1.0,
+  "website": "https://www.aiimsrajkot.edu.in/"
+ },
+ "in0680": {
+  "status": "ok",
+  "title": "National Institute of Technology, Srinagar",
+  "overlap": 1.0,
+  "website": "http://nitsri.ac.in/"
+ },
+ "in0690": {
+  "status": "ok",
+  "title": "National Institute of Technology, Arunachal Pradesh",
+  "overlap": 1.0,
+  "website": "http://www.nitap.ac.in/"
+ },
+ "in0508": {
+  "status": "ok",
+  "title": "Swarnim Gujarat Sports University",
+  "overlap": 1.0,
+  "website": "https://sgsu.gujarat.gov.in/"
+ },
+ "in0405": {
+  "status": "ok",
+  "title": "Odisha University of Agriculture and Technology",
+  "overlap": 1.0,
+  "website": "https://ouat.ac.in/"
+ },
+ "in0659": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Bhubaneswar",
+  "overlap": 1.0,
+  "website": "https://aiimsbhubaneswar.nic.in/"
+ },
+ "in0515": {
+  "status": "no_match",
+  "title": "Tamil Nadu Agricultural University",
+  "overlap": 0.5,
+  "website": "https://www.tnau.ac.in/"
+ },
+ "in0675": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Vijaypur",
+  "overlap": 1.0,
+  "website": "https://www.aiimsjammu.edu.in/"
+ },
+ "in0421": {
+  "status": "ok",
+  "title": "Professor Jayashankar Telangana State Agricultural University",
+  "overlap": 1.0,
+  "website": "http://www.pjtsau.edu.in/"
+ },
+ "in0747": {
+  "status": "ok",
+  "title": "Prime Ministers' Museum and Library",
+  "overlap": 1.0,
+  "website": "http://pmsangrahalaya.gov.in/"
+ },
+ "in0657": {
+  "status": "ok",
+  "title": "All India Institute of Medical Sciences, Bathinda",
+  "overlap": 1.0,
+  "website": "https://aiimsbathinda.edu.in/"
+ },
+ "in0548": {
+  "status": "ok",
+  "title": "Utkal University",
+  "overlap": 1.0,
+  "website": "https://utkaluniversity.ac.in/"
+ },
+ "in0432": {
+  "status": "ok",
+  "title": "Raiganj University",
+  "overlap": 1.0,
+  "website": "https://raiganjuniversity.ac.in/"
+ },
+ "in0568": {
+  "status": "ok",
+  "title": "Vikram Dev University",
+  "overlap": 0.67,
+  "website": "https://vikramdevuniversity.ac.in/"
+ },
+ "in0500": {
+  "status": "ok",
+  "title": "Sri Venkateswara Institute of Medical Sciences",
+  "overlap": 1.0,
+  "website": "https://svimstpt.ap.nic.in/"
+ },
+ "in0725": {
+  "status": "ok",
+  "title": "Postgraduate Institute of Medical Education and Research",
+  "overlap": 1.0,
+  "website": "http://www.pgimer.edu.in/"
+ },
+ "in0581": {
+  "status": "no_match",
+  "title": "IIT Tirupati",
+  "overlap": 0.5,
+  "website": "http://www.iittp.ac.in/"
+ },
+ "in0482": {
+  "status": "ok",
+  "title": "Shri Mata Vaishno Devi University",
+  "overlap": 1.0,
+  "website": "https://www.smvdu.ac.in/"
+ },
+ "in0728": {
+  "status": "ok",
+  "title": "The Asiatic Society",
+  "overlap": 1.0,
+  "website": "https://www.asiaticsociety.culture.gov.in/"
+ },
+ "in0720": {
+  "status": "ok",
+  "title": "National Institute of Pharmaceutical Education and Research, Raebareli",
+  "overlap": 1.0,
+  "website": "http://niperraebareli.edu.in/"
+ },
+ "in0506": {
+  "status": "ok",
+  "title": "Swami Ramanand Teerth Marathwada University",
+  "overlap": 1.0,
+  "website": "http://www.srtmun.ac.in/"
+ },
+ "in0742": {
+  "status": "ok",
+  "title": "Delhi Public Library",
+  "overlap": 1.0,
+  "website": "http://www.dpl.gov.in/"
+ },
+ "in0749": {
+  "status": "no_match",
+  "title": "",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0751": {
+  "status": "no_match",
+  "title": "",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0716": {
+  "status": "ok",
+  "title": "National Institute of Pharmaceutical Education and Research, Hajipur",
+  "overlap": 1.0,
+  "website": "http://niperhajipur.ac.in/"
+ },
+ "in0746": {
+  "status": "no_match",
+  "title": "",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0752": {
+  "status": "no_match",
+  "title": "",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0622": {
+  "status": "no_match",
+  "title": "",
+  "overlap": 0.0,
+  "website": null
+ },
+ "in0163": {
+  "status": "ok",
+  "title": "Dharanidhar University",
+  "overlap": 1.0,
+  "website": "https://dduniversity.ac.in/"
+ },
+ "in0368": {
+  "status": "ok",
+  "title": "Mangalore University",
+  "overlap": 1.0,
+  "website": "http://www.mangaloreuniversity.ac.in/"
+ },
+ "in0099": {
+  "status": "ok",
+  "title": "Bengaluru North University",
+  "overlap": 1.0,
+  "website": "https://bnu.karnataka.gov.in/english"
+ }
+}

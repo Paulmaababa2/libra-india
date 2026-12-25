@@ -1,0 +1,1154 @@
+{
+ "date": "2026-12-24",
+ "refs": [
+  {
+   "name": "MIT Libraries",
+   "institution": "Massachusetts Institute of Technology",
+   "country": "United States",
+   "url": "https://libraries.mit.edu/",
+   "pages_read": 31,
+   "pages": [
+    "https://libraries.mit.edu/",
+    "https://libraries.mit.edu/hours/",
+    "https://libraries.mit.edu/borrow/",
+    "https://libraries.mit.edu/research-support/",
+    "https://libraries.mit.edu/about/",
+    "https://dspace.mit.edu/home",
+    "https://dome.mit.edu/home",
+    "https://libraries.mit.edu/dewey/",
+    "https://libraries.mit.edu/study/",
+    "https://libguides.mit.edu/accessibility",
+    "https://libraries.mit.edu/exhibits/",
+    "https://libguides.mit.edu/visitors",
+    "https://libraries.mit.edu/about/policies/library-use-policy/",
+    "https://okta.mit.edu/app/mitprod_mitilliadoclcorg_1/exkqnpugyc2azOb9U697/sso/saml?SAMLRequest=jZJfb9sgFMW%2FisW7je2lbkBJpKzRNEvZajXpHvYSEYxTVAyUi5N2n35g708nbdWejK%2Fu4ZzfvSyA9crS9eAf9J14GgT4pN4s0aGbET6viiq9yglLZ%2FOuSFnOupS8I7zLSVcc5x1KvggH0uglKrMcJTXAIGoNnmkfSnlZpUWZlrN9UdH8ipYkK8j1V5RsgovUzI%2FKB%2B8tUIzNo2dZL30m2gEza3E4W2faQ%2FhKpSRrDVfcuNOhwOL58Unb4fTCS%2Fbt9kjuK3KNAQyONCj5YBwXI9ISdUyBiNEaBiDP4lelccYbbtR7qVupT0s0OE0NAwlUs14A9Zzu1p%2B2NKDR49QE9ON%2B36TN7W6PkjWAcJHhxmgYeuF2wp0lF%2Fd3299UEWhKn8X4WciP6%2B02%2FGPGYUxxlq1wn4PlpAqiy%2BWSjePgpv8rK0qee6WBjst7O7n9gYlWi9hNxx25V%2Fq35ewnJFr9B1K8b4Ff%2BUymlka8etMYJflLXE%2FP%2FL99i6wYK7JNu7GVDhqs4LKTog1zV8pcbpxgPkzMuyHsEq8m1z8f8uo7&RelayState=L2lsbGlhZC9pbGxpYWQuZGxs&SigAlg=http%3A%2F%2Fwww.w3.org%2F2001%2F04%2Fxmldsig-more%23rsa-sha256&Signature=fYbl%2FZZ6I6t3%2B6VJkv9WQH%2BqM7yAT7GV9TbWlf%2FK1XNLZqBtEGTRZT2z%2FCNkL69%2BKwn%2BtAxyPLueO0meKq6adzNHKOz9c0zyQCXAsPIIaMgq4BqwPCipxE5i%2BL%2FOFWV96%2BFCxIIZkuJ0FMBkA6yDuPdKfSz0fft%2BdA4M0Nb9Hh7rGwkfG9xdzZIdboE8CgnASzSfF2weFugwFAO7V8MGLuA4cqqSoTP%2BHUwUrjkBTljWt9NVe%2BxmECLcLqxkDlL%2BfheUn8PzRVH4x5KEU9L%2BUr7kWu4WRp%2Fqhp5xKmZu9HveLNEDEfLMTvKWYOSizW0aO8MpHdL6OX49dsiy7sJIfw%3D%3D",
+    "https://libraries.mit.edu/borrow/borrowdirect/",
+    "https://libraries.mit.edu/borrow/non-mit-access/",
+    "https://libraries.mit.edu/ask/",
+    "https://libraries.mit.edu/experts/",
+    "https://libraries.mit.edu/data-services/",
+    "https://libraries.mit.edu/scholarly/",
+    "https://libguides.mit.edu/comptools",
+    "https://libguides.mit.edu/directory",
+    "https://libraries.mit.edu/news/events/",
+    "https://libraries.mit.edu/news/",
+    "https://libraries.mit.edu/news/in-the-media/",
+    "https://search.libraries.mit.edu/about-natural-language-search",
+    "https://libraries.mit.edu/news/iap-2027/45056/",
+    "https://libraries.mit.edu/news/mit-libraries-winter-break-schedule-2026-27/44910/",
+    "https://libraries.mit.edu/about/service-updates/",
+    "https://libraries.mit.edu/news/start-early-ask-early-how-mit-libraries-can-help-with-your-thesis/45069/",
+    "https://libraries.mit.edu/news/events/"
+   ],
+   "marks": {
+    "A1": {
+     "page": "https://libguides.mit.edu/accessibility",
+     "excerpt": "eving materials from library shelves Online via Your Account Search the library catalog and use Your Account MIT and Harvard only to request materials for pick-up at a"
+    },
+    "A2": {
+     "page": "https://libguides.mit.edu/directory",
+     "excerpt": "Khan Documentation Center Communications Community Engagement CREOS Development Discovery and Engagement Platforms Distinctive Collections External Relations Information"
+    },
+    "A3": {
+     "page": "https://libraries.mit.edu/borrow/",
+     "excerpt": "returned after closing will be backdated when checked in the next business day. Off campus If you are off-campus and have items you wish to return, they may be sent to th"
+    },
+    "A4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "arch tools home Articles, Books & More WorldCat Books & more worldwide Research Databases JSTOR, PubMed, Web of Science, etc. Course reserves Also try Google Scholar for"
+    },
+    "A5": {
+     "page": "https://libraries.mit.edu/borrow/",
+     "excerpt": "als, visit their requesting materials page for complete information. All of our e-books, online journals, databases, and other streaming/electronic materials are avail"
+    },
+    "A6": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "MIT Libraries Skip to Main Content Search Hours & locations Borrow & request Research support About MIT Libraries Search Start"
+    },
+    "U1": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "Scan & print Exhibits & galleries Visitors Library use policy Borrow & request Renew, request, suggest Borrow & request home Accounts overview Your Account, ILLiad,"
+    },
+    "U3": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "rticles, Books & More WorldCat Request items not owned by MIT ILLiad Track your Interlibrary Borrowing requests Suggest a purchase More information Course reserves Borrow D"
+    },
+    "U4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "Borrow Direct, etc. Research support Help & useful tools Research support home Ask us Email, chat, call, drop by Guides & librarians For every research interest Auth"
+    },
+    "U5": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ale, etc. Visit non-MIT libraries Harvard, Borrow Direct, etc. Research support Help & useful tools Research support home Ask us Email, chat, call, drop by Guides &"
+    },
+    "L2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "taff, and book appointments All help options Featured Spotlight Three photos of workshops IAP 2027 Throughout January, we’re offering free workshops on data management,"
+    },
+    "IL2": {
+     "page": "https://libraries.mit.edu/research-support/",
+     "excerpt": "rsework. Expert help Make an appointment for a consult with an expert librarian Research guides : specialized guides for every research interest Not sure where to begin or who"
+    },
+    "R4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "tent management Citation & writing tools Zotero & Overleaf Citing sources Avoid plagiarism, format references, etc. Data services GIS, data management, statistical suppor"
+    },
+    "R8": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "esources Tips & tricks Publishing & content management Citation & writing tools Zotero & Overleaf Citing sources Avoid plagiarism, format references, etc. Data servic"
+    },
+    "R7": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "format references, etc. Data services GIS, data management, statistical support Scholarly communications Open access, copyright, & publishing APIs for scholarly resources About About"
+    },
+    "R5": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ools Zotero & Overleaf Citing sources Avoid plagiarism, format references, etc. Data services GIS, data management, statistical support Scholarly communications Open access,"
+    },
+    "RS7": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "Books & More WorldCat Books & more worldwide Research Databases JSTOR, PubMed, Web of Science, etc. Course reserves Also try Google Scholar for MIT Change settings to get be"
+    },
+    "R1": {
+     "page": "https://dspace.mit.edu/home",
+     "excerpt": "er these issues and need support from the repository team, please contact us at dspace-lib@mit.edu. Log in current MIT Open Scholarship DSpace@MIT Search About MIT Op"
+    },
+    "R2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "and services News Start early, ask early: How MIT Libraries can help with your thesis Answers to commonly asked questions Resource Streaming media Streaming audio an"
+    },
+    "R3": {
+     "page": "https://dspace.mit.edu/home",
+     "excerpt": "ce@MIT Search About MIT Open Scholarship Access open research, scholarship, and institutional publications from MIT — peer-reviewed articles, theses and dissertations, technical reports,"
+    },
+    "RV4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "Research Databases JSTOR, PubMed, Web of Science, etc. Course reserves Also try Google Scholar for MIT Change settings to get better access MIT Open Scholarship MIT research"
+    },
+    "RV5": {
+     "page": "https://libraries.mit.edu/scholarly/",
+     "excerpt": ".. Read more circle-open-dome Open access policies at MIT MIT faculty passed an open access policy in 2009; as of April 2017, all MIT authors can opt in to open access via a lice"
+    },
+    "M3": {
+     "page": "https://libguides.mit.edu/directory",
+     "excerpt": "s/subscribe/ Or follow us @mitlibraries on social media: Instagram LinkedIn YouTube https://"
+    },
+    "M4": {
+     "page": "https://libguides.mit.edu/directory",
+     "excerpt": "LinkedIn YouTube We do not provide reference service or research help via social media; use As"
+    },
+    "M5": {
+     "page": "https://libguides.mit.edu/directory",
+     "excerpt": "media: Instagram LinkedIn YouTube We do not provide referen"
+    },
+    "M6": {
+     "page": "https://libraries.mit.edu/scholarly/",
+     "excerpt": "/ask-scholarly-communications Bluesky: @ mitlibscholarly.bsky.social Search Articl"
+    },
+    "M7": {
+     "page": "https://libraries.mit.edu/about/",
+     "excerpt": "tational Strategic initiatives & research News & events In the media Bibliotech newsletter Contact us Learn more Our approach to budget reductions Service updates Ask Us"
+    },
+    "I1": {
+     "page": "https://libraries.mit.edu/news/in-the-media/",
+     "excerpt": "025 ELIZA creator Joseph Weizenbaum sits at a computer ‘ELIZA,’ the world’s 1st chatbot, was just resurrected from 60-year-old computer code Live Science Scientists ha"
+    },
+    "I2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "oing with your data now 02:00 PM – 03:00 PM Virtual Event Jan 11 Mon Disclosing Generative AI Use in Your Work Learn best practices like writing AI disclosure statements, se"
+    },
+    "I4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "for MIT Change settings to get better access MIT Open Scholarship MIT research Digital Collections MIT-digitized images, maps, etc. Site search Hours & locations Locations Hours"
+    },
+    "L3": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ut us home Contact us Jobs Giving to the MIT Libraries News, events, & exhibits Classes & events News Exhibits & galleries In the media MIT Reads Ask Us More ways to ask us Acc"
+    },
+    "L4": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "Libraries Map of locations Study spaces Persons with disabilities Scan & print Exhibits & galleries Visitors Library use policy Borrow & request Renew, request, sugge"
+    },
+    "X1": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ow us News Classes & events Use policy Giving More about us Privacy Permissions Accessibility Contact us Content created by the MIT Libraries, CC BY-NC unless otherwise not"
+    },
+    "X2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ations Study spaces Persons with disabilities Scan & print Exhibits & galleries Visitors Library use policy Borrow & request Renew, request, suggest Borrow & request ho"
+    },
+    "G1": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "cations Open access, copyright, & publishing APIs for scholarly resources About About the Libraries About us home Contact us Jobs Giving to the MIT Libraries News, event"
+    },
+    "G2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ersons with disabilities Scan & print Exhibits & galleries Visitors Library use policy Borrow & request Renew, request, suggest Borrow & request home Accounts overvie"
+    },
+    "U6": {
+     "page": "https://libguides.mit.edu/accessibility",
+     "excerpt": "rmation. More ways to get help Ask Us Ask a question, make an appointment, give feedback, or visit us. Last Updated: Nov 3, 2026 1:13 PM URL: Print Page; Login to LibAp"
+    },
+    "S2": {
+     "page": "https://libraries.mit.edu/about/policies/library-use-policy/",
+     "excerpt": "policies, licensing and contractual agreements comply with all requests made by library staff show valid identification upon request use mit libraries resources content, eq"
+    },
+    "S4": {
+     "page": "https://dspace.mit.edu/home",
+     "excerpt": "e issues and need support from the repository team, please contact us at dspace-lib@mit.edu. log in current"
+    },
+    "U2": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "equest items not owned by MIT ILLiad Track your Interlibrary Borrowing requests Suggest a purchase More information Course reserves Borrow Direct Request items from Harv"
+    },
+    "U7": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "ry Hayden Library Rotch Library Distinctive Collections Lewis Music Library E53 Study Space Library Storage Annex Using the Libraries Map of locations Study spaces Persons"
+    },
+    "A7": {
+     "page": "https://libraries.mit.edu/",
+     "excerpt": "arch Learn more from Atlases of the City of Boston Today’s hours Hayden Library 24/7 study Rotch Library 24/7 study Barker Library 24/7 study Lewis Music Library Se"
+    },
+    "I3": {
+     "page": "https://libraries.mit.edu/hours/",
+     "excerpt": "om Digital Instruction Resource Center DIRC Map: 14N-132 Self-service lockers & book drops Building 9 book drop only Map: 9-Samuel Tak Lee Building E53 Map: E53-level 1,"
+    }
+   }
+  },
+  {
+   "name": "Cambridge University Libraries",
+   "institution": "University of Cambridge",
+   "country": "United Kingdom",
+   "url": "https://www.libraries.cam.ac.uk/",
+   "pages_read": 31,
+   "pages": [
+    "https://www.libraries.cam.ac.uk/",
+    "https://www.libraries.cam.ac.uk/services",
+    "https://www.libraries.cam.ac.uk/about",
+    "https://www.libraries.cam.ac.uk/services/skills-and-support",
+    "https://www.libraries.cam.ac.uk/services/accessibility",
+    "https://www.libraries.cam.ac.uk/services/borrowing-books",
+    "https://www.libraries.cam.ac.uk/services/cambridge-collections-delivered",
+    "https://www.libraries.cam.ac.uk/services/interlibrary-loans-and-document-delivery",
+    "https://www.libraries.cam.ac.uk/services/cultural-heritage-imaging-laboratory",
+    "https://www.libraries.cam.ac.uk/services/connect-wi-fi",
+    "https://www.libraries.cam.ac.uk/services/print-copy-scan",
+    "https://www.libraries.cam.ac.uk/services/safepod",
+    "https://www.libraries.cam.ac.uk/whats-on/exhibitions",
+    "https://www.libraries.cam.ac.uk/events",
+    "https://www.libraries.cam.ac.uk/whats/accessibility-exhibitions-and-events",
+    "https://www.libraries.cam.ac.uk/about/membership",
+    "https://www.libraries.cam.ac.uk/about/contact-us",
+    "https://www.libraries.cam.ac.uk/about/service-updates",
+    "https://www.libraries.cam.ac.uk/news",
+    "https://www.libraries.cam.ac.uk/about/press-and-media",
+    "https://www.libraries.cam.ac.uk/about/our-vision",
+    "https://www.libraries.cam.ac.uk/about/leadership-team",
+    "https://www.libraries.cam.ac.uk/about/community-participation",
+    "https://www.libraries.cam.ac.uk/about/conservation-department",
+    "https://www.libraries.cam.ac.uk/about/digital-preservation",
+    "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/historical-printing-room",
+    "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/accessing-special-collections/special-collections",
+    "https://www.libraries.cam.ac.uk/collections-and-archives/university-library-research-institute/about",
+    "https://www.libraries.cam.ac.uk/people",
+    "https://www.libraries.cam.ac.uk/services/cambridge-collections-delivered/click-and-collect",
+    "https://www.libraries.cam.ac.uk/services/cambridge-collections-delivered/scan-and-deliver"
+   ],
+   "marks": {
+    "A1": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "at's On About Support us Search Search and find Search and find overview Search catalogue: iDiscover Online resources Print collections ArchiveSearch Resources by subjec"
+    },
+    "A2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ut Support us Search Search and find Search and find overview Search catalogue: iDiscover Online resources Print collections ArchiveSearch Resources by subject Can't fin"
+    },
+    "A3": {
+     "page": "https://www.libraries.cam.ac.uk/services/connect-wi-fi",
+     "excerpt": "'s operating system, with all the updates and patches installed. 4. Disable any VPNs You need to be in the University Library to access subscription e-resources. C"
+    },
+    "A4": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "us Search Search and find Search and find overview Search catalogue: iDiscover Online resources Print collections ArchiveSearch Resources by subject Can't find what you need?"
+    },
+    "A6": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ies Associated Libraries University Library University Library overview Opening hours How to find the UL When you arrive Library maps Library spaces How to find a bo"
+    },
+    "U1": {
+     "page": "https://www.libraries.cam.ac.uk/services",
+     "excerpt": "ls, as well as staff to help you. When you borrow a book, it will automatically renew, unless someone else requests it. If it's requested, you'll have three days to"
+    },
+    "U3": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ollections delivered Cambridge collections delivered overview Click and Collect Scan and Deliver Print outs from eLD Material from other libraries Material from other libraries"
+    },
+    "U4": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ls for libraries, reader services, image and film requests, and press and media enquiries. Service updates If there are any changes or issues to make you aware of, we"
+    },
+    "U5": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "titutions Order images Order images overview Image prices Image licensing Image FAQs Find a library Find a library overview University Library AHSS Libraries STEMM"
+    },
+    "L2": {
+     "page": "https://www.libraries.cam.ac.uk/services",
+     "excerpt": "e Literature, to Working with Personal and Sensitive Data, and Academic Writing Workshops. You can also book one-to-one sessions tailored to you. Explore how you can de"
+    },
+    "IL4": {
+     "page": "https://www.libraries.cam.ac.uk/services",
+     "excerpt": "oology Library Develop your skills Library courses to develop your academic and research skills, from Critical Reading and Searching the Literature, to Working with Personal a"
+    },
+    "R7": {
+     "page": "https://www.libraries.cam.ac.uk/services/cambridge-collections-delivered/scan-and-deliver",
+     "excerpt": "facilities. There is more information in the Imaging Laboratory FAQs . Digital open access copies routinely being requested and deposited in the University's repository A"
+    },
+    "R5": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "m other libraries Order images Connect to Wi-Fi Print, copy, scan Open Research Research Data Management SafePod Find a library Find a library overview University Library AH"
+    },
+    "R2": {
+     "page": "https://www.libraries.cam.ac.uk/services/cultural-heritage-imaging-laboratory",
+     "excerpt": "ship not needed . Audio-visual services: Imaging of library materials including theses Licensing of library materials Product photography for catalogues, exhibitions"
+    },
+    "R3": {
+     "page": "https://www.libraries.cam.ac.uk/collections-and-archives/university-library-research-institute/about",
+     "excerpt": "d willingness to collaborate. They lead research projects, author and co-author research publications and contribute to other types of research outputs, including exhibitions, catal"
+    },
+    "M1": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "mpany/cambridge-university-library Facebook Opens in a new tab BlueSky Opens in a new tab"
+    },
+    "M2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "www.tiktok.com/@cambridgeunilibrary X Twitter Opens in a new tab Blogs University of Cambridge Uni"
+    },
+    "M3": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "Follow us for fascinating stories Instagram Opens in a new tab YouTube Opens in a new tab Linke"
+    },
+    "M4": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ram.com/cambridgeuniversitylibrary/ YouTube Opens in a new tab LinkedIn Opens in a new tab"
+    },
+    "M5": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ps://www.youtube.com/user/CamUniLib LinkedIn Opens in a new tab Facebook Opens in a new tab"
+    },
+    "M6": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "acebook.com/cambridgeuniversitylibrary/ BlueSky Opens in a new tab TikTok Opens in a new tab"
+    },
+    "M7": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": ".cam.ac.uk +44 0 1223 333030 1223 333030 Useful links Contact us Sign up to our newsletters Library membership Opening hours Tell us what you think News Jobs Policies Fol"
+    },
+    "M8": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "e waterways 19 Nov 2026 1 min read Research Showcase 2026 9 Oct 2026 1 min read New online resources 1 Oct 2026 1 min read Connect your AI tool to Wiley Scholar Gateway 29 Sep 2026"
+    },
+    "I2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "6 9 Oct 2026 1 min read New online resources 1 Oct 2026 1 min read Connect your AI tool to Wiley Scholar Gateway 29 Sep 2026 1 min read We're here to help you Libraria"
+    },
+    "I4": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ons Genizah Collection Historical Printing Room Maps Medieval manuscripts Music Rare Books Royal Commonwealth Society University Archives World collections Special collec"
+    },
+    "L3": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "nu Search Home Search and find Collections and archives Services Find a library What's On About Support us More Home Search and find Collections and archives Services Fi"
+    },
+    "L4": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "M Libraries College Libraries Associated Libraries What's On What's On overview Exhibitions Events Online Book Club Accessibility: exhibitions and events About About over"
+    },
+    "X1": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ute University’s research outputs Services Services overview Skills and support Accessibility Borrowing books Reading lists Cambridge collections delivered Material from ot"
+    },
+    "X2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ne Book Club Accessibility: exhibitions and events About About overview Library membership Contact us Service updates News Press and media Our vision Leadership and annua"
+    },
+    "G1": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "and Southeast Asian collections Research Institute Research Institute overview About us Projects Research opportunities Directory Our team Projects Projects overview P"
+    },
+    "G2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "r newsletters Library membership Opening hours Tell us what you think News Jobs Policies Follow us for fascinating stories Instagram Opens in a new tab YouTube Opens in"
+    },
+    "G3": {
+     "page": "https://www.libraries.cam.ac.uk/about",
+     "excerpt": "bridge scholars, the Library is now home to a physical collection of nearly ten million books, maps, manuscripts, photographs and priceless objects, spanning thousands"
+    },
+    "U6": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "ry with lots of shelves of brightly coloured books Do you like the new website? Feedback from students, researchers, wider University staff, and members of the public i"
+    },
+    "S2": {
+     "page": "https://www.libraries.cam.ac.uk/",
+     "excerpt": "cts research opportunities directory our team"
+    },
+    "S4": {
+     "page": "https://www.libraries.cam.ac.uk/services/connect-wi-fi",
+     "excerpt": "entrance hall for further support. email: readerservices@lib.cam.ac.uk phone: +44 0 1223 333030 :my-0\" libraries and archives contac"
+    },
+    "S6": {
+     "page": "https://www.libraries.cam.ac.uk/about/press-and-media",
+     "excerpt": "of your request. all photography and filming requests require the support of a number of staff, to arrange the filming and on the day, so there are fees to cover this cost. e"
+    },
+    "U7": {
+     "page": "https://www.libraries.cam.ac.uk/services",
+     "excerpt": "lity Libraries and Archives are for everyone. Whether it's resources, services, study spaces, or events, we are committed to providing equal access and ensuring our librar"
+    },
+    "A7": {
+     "page": "https://www.libraries.cam.ac.uk/services/borrowing-books",
+     "excerpt": "d telephone book drop-off box outside ground level, before the entrance steps . Open 24/7. Returning books to faculty and department libraries Return books to the libr"
+    },
+    "I3": {
+     "page": "https://www.libraries.cam.ac.uk/services/borrowing-books",
+     "excerpt": "e Reader Services Desk in the entrance hall. You can also use the red telephone book drop-off box outside ground level, before the entrance steps . Open 24/7. Returning"
+    }
+   }
+  },
+  {
+   "name": "University of Toronto Libraries",
+   "institution": "University of Toronto",
+   "country": "Canada",
+   "url": "https://library.utoronto.ca/",
+   "pages_read": 24,
+   "pages": [
+    "https://library.utoronto.ca/",
+    "https://library.utoronto.ca/use/service/library-accessibility",
+    "https://library.utoronto.ca/libraries",
+    "https://library.utoronto.ca/contact-us",
+    "https://library.utoronto.ca/use/how-to/borrow-library-resources",
+    "https://library.utoronto.ca/use",
+    "https://library.utoronto.ca/exhibits?dateRange=on-now",
+    "https://library.utoronto.ca/spaces",
+    "https://library.utoronto.ca/about",
+    "https://library.utoronto.ca/staff",
+    "https://library.utoronto.ca/policies",
+    "https://library.utoronto.ca/news",
+    "https://library.utoronto.ca/events",
+    "https://guides.library.utoronto.ca/librarysearchtips",
+    "https://library.utoronto.ca/library/robarts",
+    "https://library.utoronto.ca/library/gerstein",
+    "https://library.utoronto.ca/library/utsc",
+    "https://library.utoronto.ca/library/utml",
+    "https://library.utoronto.ca/use/tool/research-guides",
+    "https://library.utoronto.ca/use/services",
+    "https://library.utoronto.ca/exhibit/aere-perennius-classical-traditions-homer-cicero-plutarch-and-apuleius",
+    "https://library.utoronto.ca/node/49383",
+    "https://library.utoronto.ca/use/service/online-accessibility-and-university-toronto-libraries",
+    "https://library.utoronto.ca/policy/online-privacy-and-data-collection"
+   ],
+   "marks": {
+    "A2": {
+     "page": "https://library.utoronto.ca/library/utml",
+     "excerpt": "ice GIS and data services at the U of T Mississauga Library Data analysis, data discovery, data visualization, and geospatial software support See all services & tools A"
+    },
+    "A3": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "Libraries A note from the University Chief Librarian LIBRARY NEWS Nov 16, 2026 From Homer to Hollywood: The enduring legacy of classical literature at the Fisher In a Q"
+    },
+    "A4": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "een Once you sign in, you can: See all the search results Be logged in for most online resources i.e. you won’t have to log in every time you click to access an article Check d"
+    },
+    "A5": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "ollections is only available to current students, faculty, and staff. Access to ebooks, full text articles, databases, and other digital tools require users to log in"
+    },
+    "A6": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "page for updates and more information. More Details. Accessibility Libraries & hours Contact us My account Use the library Find books, articles, media, and other fo"
+    },
+    "U1": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "and more information. More Details. Accessibility Libraries & hours Contact us My account Use the library Find books, articles, media, and other formats Borrow library r"
+    },
+    "U3": {
+     "page": "https://library.utoronto.ca/use/how-to/borrow-library-resources",
+     "excerpt": "s or high school students can get access to our library and collection! service Scan and Deliver Request digitized excerpts from books on the shelf at the University of Toronto"
+    },
+    "U4": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "is recommended in one of our many Research Guides . If you have any questions, Ask a Librarian chat is available with live assistance. To learn more advanced research strateg"
+    },
+    "U5": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "s: 15 UTM Library Closed today Bookable spaces: 2 Getting started We're here to help. Make the most of your library. How-to Borrow library resources Find out how to"
+    },
+    "L1": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "ry Closed today Bookable spaces: 15 UTM Library Closed today Bookable spaces: 2 Getting started We're here to help. Make the most of your library. How-to Borrow library resour"
+    },
+    "L2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "ces and study rooms About Staff directory Work with us Policies News, events, & workshops News Events & workshops Publications Special projects Welcome to the Universit"
+    },
+    "IL1": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "brarySearch Getting Started Search this Guide Search How to use LibrarySearch A guide to using the University of Toronto Libraries’ search tool Getting Started Find Specific"
+    },
+    "IL2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "databases, including librarian-recommended choices for your subject area. tool Research guides Research advice, useful tools, and the best resources for your needs service Re"
+    },
+    "IL4": {
+     "page": "https://library.utoronto.ca/library/robarts",
+     "excerpt": "f history and transformation at Robarts Library LIBRARY NEWS Dec 2, 2025 Taking information literacy Beyond Borders A new resource tracks dramatic policy changes in U.S. healthcare"
+    },
+    "R8": {
+     "page": "https://library.utoronto.ca/library/gerstein",
+     "excerpt": "teaching and research See all services & tools Events, Workshops, & News EVENT Citation management: Intro to EndNote Fusion Thursday, January 21, 2027 10:30 AM - 11:30 AM ES"
+    },
+    "R5": {
+     "page": "https://library.utoronto.ca/library/utml",
+     "excerpt": "ents, faculty, and staff in exploring 3D printing and scanning. service GIS and data services at the U of T Mississauga Library Data analysis, data discovery, data visualiza"
+    },
+    "R2": {
+     "page": "https://library.utoronto.ca/library/gerstein",
+     "excerpt": "laborate with a health science or social science librarian on your knowledge synthesis service 3D printing course instruction and research lab support at Gerstein Lib"
+    },
+    "M2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "m/uoftlibraries/ Threads X YouTube https:/"
+    },
+    "M3": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "tps://library.utoronto.ca/use/how-to/support-libraries Instagram Threads X"
+    },
+    "M4": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "eads.com/@uoftlibraries X YouTube © University of Toronto Libraries. All rights"
+    },
+    "M6": {
+     "page": "https://library.utoronto.ca/library/gerstein",
+     "excerpt": "elp-desk Connect with us: F"
+    },
+    "M7": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "Citation Trails Share, cite, export, and save records Save Searches and Create Alerts Requests for Library Pickup or Scan & Deliver Shelf Browse Welcome! LibrarySea"
+    },
+    "M8": {
+     "page": "https://library.utoronto.ca/library/utml",
+     "excerpt": "Student newspaper of Erindale College and UTM, 1968–present See all collections What's New Keep up-to-date with events, news, and exhibitions Celebration of Books U of T"
+    },
+    "I2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "o Select a search tool Find the best tools to support your research. How-to Get Artificial Intelligence support from the Libraries Navigate the evolving world of artificial intelligen"
+    },
+    "I4": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "& Literature British Literature at the Fisher Library Music, Music and Culture, Rare Books Music Library Rare Books Geography, Humanities, Science, Social Sciences Scanne"
+    },
+    "I6": {
+     "page": "https://library.utoronto.ca/library/gerstein",
+     "excerpt": "es Find the right space for creating and studying Silent Study Room at Gerstein Library Recording booth Reserve Group Study Rooms & 3D printers at Gerstein Library See all spaces Research support Get help with your researc"
+    },
+    "L3": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "ons Events & news Workshops, stories, and updates from across the libraries. No upcoming events are scheduled at this time. See all workshops and events LIBRARY NEWS Dec 23, 2"
+    },
+    "L4": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "rowse all services & tools Collections Special collections Archival collections Exhibitions Browse all featured collections Visit & about Libraries and hours Spaces and s"
+    },
+    "X1": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "the library system status page for updates and more information. More Details. Accessibility Libraries & hours Contact us My account Use the library Find books, articles,"
+    },
+    "X2": {
+     "page": "https://library.utoronto.ca/use/service/library-accessibility",
+     "excerpt": "ccessibility services at Gerstein Library Striving for an accessible experience for all users service Accessibility services at U of T Scarborough Library Striving for"
+    },
+    "G1": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "Traditions of Homer, Cicero, Plutarch, and Apuleius See all Exhibits Libraries About the libraries Libraries & hours Staff directory Contact us Policies Accessibility P"
+    },
+    "G2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "t Libraries and hours Spaces and study rooms About Staff directory Work with us Policies News, events, & workshops News Events & workshops Publications Special projects"
+    },
+    "S2": {
+     "page": "https://library.utoronto.ca/",
+     "excerpt": "about staff directory work with us"
+    },
+    "S4": {
+     "page": "https://guides.library.utoronto.ca/librarysearchtips",
+     "excerpt": "s://library.utoronto.ca/use/tool/research-guides . if you have any questions, ask a librarian chat"
+    },
+    "U7": {
+     "page": "https://library.utoronto.ca/libraries",
+     "excerpt": "losed Dec 24 THU : Closed Closed Dec 25 FRI : Closed Closed Dec 26 SAT : Closed Book a study room Dentistry Library St. George campus Public access Restricted access 124 Edward"
+    },
+    "A7": {
+     "page": "https://library.utoronto.ca/library/robarts",
+     "excerpt": "Closed Robarts Common Building Hours Open from 10am Dec 20 SUN : Open from 10am 24 Hours Dec 21 MON : 24 Hours 9am - 5pm Dec 22 TUE : 9am - 5pm Closed Dec 23 WED : Clos"
+    }
+   }
+  },
+  {
+   "name": "UCLA Library",
+   "institution": "University of California, Los Angeles",
+   "country": "United States",
+   "url": "https://www.library.ucla.edu/",
+   "pages_read": 14,
+   "pages": [
+    "https://www.library.ucla.edu/",
+    "https://guides.library.ucla.edu/az/databases",
+    "https://guides.library.ucla.edu/index.php",
+    "https://www.library.ucla.edu/help/services-resources/equipment-lending/",
+    "https://www.library.ucla.edu/help/services-resources/reserve-a-study-space/",
+    "https://guides.library.ucla.edu/az/databases",
+    "https://www.library.ucla.edu/help/services-resources/research-consultations/",
+    "https://www.library.ucla.edu/help/services-resources/connecting-from-off-campus/",
+    "https://www.library.ucla.edu/help/services-resources/",
+    "https://www.library.ucla.edu/visit/events-exhibitions/record-of-a-tenement-gentleman-01-24-27/",
+    "https://www.library.ucla.edu/visit/events-exhibitions/jam-session-with-the-herbie-hancock-institute-of-jazz-performance-ensemble-01-08-27/",
+    "https://www.library.ucla.edu/help/services-resources/research-workshops/",
+    "https://www.library.ucla.edu/visit/events-exhibitions/",
+    "https://www.library.ucla.edu/about/news/"
+   ],
+   "marks": {
+    "A1": {
+     "page": "https://www.library.ucla.edu/help/services-resources/equipment-lending/",
+     "excerpt": "an Period : Three days Reservations : Self-reservable via the Library Equipment Catalog opens in a new tab up to 1 week in advance, reservations required before pickup"
+    },
+    "A2": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "mah De Gruyter Online Dewey Data Digital Science East View Information Services EBSCOhost Edward Elgar Publishing Elsevier Gale Geolytics Historical Information Gatherers, Inc. HSD Media IBISWorld iG Publishing J-DAC JapanKnowledge JSTOR Kanopy Kinokuniya McGraw-Hill Education LLC Mergent NA Publishing Naval Postgraduate School Center for Homeland Defense and Security NewsBank NK News Noor O'Reilly OCLC OECD OnArchitecture OpenEdition OverDrive Ovid Oxford University Press ProQuest Readex Richard K. Miller & Associates Publications RIPM - Le Répertoire International de La Presse Musicale Sabinet SAGE SBRnet SpringerLink Taylor & Francis The Metropolitan Opera UCLA Library US Federal Government Wanfang Data Wiley Digital Archives WDA Wiley Online Library Clear Filters Search Articles Audio Books Business Information Data & Statistics Dictionaries, Encyclopedias & Handbooks Dissertations & Theses E-books Government Documents Images Maps & GIS Medical Reference & Clinical Resources News Primary Sources Reviews Scores Technical Reports Video 1000 Cookbooks Ltd ABC-CLIO Academic Studies Press Alexander Street Press AM Formerly Adam Matthew American Psychological Association Art Song Transpositions Bloomsbury Brepolis BrillOnline Bureau van Dijk CAB Direct Cambridge University Press Cengage Center for Research Libraries CEPIEC China National Knowledge Infrastructure CNKI Clarivate Coherent Digital Covidence Dar Almandumah De Gruyter Online Dewey Data Digital Science East View Information Services EBSCOhost Edward Elgar Publishing Elsevier Gale Geolytics Historical Information Gatherers, Inc. HSD Media IBISWorld iG Publishing J-DAC JapanKnowledge JSTOR Kanopy Kinokuniya McGraw-Hill Education LLC Mergent NA Publishing Naval Postgraduate School Center for Homeland Defense and Security NewsBank NK News Noor O'Reilly OCLC OECD OnArchitecture OpenEdition OverDrive Ovid Oxford University Press ProQuest Readex Richard K. Miller & Associates Publications RIPM - Le Répertoire International de La Presse Musicale Sabinet SAGE SBRnet SpringerLink Taylor & Francis The Metropolitan Opera UCLA Library US Federal Government Wanfang Data Wiley Digital Archives WDA Wiley Online Library Show More Filters Search Articles Audio Books Business Information Data & Statistics Dictionaries, Encyclopedias & Handbooks Dissertations & Theses E-books Government Documents Images Maps & GIS Medical Reference & Clinical Resources News Primary Sources Reviews Scores Technical Reports Video 1000 Cookbooks Ltd ABC-CLIO Academic Studies Press Alexander Street Press AM Formerly Adam Matthew American Psychological Association Art Song Transpositions Bloomsbury Brepolis BrillOnline Bureau van Dijk CAB Direct Cambridge University Press Cengage Center for Research Libraries CEPIEC China National Knowledge Infrastructure CNKI Clarivate Coherent Digital Covidence Dar Almandumah De Gruyter Online Dewey Data Digital Science East View Information Services EBSCOhost Edward Elgar Publishing Elsevier Gale Geolytics Historical Information Gatherers, Inc. HSD Media IBISWorld iG Publishing J-DAC JapanKnowledge JSTOR Kanopy Kinokuniya McGraw-Hill Education LLC Mergent NA Publishing Naval Postgraduate School Center for Homeland Defense and Security NewsBank NK News Noor O'Reilly OCLC OECD OnArchitecture OpenEdition OverDrive Ovid Oxford University Press ProQuest Readex Richard K. Miller & Associates Publications RIPM - Le Répertoire International de La Presse Musicale Sabinet SAGE SBRnet SpringerLink Taylor & Francis The Metropolitan Opera UCLA Library US Federal Government Wanfang Data Wiley Digital Archives WDA Wiley Online Library Cancel Search Clear Filters/Browse All Databases Loading... Other Ways to Find Databases Other Ways to Find Databases A-Z Databases by Title This link opens in a new window A complete list of UCLA's database subscriptions. Databases By Subject This link opens in a new window Quickly browse recommended databases by subject. Research Guides by Subject This link opens in a new window Most subject guides list recommended databases for the topic. Choosing and Using Library Databases This link opens in a new window Ulrichsweb: Global Serials Directory This link opens in a new window This link opens in a new window Lists publication details for more than 300,000 worldwide periodicals journals, magazines, newspapers . Includes information on which databases index specific journals and online availability of periodicals. Connecting from Off-Campus This link opens in a new window Learn how to use a VPN or proxy server to access UCLA Library resources from off-campus. Research Help Research Help Need more research help? We're here for you. chat icon Chat with us online email icon Email us your quick questions person icon Connect with a subject specialist Schedule a Research Consultation If you need help with writing, schedule an appointment with a peer learning facilitator at the Undergraduate Writing Center UWC or a writing consultant at the Graduate Writing Center . New / Trial Databases The following databases are newly acquired or being evaluated for a future subscription. Access Case Files Collection This link opens in a new window New This link opens in a new window Collection of basic science, clinical rotation, medicine, and post-graduate level cases from the McGraw-Hill Case Files series. Includes anatomy, biochemistry, microbiology, anesthesiology, surgery, critical care, etc. AccessAnesthesiology This link opens in a new window New This link opens in a new window Features hundreds of trusted anesthesiology resources, including books, review questions, cases,"
+    },
+    "A3": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "Accessing Online Resources Learn how visitors, students, faculty and staff can access online databases, journals and articles both on campus and remotely. See All Services"
+    },
+    "A4": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "UCLA Library UCLA Home UCLA Library Site Search UC Library Search A-Z Databases Course Reserves Research Guides Advanced Search Get Help With Need gu"
+    },
+    "A5": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "ata & Statistics Dictionaries, Encyclopedias & Handbooks Dissertations & Theses E-books Government Documents Images Maps & GIS Medical Reference & Clinical Resources N"
+    },
+    "A6": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "A-Z Databases Skip to Main Content Locations and Hours Ask Us UCLA Library Research Guides A-Z Databases A-Z Databases Find the best l"
+    },
+    "U1": {
+     "page": "https://www.library.ucla.edu/help/services-resources/equipment-lending/",
+     "excerpt": "ss our virtual Windows desktop, loaded with software and programs. help Borrow, Renew, Return UCLA Library holds a vast collection of physical items accessible to bo"
+    },
+    "U3": {
+     "page": "https://www.library.ucla.edu/help/services-resources/",
+     "excerpt": "Lockers Learn about the YRL day-use and quarter locker rental options. service Document Delivery Users who wish to obtain a scan from UCLA Library collection can utilize our do"
+    },
+    "U4": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "or group work. A-Z Databases Find the best library databases for your research. Research Consultations We can help at every stage of the research process. Schedule a consultation or"
+    },
+    "U5": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "ibrary Search A-Z Databases Course Reserves Research Guides Advanced Search Get Help With Need guidance on how to make the most of the UCLA Library? Below are commo"
+    },
+    "L1": {
+     "page": "https://guides.library.ucla.edu/index.php",
+     "excerpt": "al Formats Featured Guides Databases by Subject This link opens in a new window Getting Started: Information Research Tips This link opens in a new window UCLA University Hist"
+    },
+    "L2": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "he UCLA Library? Below are common areas for which we offer services, resources, workshops and more. Equipment Lending UCLA Library lends a variety of technology equipme"
+    },
+    "IL1": {
+     "page": "https://www.library.ucla.edu/help/services-resources/",
+     "excerpt": "t to incorporate research and writing skills in their courses. resource Library Tutorials Build your research, writing and reading skills with self-paced tutorials, work"
+    },
+    "IL2": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "A Home UCLA Library Site Search UC Library Search A-Z Databases Course Reserves Research Guides Advanced Search Get Help With Need guidance on how to make the most of the UCLA"
+    },
+    "IL4": {
+     "page": "https://www.library.ucla.edu/help/services-resources/",
+     "excerpt": "ence AI tools present both opportunities and challenges to student learning and research skills. UCLA Library experts are here to help. resource Anatomy Models The Louise M. D"
+    },
+    "R4": {
+     "page": "https://www.library.ucla.edu/help/services-resources/",
+     "excerpt": "information on citing sources in various styles, citation managers and avoiding plagiarism. service CLICC Classrooms The Campus Library Instructional Computing Commons CL"
+    },
+    "R8": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "This link opens in a new window Provides federal publications, statistics, and research tools that allow researchers to track policy development. Includes Historic Executive"
+    },
+    "R7": {
+     "page": "https://www.library.ucla.edu/help/services-resources/research-consultations/",
+     "excerpt": "formance and study that span all music genres. Additional Research Support help Scholarly Communication Services Explore resources from UCLA Library to help you understand copyright,"
+    },
+    "R5": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "w New This link opens in a new window Dewey Data offers a wide range of premium datasets covering real estate, government contracts, job postings, and more. Users can f"
+    },
+    "RS5": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "yday lives of African American women during the 20th century. Covers 1897–2013. Altmetric Explorer This link opens in a new window New This link opens in a new window Al"
+    },
+    "RS7": {
+     "page": "https://www.library.ucla.edu/help/services-resources/research-workshops/",
+     "excerpt": "od to Prepare for Super El Niño January 27, 2027 1:00 pm - 2:00 pm Jan 28 Logo \"Scopus\" in orange text color Research Workshop Intro to Scopus January 28, 2027 1:00 p"
+    },
+    "R1": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "together in the Preservation and Conservation Lab Point of View, Collections Blueprints and beyond: Safeguarding Richard Neutra's architectural legacy at UCLA Library"
+    },
+    "R2": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "Business Information Data & Statistics Dictionaries, Encyclopedias & Handbooks Dissertations & Theses E-books Government Documents Images Maps & GIS Medical Reference & Cl"
+    },
+    "M2": {
+     "page": "https://www.library.ucla.edu/help/services-resources/equipment-lending/",
+     "excerpt": "l campus BruinCard Terms & Conditions opens in a new tab . Eligibility All CLICC resources and service"
+    },
+    "M7": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "osals are due Monday, Jan. 11, 2027 See All News UCLA Library Home Stay updated Subscribe to get the latest updates on what's happening with UCLA Library. Email Address"
+    },
+    "M9": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "is May 12, 2022 The repatriation of Judaica texts served as catalyst for a UCLA Library-hosted symposium. Shelf filled with books Announcement Letter from the university librarian — sp"
+    },
+    "I2": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "and is headquartered in Washington, D.C. Using this resource with a generative artificial intelligence solution is not permitted. ProQuest Trends & Policy This link opens in a new wi"
+    },
+    "I4": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "Canadian History and Culture, Part 2 1900–1970 . Contains over 200,000 pages of digitized literary magazines, activist newspapers, art journals, newspapers, and cultural"
+    },
+    "I6": {
+     "page": "https://www.library.ucla.edu/help/services-resources/reserve-a-study-space/",
+     "excerpt": "t allow up to four people. Collaboration Pods default Charles E. Young Research Library YRL Collaboration pods in the YRL Research Commons with an open space concept allowing groups of six to eight to huddle and collab"
+    },
+    "L3": {
+     "page": "https://www.library.ucla.edu/visit/events-exhibitions/record-of-a-tenement-gentleman-01-24-27/",
+     "excerpt": "Record of a Tenement Gentleman UCLA Library UCLA Home Events & Exhibitions Record of a Tenement Gentleman Screening A young boy and an older"
+    },
+    "L4": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "les both on campus and remotely. See All Services & Resources Featured Events & Exhibitions A young boy and an older woman sitting side by side Screening Screening Record"
+    },
+    "X1": {
+     "page": "https://www.library.ucla.edu/help/services-resources/",
+     "excerpt": "source A-Z Databases Find the best library databases for your research. service Accessibility Resources Library staff members work to ensure that all materials, programs an"
+    },
+    "X2": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "ule a consultation or stop by a help desk! Accessing Online Resources Learn how visitors, students, faculty and staff can access online databases, journals and articles"
+    },
+    "G1": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "ography, 1801-1819” by Ralph R. Shaw and Richard H. Shoemaker. Includes African History and Culture, 1540-1921: Imprints from the Library Company of Philadelphia; Amer"
+    },
+    "G2": {
+     "page": "https://guides.library.ucla.edu/az/databases",
+     "excerpt": "tracks the online attention of research outputs on social media, news outlets, policy documents, patents, clinical guidelines, and more. America's Historical Imprint"
+    },
+    "G3": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "arning April 23, 2024 Over the past decade, the Library has purchased access to millions of journals, books and other resources Actress Anna May Wong and children at t"
+    },
+    "U6": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "binder of audio cassettes from the Stanley Quinn papers Collections Press Play: Surveying A/V materials in UCLA Library Special Collections May 1, 2026 Project manage"
+    },
+    "S2": {
+     "page": "https://www.library.ucla.edu/help/services-resources/research-consultations/",
+     "excerpt": "rch help we're here to help! library staff can support your research journey with a variety of services, tools and resourc"
+    },
+    "S4": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "zlitt returns to ucla bringing progressive leadership experience as an academic librarian ucla school of theater, film and television professor kathleen mchugh with filmmaker danis goulet announcement indi"
+    },
+    "S5": {
+     "page": "https://www.library.ucla.edu/about/news/",
+     "excerpt": "ent, teaching and learning ucla library to host 20 top academic librarians for professional development program"
+    },
+    "U2": {
+     "page": "https://www.library.ucla.edu/visit/events-exhibitions/record-of-a-tenement-gentleman-01-24-27/",
+     "excerpt": "by his family. Recurring shots of other young boys killing time around the city suggest a social problem film but co-writer and director Yasujirō Ozu eschews systemic an"
+    },
+    "U7": {
+     "page": "https://www.library.ucla.edu/",
+     "excerpt": "a variety of technology equipment to support learning and research. Reserving a Study Space Reserve a study space across our various library locations for individual or gr"
+    }
+   }
+  },
+  {
+   "name": "HKU Libraries",
+   "institution": "The University of Hong Kong",
+   "country": "Hong Kong SAR, China",
+   "url": "https://www.lib.hku.hk/",
+   "pages_read": 31,
+   "pages": [
+    "https://www.lib.hku.hk/",
+    "https://lib.hku.hk/newsblog/?p=2225",
+    "https://www.lib.hku.hk/general/e-form/book-a-space.html",
+    "https://www.lib.hku.hk/check_form/ask_a_librarian-form/",
+    "https://www.lib.hku.hk/general/contactus_staff.html",
+    "https://aipal.lib.hku.hk/",
+    "https://www.lib.hku.hk/userinfo/staff.html",
+    "https://www.lib.hku.hk/userinfo/public.html",
+    "https://libguides.lib.hku.hk/turnitin",
+    "https://libguides.lib.hku.hk/researchsupport",
+    "https://libguides.lib.hku.hk/",
+    "https://www.lib.hku.hk/training-event/",
+    "https://libguides.lib.hku.hk/az.php",
+    "https://www.lib.hku.hk/database/index.html",
+    "https://lib.hku.hk/hkulauth/authenticate/www?uri=https%3A%2F%2Flib.hku.hk%2Fhkulauth%2Fservice%2Fuprint%3Ftoken%3D",
+    "https://www.lib.hku.hk/general/abouthkul/index.html",
+    "https://www.lib.hku.hk/general/policy.html",
+    "https://www.lib.hku.hk/general/contactus.html",
+    "https://lib.hku.hk/past_events/",
+    "https://lib.hku.hk/mainlib/index.html",
+    "https://www.lib.hku.hk/mediaservices/main.html",
+    "https://www.lib.hku.hk/fineartsdigitallib/index.html",
+    "https://lib.hku.hk/newsblog/?p=2223",
+    "https://lib.hku.hk/newsblog/?p=2220",
+    "https://lib.hku.hk/newsblog/?p=2080",
+    "https://lib.hku.hk/newsblog/?p=2056",
+    "https://lib.hku.hk/newsblog/?p=2024",
+    "https://lib.hku.hk/newsblog/?p=1991",
+    "https://lib.hku.hk/newsblog/?p=1971",
+    "https://lib.hku.hk/newsblog/?p=886",
+    "https://lib.hku.hk/newsblog/"
+   ],
+   "marks": {
+    "A1": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "s co-branded LES 3917 7007 libmedia@hku.hk Collection Services - Acquisitions - Cataloguing - Gifts & Exchange 3917 0929 3917 0920 3917 0949 libser@hku.hk libcat@hku.h"
+    },
+    "A2": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "te Search Advanced Search Search the Libraries Collections Search Scope Books & Articles+ Books+ Articles+ Beyond HKU HKALL + Interlibrary Loan Book Title Book Author Ar"
+    },
+    "A3": {
+     "page": "https://www.lib.hku.hk/userinfo/staff.html",
+     "excerpt": "ol Turnitin @HKU: A text-matching software to spot possible cases of plagiarism Off-campus Access to Libraries Electronic Resources Readinglist@HKUL : Set up course readi"
+    },
+    "A4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "Services Research Support@HKUL Library Guides Training Calendar Tools Find@HKUL Databases HKUL Digital Initiatives Digitized Collections BrowZine Digital Magazines & Jou"
+    },
+    "A5": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "n Study Space Digital Repository @ HKUL China Through Western Eyes e-Video HKUL eBooks HKU Press Digital Editions Hong Kong and the West until 1860 Hong Kong Heritage"
+    },
+    "A6": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "About HKUL About HKUL Policy Contact us Giving to HKUL Publications Past Events Hours & Locations Main Library Main Library --- --- Library 24 Study Hub Hours of ser"
+    },
+    "U1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "ary Regulations Annual Report FOCUS Newsletter Borrowing and Requesting Borrow, Renew, Recall Inter-branch Delivery Interlibrary Loan Storage Collection Request Equi"
+    },
+    "U3": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "Collections Search Scope Books & Articles+ Books+ Articles+ Beyond HKU HKALL + Interlibrary Loan Book Title Book Author Article Title Search electronic resources Search re"
+    },
+    "U4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "sources Search reading list Search library services and facilities Pause 1 of 7 Ask a Librarian Email Call us at 3917-2202 Chat with AiPal Research Consultation Services for S"
+    },
+    "U5": {
+     "page": "https://www.lib.hku.hk/check_form/ask_a_librarian-form/",
+     "excerpt": "l-a-Librarian\"? Email-a-Librarian is an electronic reference service offered to help HKUL users with queries regarding various library services, facilities and reso"
+    },
+    "L1": {
+     "page": "https://www.lib.hku.hk/general/abouthkul/index.html",
+     "excerpt": "tudy. For more convenience, book a space before visiting the Libraries. Library Orientation and Workshops Mastering the necessary research skills is crucial to your learni"
+    },
+    "L2": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "tutional Repository Research Data Services Research Support@HKUL Library Guides Training Calendar Tools Find@HKUL Databases HKUL Digital Initiatives Digitized Collectio"
+    },
+    "IL1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "olars Hub Institutional Repository Research Data Services Research Support@HKUL Library Guides Training Calendar Tools Find@HKUL Databases HKUL Digital Initiatives Digitized"
+    },
+    "IL2": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "braries. Feel free to approach a team of service-oriented and customer-centered subject librarians to learn more about how our support can be integrated into the various stages o"
+    },
+    "IL4": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "ng and research needs. I also conduct subject specific and general workshops on information literacy and literature searching. Please feel free to contact me and I am happy to work"
+    },
+    "R4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "for Students Staff Graduates Public/Visitors Services about Learning & Research Turnitin Plagiarism Checking HKU Scholars Hub Institutional Repository Research Data Ser"
+    },
+    "R8": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "ook A Space / e-Forms HKUL About HKUL Contact Us Contact Us Training, Research, Endnote, Infoservices, Turnitin - Banner Contact Us Service Contact Point Staff Directo"
+    },
+    "R7": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "rian Jacky Li AI Literacy and Learning Experience Librarian Cindy Liang Head of Scholarly Communications Fanny Liu Research Services Librarian Stella Chow Lending Services and Learnin"
+    },
+    "R5": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "Research Turnitin Plagiarism Checking HKU Scholars Hub Institutional Repository Research Data Services Research Support@HKUL Library Guides Training Calendar Tools Find@HKUL"
+    },
+    "RS5": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "h Information Management System RIMS , managing the Scholars Hub, and providing bibliometrics and research impact services. If you have any queries or require assistance wi"
+    },
+    "RS7": {
+     "page": "https://libguides.lib.hku.hk/researchsupport",
+     "excerpt": "ent ; Japan Platform for Patent Information ; KIPRIS ; Lens.org ; Patentscope ; SciFinder ; CNIPA ; USPTO • Identify emerging research trends using analytical tools: ESI"
+    },
+    "R1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "ervices about Learning & Research Turnitin Plagiarism Checking HKU Scholars Hub Institutional Repository Research Data Services Research Support@HKUL Library Guides Training Calendar T"
+    },
+    "R2": {
+     "page": "https://libguides.lib.hku.hk/turnitin",
+     "excerpt": "The Policy Board of Postgraduate Education has approved that all MPhil and PhD theses submitted from January 1, 2011 and thereafter are required to go through a comp"
+    },
+    "R3": {
+     "page": "https://libguides.lib.hku.hk/researchsupport",
+     "excerpt": "Citation Impact FWCI ; Altmetrics; Scite • Author-level metrics : Times Cited; H-index; Field-Weighted Citation Impact FWCI • International Collaborations : % Interna"
+    },
+    "RV4": {
+     "page": "https://libguides.lib.hku.hk/researchsupport",
+     "excerpt": "l the HKUL Search Assistant and Reload via HKUL • Use search tools: Find@HKUL ; Google Scholar ; Multi-disciplinary databases ; E-Theses Databases ; HKUL Digital Initiatives"
+    },
+    "M1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "ations Facebook Instagram YouTube"
+    },
+    "M2": {
+     "page": "https://www.lib.hku.hk/general/abouthkul/index.html",
+     "excerpt": "form/ • Website: • Twitter: • Facebook:"
+    },
+    "M3": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "index.html Facebook Instagram YouTube About HKUL http"
+    },
+    "M4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "kulib Instagram YouTube About HKUL Strategic Plan"
+    },
+    "M5": {
+     "page": "https://www.lib.hku.hk/general/abouthkul/index.html",
+     "excerpt": ".com/hkulibrary • Linkedin: Updated: Oct 2023 Back to Top ht"
+    },
+    "M7": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "agram YouTube About HKUL Strategic Plan Library Regulations Annual Report FOCUS Newsletter Borrowing and Requesting Borrow, Renew, Recall Inter-branch Delivery Interlibra"
+    },
+    "I2": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "rning Services Coordinator Rebecca Tam Acting Fung Ping Shan Librarian Jacky Li AI Literacy and Learning Experience Librarian Cindy Liang Head of Scholarly Communications"
+    },
+    "I4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "fting History Online e-Video to become obselete ExamBase Fung Ping Shan Library Rare Books Online Historical Laws of Hong Kong Online HKU Scholars Hub More Collections Th"
+    },
+    "I6": {
+     "page": "https://www.lib.hku.hk/general/e-form/book-a-space.html",
+     "excerpt": "application LIC Classroom booking application Book A Space Available Total Main Library 3D printers and scanners 2/F AV group viewing rooms 1/F Communal Virtual PC Level 3 Comput"
+    },
+    "L3": {
+     "page": "https://libguides.lib.hku.hk/researchsupport",
+     "excerpt": "bliometrics Research Tools External Databases Seminars, Training Workshops, and Library Events, etc Quick Links ► HKU Scholars Hub ► Research Data Services ► EndNote ► Turnit"
+    },
+    "L4": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "expertise extends to implementing measures to prevent deterioration, preparing exhibitions, providing digitization support, engaging in public outreach, and offering pre"
+    },
+    "X1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "Copyright © 2020 All rights reserved. Privacy Policy Copyright & Disclaimer Web Accessibility"
+    },
+    "X2": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "t with AiPal Research Consultation Services for Students Staff Graduates Public/Visitors Services about Learning & Research Turnitin Plagiarism Checking HKU Scholars Hu"
+    },
+    "G1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "nals Online More Digital Repository @ HKUL Other Collections Basic Law Drafting History Online e-Video to become obselete ExamBase Fung Ping Shan Library Rare Books On"
+    },
+    "G2": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "BrowZine Digital Magazines & Journals Top up uPrint Quota About HKUL About HKUL Policy Contact us Giving to HKUL Publications Past Events Hours & Locations Main Libra"
+    },
+    "G3": {
+     "page": "https://www.lib.hku.hk/userinfo/public.html",
+     "excerpt": "tablished in 1912 and is the oldest academic library in Hong Kong with over two million volumes of collections. It now comprises the Main Library and six specialist br"
+    },
+    "U6": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "ory of Dr. Kan Lai Bing Improvement ideas gleaned from the results of 2023 User Survey Librarian’s Message re: HKU Libraries supports Open Scholarship 2024 New Policy"
+    },
+    "Q1": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "tions List Beware: a phishing e-mail pretending to be from the Libraries Senate Library Committee Agendas and Minutes ...More news and announcements Back to Top Find @HKUL MyAcc"
+    },
+    "S1": {
+     "page": "https://lib.hku.hk/newsblog/?p=2080",
+     "excerpt": "resulted in several books and articles published locally and overseas. notably, dr. kan was also the university librarian and director of the university library system of the chinese university of hong"
+    },
+    "S2": {
+     "page": "https://www.lib.hku.hk/general/contactus_staff.html",
+     "excerpt": "ervice contact point staff directory service contact point"
+    },
+    "S4": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "ib.hku.hk/ pause 1 of 7 ask a librarian email call us at 3917-2202"
+    },
+    "S5": {
+     "page": "https://lib.hku.hk/newsblog/?p=2056",
+     "excerpt": "om space and facility transformation, service enhancement, collection review to staff development. respective library teams are working on action plans with a view to deploying"
+    },
+    "U2": {
+     "page": "https://www.lib.hku.hk/userinfo/staff.html",
+     "excerpt": "gs for student access via HKU Moodle or as a public list Collection Development Recommend a purchase: Book Recommendation Online Book Recommendation Online for recommendations usin"
+    },
+    "U7": {
+     "page": "https://www.lib.hku.hk/",
+     "excerpt": "loan Library Facilities Copy, Print, Scan Computers e-Learning Lab Registration Study Space Digital Repository @ HKUL China Through Western Eyes e-Video HKUL eBooks HKU Pr"
+    },
+    "A7": {
+     "page": "https://www.lib.hku.hk/general/abouthkul/index.html",
+     "excerpt": "one at the Main Library or any of the three branch libraries or at one of three 24/7 Automated Book Returns located at the Main Library, the Lui Che Woo Law Library"
+    },
+    "I3": {
+     "page": "https://lib.hku.hk/newsblog/?p=2220",
+     "excerpt": "e Interlibrary Loan services of your home library. return the materials via our book drop and automated book returns or the JULAC Book Return Service at your home librar"
+    }
+   }
+  }
+ ],
+ "count": {
+  "A1": 4,
+  "A2": 5,
+  "A3": 5,
+  "A4": 5,
+  "A5": 4,
+  "A6": 5,
+  "U1": 5,
+  "U3": 5,
+  "U4": 5,
+  "U5": 5,
+  "E1": 0,
+  "L1": 3,
+  "L2": 5,
+  "IL1": 3,
+  "IL2": 4,
+  "IL3": 0,
+  "IL4": 4,
+  "R4": 3,
+  "R8": 4,
+  "R7": 4,
+  "R5": 5,
+  "RS5": 2,
+  "RS6": null,
+  "RS7": 3,
+  "R1": 3,
+  "R2": 5,
+  "R3": 3,
+  "RV4": 2,
+  "RV5": 1,
+  "M1": 2,
+  "M2": 4,
+  "M3": 4,
+  "M4": 4,
+  "M5": 3,
+  "M6": 3,
+  "M7": 5,
+  "M8": 2,
+  "M9": 1,
+  "M10": null,
+  "I1": 1,
+  "I2": 5,
+  "I4": 5,
+  "I5": 0,
+  "I6": 3,
+  "L3": 5,
+  "L4": 5,
+  "X1": 5,
+  "X2": 5,
+  "X3": null,
+  "G1": 5,
+  "G2": 5,
+  "G3": 3,
+  "U6": 4,
+  "Q1": 1,
+  "Q2": 0,
+  "S1": 1,
+  "S2": 5,
+  "S3": null,
+  "S4": 5,
+  "S5": 2,
+  "S6": 1,
+  "U2": 3,
+  "U7": 5,
+  "A7": 4,
+  "I3": 3,
+  "AC1": null,
+  "AC2": null,
+  "AC3": null,
+  "AC4": null
+ },
+ "n": 5,
+ "must": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "U1",
+  "U3",
+  "U4",
+  "U5",
+  "L2",
+  "IL2",
+  "IL4",
+  "R8",
+  "R7",
+  "R5",
+  "R2",
+  "M2",
+  "M3",
+  "M4",
+  "M7",
+  "I2",
+  "I4",
+  "L3",
+  "L4",
+  "X1",
+  "X2",
+  "G1",
+  "G2",
+  "U6",
+  "S2",
+  "S4",
+  "U7",
+  "A7"
+ ],
+ "na": {
+  "RS6": "Shodhganga is an Indian national service",
+  "AC1": "INFLIBNET is an Indian national service",
+  "AC2": "ONOS and N-LIST are Indian national schemes",
+  "AC4": "NDLI is an Indian national service",
+  "X3": "Hindi and regional-language content is specific to India",
+  "M10": "ILA, IASLIC and CALIBER are Indian bodies",
+  "S3": "the pattern looks for Indian qualifications (M.Lib.I.Sc., UGC-NET)",
+  "AC3": "question-paper archives are an Indian examination practice"
+ },
+ "rule": "Each reference library was read on its home page and up to 30 linked pages on its own site whose link names a service, and tested with the same patterns as Indian libraries. A check met by at least 4 of the 5 reference libraries is treated as a global must-have. India-specific checks are not applicable. Reference libraries are not scored or ranked."
+}

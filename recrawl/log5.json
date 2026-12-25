@@ -1,0 +1,6259 @@
+{
+ "in0107": {
+  "id": "in0107",
+  "name": "Bhupendra Narayan Mandal University",
+  "website": "http://bnmu.ac.in/",
+  "listed_website": "http://bnmu.bih.nic.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bnmu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://bnmu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bnmu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.bnmu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://bnmu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bnmu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bnmu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bnmu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bnmu.ac.in/library.php",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://bnmu.ac.in/",
+  "home_route": "direct",
+  "home_title": "BNMU || Bhupendra Narayan Mandal University",
+  "candidates": [],
+  "status": "captured",
+  "library_url": "https://bnmu.ac.in/library.php",
+  "method": "common library address on the institution domain",
+  "library_title": "BNMU || Bhupendra Narayan Mandal University",
+  "chars": 43
+ },
+ "in0089": {
+  "id": "in0089",
+  "name": "Baba Farid University of Health Sciences",
+  "website": "https://bfuhs.ggsmch.org/",
+  "listed_website": "http://www.bfuhs.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bfuhs.ggsmch.org/",
+    "direct",
+    200
+   ],
+   [
+    "http://bfuhs.ggsmch.org/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bfuhs.ggsmch.org/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.bfuhs.ggsmch.org/",
+    "direct",
+    200
+   ],
+   [
+    "https://bfuhslibrary.in/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://bfuhs.ggsmch.org/",
+  "home_route": "direct",
+  "home_title": "BABA FARID UNIVERSITY",
+  "candidates": [
+   [
+    1,
+    "https://bfuhslibrary.in/",
+    "Library"
+   ],
+   [
+    -1,
+    "https://recruitment.ggsmch.org/bfu-25-24-ucer/",
+    "Online applications are invited w.e.f 10-09-2025 to 23-09-2025 from eligible can"
+   ],
+   [
+    -1,
+    "http://14.139.229.27/opac/",
+    "Library Opac"
+   ],
+   [
+    -2,
+    "https://bfuhs.ac.in/bfuhsrecruitments2023/printrollno2.aspx",
+    "Click here to download Rollno for Library Assistant"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://bfuhslibrary.in/",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "University Library & Health Information System – Baba Farid University of Health Sciences, Faridkot",
+  "chars": 3596
+ },
+ "in0184": {
+  "id": "in0184",
+  "name": "Dr. N.T.R. University of Health Sciences",
+  "website": "https://drntr.uhsap.in/",
+  "listed_website": "https://drntruhs.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://drntr.uhsap.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://drntr.uhsap.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.drntr.uhsap.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.drntr.uhsap.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://uhsap.in/library.php",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/library.php",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/library.html",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/en/library",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/facilities/library",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/library/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/central-library.php",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/index.php/library",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/page/library",
+    "direct",
+    null
+   ],
+   [
+    "https://www.uhsap.in/pages/library",
+    "direct",
+    null
+   ]
+  ],
+  "home": "https://drntr.uhsap.in/",
+  "home_route": "direct",
+  "home_title": "DRNTRUHS website",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0290": {
+  "id": "in0290",
+  "name": "Kerala Agricultural Unviersity",
+  "website": "http://kau.in/",
+  "listed_website": "http://www.kau.edu",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kau.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://kau.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.kau.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.kau.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://library.kau.in/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://kau.in/",
+  "home_route": "direct",
+  "home_title": "Kerala Agricultural University | Towards excellence in Agricultural Education",
+  "candidates": [
+   [
+    9,
+    "http://library.kau.in/",
+    "Library"
+   ],
+   [
+    6,
+    "https://library.kau.in/",
+    "Library Information System"
+   ],
+   [
+    5,
+    "https://kau.in/institution/central-library-vellanikkara",
+    "Central Library"
+   ],
+   [
+    2,
+    "https://kau.in/librarian",
+    "Librarian"
+   ],
+   [
+    2,
+    "https://kau.in/library-and-information-system",
+    "Library"
+   ],
+   [
+    2,
+    "https://kau.in/repeat-libraries",
+    "Repeat Libraries for Genome Analysis"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "http://library.kau.in/",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "Kerala Agricultural University | Towards excellence in Agricultural Education",
+  "chars": 8027
+ },
+ "in0168": {
+  "id": "in0168",
+  "name": "Doon University",
+  "website": "https://www.doonuniversity.ac.in/",
+  "listed_website": "http://www.gov.ua.nic.in/doonuniversity",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://doonuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://doonuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.doonuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.doonuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://doonuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://doonuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.doonuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.doonuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://doonuniversity.ac.in/central-library",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://doonuniversity.ac.in/home",
+  "home_route": "direct",
+  "home_title": "Home | Doon University",
+  "candidates": [
+   [
+    8,
+    "https://doonuniversity.ac.in/central-library",
+    "Central Library"
+   ],
+   [
+    8,
+    "https://www.doonuniversity.ac.in/library/",
+    "Central Library"
+   ],
+   [
+    2,
+    "https://doonuniversity.ac.in/sss-lis",
+    "Department of Library and Information Sciences"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://doonuniversity.ac.in/central-library",
+  "method": "linked from homepage as \"Central Library\"",
+  "library_title": "Doon University| About the Library",
+  "chars": 13752
+ },
+ "in0179": {
+  "id": "in0179",
+  "name": "Dr. Babasaheb Ambedkar Marathwada University",
+  "website": "http://bamu.ac.in/",
+  "listed_website": "http://www.bamu.net",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bamu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://bamu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bamu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.bamu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://bamu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bamu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bamu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bamu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bamu.ac.in/campus/institutional-excellence/krc-library/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://www.bamu.ac.in/",
+  "home_route": "direct",
+  "home_title": "Dr. Babasaheb Ambedkar Marathwada University | Official Website",
+  "candidates": [
+   [
+    5,
+    "https://www.bamu.ac.in/campus/institutional-excellence/krc-library/",
+    "KRC - Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://www.bamu.ac.in/campus/institutional-excellence/krc-library/",
+  "method": "linked from homepage as \"KRC - Library\"",
+  "library_title": "Dr. Babasaheb Ambedkar Marathwada University | Official Website",
+  "chars": 143100
+ },
+ "in0242": {
+  "id": "in0242",
+  "name": "International Institute of Information Technology (IIIT)",
+  "website": "http://www.iiit.ac.in/",
+  "listed_website": "https://www.iiit-bh.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://iiit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://iiit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.iiit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.iiit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://iiit.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://iiit.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.iiit.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.iiit.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.iiit.ac.in/library/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://www.iiit.ac.in/",
+  "home_route": "direct",
+  "home_title": "Home - IIIT Hyderabad",
+  "candidates": [
+   [
+    8,
+    "https://www.iiit.ac.in/library/",
+    "Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://www.iiit.ac.in/library/",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "Library - IIIT Hyderabad",
+  "chars": 10106
+ },
+ "in0363": {
+  "id": "in0363",
+  "name": "Mahatma Phule Krishi Vidyapeeth",
+  "website": "http://www.mpkv.ac.in/",
+  "listed_website": "http://www.mpkv.mah.nic.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:29Z",
+  "tries": [
+   [
+    "https://mpkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://mpkv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.mpkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.mpkv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://mpkv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mpkv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.mpkv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mpkv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://mpkv.ac.in/Library/About",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://mpkv.ac.in/",
+  "home_route": "direct",
+  "home_title": "Mahatma Phule Krishi Vidyapeeth - MPKV Rahuri Official Website",
+  "candidates": [
+   [
+    2,
+    "https://mpkv.ac.in/Library/About",
+    "About"
+   ],
+   [
+    2,
+    "https://mpkv.ac.in/Library/LibCollections",
+    "Collections"
+   ],
+   [
+    2,
+    "https://mpkv.ac.in/Library/LibSections",
+    "Sections"
+   ],
+   [
+    2,
+    "https://mpkv.ac.in/Library/LibFacilities",
+    "Facilities"
+   ],
+   [
+    2,
+    "https://mpkv.ac.in/Library/LibServices",
+    "Services"
+   ],
+   [
+    2,
+    "https://mpkv.ac.in/Library/LibLinks",
+    "Links"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://mpkv.ac.in/Library/About",
+  "method": "linked from homepage as \"About\"",
+  "library_title": "About - Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+  "chars": 9881
+ },
+ "in0185": {
+  "id": "in0185",
+  "name": "Dr. Punjabrao Deshmukh Krishi Vidyapeeth",
+  "website": "http://www.pdkv.ac.in/",
+  "listed_website": "http://www.pdkv.mah.nic.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://pdkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://pdkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.pdkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.pdkv.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://pdkv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pdkv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pdkv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pdkv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pdkv.ac.in/?page_id=1772",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://www.pdkv.ac.in/wp-signup.php?new=pdkv.ac.in",
+  "home_route": "direct",
+  "home_title": "Dr. P. D. Krishi Vidyapeeth, Akola",
+  "candidates": [
+   [
+    5,
+    "https://www.pdkv.ac.in/?page_id=1772",
+    "University Library"
+   ],
+   [
+    5,
+    "https://www.pdkv.ac.in/?page_id=1780",
+    "Library Membership"
+   ],
+   [
+    5,
+    "https://www.pdkv.ac.in/?page_id=1784",
+    "Library Services"
+   ],
+   [
+    -4,
+    "https://www.elibrary.icrisat.org/Agri_Web_files/Agricultural_Websites_on_the_Net.htm",
+    "A to Z Journals List"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://www.pdkv.ac.in/?page_id=1772",
+  "method": "linked from homepage as \"University Library\"",
+  "library_title": "University Library eg: Dr. Panjabrao Deshmukh Krishi Vidyapeeth, Akola",
+  "chars": 8292
+ },
+ "in0384": {
+  "id": "in0384",
+  "name": "Nalanda Open University",
+  "website": "http://www.nou.ac.in/",
+  "listed_website": "http://www.nalandaopenuniversity.com,",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:32Z",
+  "tries": [
+   [
+    "https://nou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://nou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.nou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.nou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://nou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://nou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.nou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.nou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://nou.ac.in/library.php",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://nou.ac.in/",
+  "home_route": "direct",
+  "home_title": "",
+  "candidates": [],
+  "status": "captured",
+  "library_url": "https://nou.ac.in/library.php",
+  "method": "common library address on the institution domain",
+  "library_title": "",
+  "chars": 0
+ },
+ "in0209": {
+  "id": "in0209",
+  "name": "Gujarat University of Transplantation Sciences",
+  "website": "https://www.guts.ac.in/",
+  "listed_website": "http://www.guts.education/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://guts.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://guts.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.guts.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.guts.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://guts.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://guts.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.guts.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.guts.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://guts.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.guts.ac.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://guts.ac.in/",
+  "home_route": "direct",
+  "home_title": "Gujarat University of Transplantation Sciences",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0308": {
+  "id": "in0308",
+  "name": "Krishna Kanta Handiqui State Open University",
+  "website": "https://kkhsou.ac.in/web/",
+  "listed_website": "http://www.kkhsou.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kkhsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://kkhsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.kkhsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.kkhsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://kkhsou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kkhsou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kkhsou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kkhsou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kkhsou.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kkhsou.ac.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://kkhsou.ac.in/",
+  "home_route": "direct",
+  "home_title": "Krishna Kanta Handiqui State Open University",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0201": {
+  "id": "in0201",
+  "name": "Gondwana University",
+  "website": "https://unigug.ac.in/",
+  "listed_website": "http://www.gondwana.digitaluniversity.org,",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://unigug.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://unigug.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.unigug.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.unigug.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://unigug.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://unigug.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.unigug.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.unigug.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://unigug.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.unigug.ac.in/index.php/library",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://unigug.ac.in/",
+  "home_route": "direct",
+  "home_title": "Gondwana University",
+  "candidates": [],
+  "status": "captured",
+  "library_url": "https://www.unigug.ac.in/index.php/library",
+  "method": "common library address on the institution domain",
+  "library_title": "Gondwana University",
+  "chars": 14113
+ },
+ "in0094": {
+  "id": "in0094",
+  "name": "Bangalore University",
+  "website": "http://bangaloreuniversity.ac.in/",
+  "listed_website": "https://eng.bangaloreuniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bangaloreuniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bangaloreuniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bangaloreuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bangaloreuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bangaloreuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bangaloreuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bangaloreuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://bangaloreuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0109": {
+  "id": "in0109",
+  "name": "Bidhan Chandra Krishi Vishwavidyalaya",
+  "website": "https://www.bckv.edu.in/",
+  "listed_website": "http://www.bckv.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bckv.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://bckv.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.bckv.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.bckv.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://bckv.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bckv.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bckv.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bckv.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bckv.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://bckv.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0313": {
+  "id": "in0313",
+  "name": "Kurukshetra University",
+  "website": "http://www.kuk.ac.in/",
+  "listed_website": "http://www.kuk.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kuk.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://kuk.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kuk.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.kuk.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://kuk.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kuk.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kuk.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kuk.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kuk.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://kuk.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0217": {
+  "id": "in0217",
+  "name": "Gurucharan University",
+  "website": "https://www.gurucharanuniversity.ac.in/",
+  "listed_website": "https://gurucharancollege.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://gurucharanuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://gurucharanuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.gurucharanuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.gurucharanuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://gurucharanuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://gurucharanuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.gurucharanuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.gurucharanuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://gurucharanuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://gurucharanuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0230": {
+  "id": "in0230",
+  "name": "Himachal Pradesh University",
+  "website": "http://www.hpuniv.ac.in/",
+  "listed_website": "https://hpuniv.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://hpuniv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://hpuniv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.hpuniv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.hpuniv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://hpuniv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://hpuniv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.hpuniv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.hpuniv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://hpuniv.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://hpuniv.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0482": {
+  "id": "in0482",
+  "name": "Shri Mata Vaishno Devi University",
+  "website": "https://www.smvdu.ac.in/",
+  "listed_website": "http://www.smvdu.net.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:48Z",
+  "tries": [
+   [
+    "https://smvdu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://smvdu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.smvdu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.smvdu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://smvdu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://smvdu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.smvdu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.smvdu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://smvdu.ac.in/campus-life/library/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://smvdu.ac.in/",
+  "home_route": "direct",
+  "home_title": "Shri Mata Vaishno Devi University (The only Official Website) – Shri Mata Vaishno Devi University was established under an Act of J&K State Legislature in 1999 as fully residential and technical unive",
+  "candidates": [
+   [
+    8,
+    "https://smvdu.ac.in/campus-life/library/",
+    "Prof. N. K. B. M. Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://smvdu.ac.in/campus-life/library/",
+  "method": "linked from homepage as \"Prof. N. K. B. M. Library\"",
+  "library_title": "Prof. N. K. B. M. Library – Shri Mata Vaishno Devi University (The only Official Website)",
+  "chars": 45545
+ },
+ "in0271": {
+  "id": "in0271",
+  "name": "Kameshwar Singh Darbhanga Sanskrit Vishwavidyalaya",
+  "website": "https://ksdsu.bihar.gov.in/",
+  "listed_website": "http://www.ksdsu.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://ksdsu.bihar.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://ksdsu.bihar.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.ksdsu.bihar.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ksdsu.bihar.gov.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ksdsu.bihar.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0506": {
+  "id": "in0506",
+  "name": "Swami Ramanand Teerth Marathwada University",
+  "website": "http://www.srtmun.ac.in/",
+  "listed_website": "http://www.srtmun.org",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:51Z",
+  "tries": [
+   [
+    "https://srtmun.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://srtmun.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.srtmun.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.srtmun.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://srtmun.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://srtmun.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.srtmun.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.srtmun.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://srtmun.ac.in/sub-c-latur/library-latur-sub-centre/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://srtmun.ac.in/",
+  "home_route": "direct",
+  "home_title": "Main Page - SRTMUN",
+  "candidates": [
+   [
+    5,
+    "https://srtmun.ac.in/sub-c-latur/library-latur-sub-centre/",
+    "Library"
+   ],
+   [
+    2,
+    "https://srtmun.ac.in/knowledge-resource-centre-new/",
+    "Knowledge Resource Centre"
+   ],
+   [
+    2,
+    "https://srtmun.ac.in/knowledge-resource-centre/",
+    "Knowledge Resource Centre"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://srtmun.ac.in/sub-c-latur/library-latur-sub-centre/",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "Library -latur sub-centre - SRTMUN",
+  "chars": 32239
+ },
+ "in0248": {
+  "id": "in0248",
+  "name": "Jagadguru Rambhadracharya Divyang State University",
+  "website": "https://www.jrdsu.up.gov.in/",
+  "listed_website": "http://www.jrdu.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://jrdsu.up.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://jrdsu.up.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.jrdsu.up.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.jrdsu.up.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://jrdsu.up.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0080": {
+  "id": "in0080",
+  "name": "Assam Veterinary and Fishery University",
+  "website": "http://www.avfu.ac.in/",
+  "listed_website": "http://www.vetbifg.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://avfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://avfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.avfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.avfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://avfu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://avfu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.avfu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.avfu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://avfu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://avfu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0029": {
+  "id": "in0029",
+  "name": "Jamia Millia Islamia",
+  "website": "https://jmi.ac.in/",
+  "listed_website": "http://www.jmi.nic.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://jmi.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://jmi.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.jmi.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.jmi.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://jmi.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://jmi.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.jmi.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.jmi.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://jmi.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://jmi.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0105": {
+  "id": "in0105",
+  "name": "Bhatkhande Sanskriti Vishwavidyalaya",
+  "website": "http://bhatkhandeuniversity.ac.in/",
+  "listed_website": "http://bhatkhandemusic.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bhatkhandeuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://bhatkhandeuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.bhatkhandeuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://bhatkhandeuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bhatkhandeuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.bhatkhandeuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bhatkhandeuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bhatkhandeuniversity.ac.in/library.php",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/library.php",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/library.html",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/en/library",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/facilities/library",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/library/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/central-library.php",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/index.php/library",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/page/library",
+    "direct",
+    200
+   ],
+   [
+    "https://www.bhatkhandeuniversity.ac.in/pages/library",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://bhatkhandeuniversity.ac.in/",
+  "home_route": "direct",
+  "home_title": "",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0510": {
+  "id": "in0510",
+  "name": "Tamil Nadu Fisheries University",
+  "website": "https://www.tnjfu.ac.in/",
+  "listed_website": "http://www.tnfu.org.in/university/wp/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:52Z",
+  "tries": [
+   [
+    "https://tnjfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://tnjfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.tnjfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.tnjfu.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://tnjfu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://tnjfu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.tnjfu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.tnjfu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://tnjfu.ac.in/library",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://tnjfu.ac.in/",
+  "home_route": "direct",
+  "home_title": "TNJFU | Tamil Nadu Dr. J. Jayalalithaa Fisheries University",
+  "candidates": [
+   [
+    8,
+    "https://tnjfu.ac.in/library",
+    "Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://tnjfu.ac.in/library",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "Library | TNJFU",
+  "chars": 22101
+ },
+ "in0263": {
+  "id": "in0263",
+  "name": "Jharkhand State Open University",
+  "website": "https://jsou.ac.in/",
+  "listed_website": "https://jharkhanduniversities.nic.in/jsou/home",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://jsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://jsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.jsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.jsou.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://jsou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://jsou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.jsou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.jsou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://jsou.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.jsou.ac.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://jsou.ac.in/",
+  "home_route": "direct",
+  "home_title": "Home - Jharkhand State Open University",
+  "candidates": [
+   [
+    -1,
+    "https://jsou.ac.in/schools-faculties/",
+    "06 Library & Information Science For aspiring and serving library professionals "
+   ]
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0075": {
+  "id": "in0075",
+  "name": "Aryabhatta Knowledge University",
+  "website": "http://akubihar.ac.in/",
+  "listed_website": "http://akubihar.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://akubihar.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://akubihar.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.akubihar.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.akubihar.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://akubihar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://akubihar.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.akubihar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.akubihar.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://akubihar.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://akubihar.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0160": {
+  "id": "in0160",
+  "name": "Delhi Technological University",
+  "website": "http://www.dtu.ac.in/",
+  "listed_website": "http://www.dtu.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://dtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://dtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.dtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.dtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://dtu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://dtu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.dtu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.dtu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://dtu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://dtu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0413": {
+  "id": "in0413",
+  "name": "Pandit Sundarlal Sharma (Open) University",
+  "website": "http://www.pssou.ac.in/",
+  "listed_website": "http://www.pssou.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:35Z",
+  "tries": [
+   [
+    "https://pssou.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://pssou.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.pssou.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.pssou.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://pssou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pssou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pssou.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pssou.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://pssou.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://pssou.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0333": {
+  "id": "in0333",
+  "name": "Maharaja Bir Bikram University",
+  "website": "https://mbbuniversity.ac.in/",
+  "listed_website": "https://mbbuniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://mbbuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mbbuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.mbbuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mbbuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://mbbuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mbbuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.mbbuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mbbuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://mbbuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://mbbuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0328": {
+  "id": "in0328",
+  "name": "Madhya Pradesh Medical Science University",
+  "website": "http://www.mpmsu.edu.in/",
+  "listed_website": "https://mpmsu.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://mpmsu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mpmsu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.mpmsu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mpmsu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://mpmsu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mpmsu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.mpmsu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mpmsu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://mpmsu.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://mpmsu.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0458": {
+  "id": "in0458",
+  "name": "Sampurnanand Sanskrit Vishwavidyalaya",
+  "website": "http://www.ssvv.ac.in/",
+  "listed_website": "https://www.ssvv.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:41Z",
+  "tries": [
+   [
+    "https://ssvv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://ssvv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.ssvv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.ssvv.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://ssvv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ssvv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ssvv.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ssvv.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ssvv.ac.in/",
+    "reader",
+    200
+   ],
+   [
+    "https://ssvv.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://ssvv.ac.in/library",
+    "direct",
+    403
+   ],
+   [
+    "https://ssvv.ac.in/library",
+    "reader",
+    200
+   ]
+  ],
+  "home": "https://ssvv.ac.in/",
+  "home_route": "reader",
+  "home_title": ":: Welcome to the Sampurnanand Sanskrit Vishwavidyalaya, Sampurnanand Sanskrit University Varanasi, Varanasi Sanskrit University, Universities in Varanasi, Sanskrit University in UP ,Sanskrit Universi",
+  "candidates": [
+   [
+    8,
+    "https://ssvv.ac.in/library",
+    "Library"
+   ],
+   [
+    5,
+    "https://ssvv.ac.in/department-of-library-science",
+    "Department of Library Science"
+   ],
+   [
+    5,
+    "https://ssvv.ac.in/about-library",
+    "About Library"
+   ],
+   [
+    2,
+    "https://ssvv.ac.in/librarian",
+    "Librarian"
+   ],
+   [
+    -1,
+    "http://heecontent.upsdc.gov.in/Home.aspx",
+    "UP Higher Education Digital Library"
+   ],
+   [
+    -1,
+    "https://heecontent.upsdc.gov.in/Home.aspx",
+    "01 NATIONAL DIGITAL LIBRARY Access millions of books and resources online via Na"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://ssvv.ac.in/library",
+  "method": "linked from homepage as \"Library\" (read through a public reader)",
+  "library_title": "::: Sampurnanand Sanskrit Vishwavidyalaya, Varanasi | Library :::",
+  "chars": 12344
+ },
+ "in0486": {
+  "id": "in0486",
+  "name": "Sidho-Kanho-Birsha University",
+  "website": "https://www.skbu.ac.in/",
+  "listed_website": "http://www.skbu.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:50Z",
+  "tries": [
+   [
+    "https://skbu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://skbu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.skbu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.skbu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://skbu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://skbu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.skbu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.skbu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://skbu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://skbu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0278": {
+  "id": "in0278",
+  "name": "Karnataka  State Open University",
+  "website": "https://ksoumysuru.ac.in/",
+  "listed_website": "https://ksoumysuru.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://ksoumysuru.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://ksoumysuru.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.ksoumysuru.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.ksoumysuru.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://ksoumysuru.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ksoumysuru.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ksoumysuru.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ksoumysuru.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ksoumysuru.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://ksoumysuru.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0170": {
+  "id": "in0170",
+  "name": "Dr. A.P.J. Abdul Kalam Technical University",
+  "website": "http://aktu.ac.in/",
+  "listed_website": "https://aktu.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://aktu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aktu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aktu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aktu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aktu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aktu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aktu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aktu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aktu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aktu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0437": {
+  "id": "in0437",
+  "name": "Rajasthan Technical University",
+  "website": "http://www.rtu.ac.in/",
+  "listed_website": "http://www.rtu.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:37Z",
+  "tries": [
+   [
+    "https://rtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://rtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.rtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.rtu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://rtu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://rtu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.rtu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.rtu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://rtu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://rtu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0099": {
+  "id": "in0099",
+  "name": "Bengaluru North University",
+  "website": "https://bnu.karnataka.gov.in/english",
+  "listed_website": "https://eng.bnu.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://bnu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://bnu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.bnu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.bnu.karnataka.gov.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://bnu.karnataka.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0267": {
+  "id": "in0267",
+  "name": "Kakatiya University",
+  "website": "http://www.kakatiya.ac.in/",
+  "listed_website": "http://www.kakatiya.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kakatiya.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kakatiya.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.kakatiya.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kakatiya.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://kakatiya.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kakatiya.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kakatiya.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kakatiya.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kakatiya.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://kakatiya.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0270": {
+  "id": "in0270",
+  "name": "Kamdhenu University",
+  "website": "https://www.kamdhenuuni.edu.in/",
+  "listed_website": "https://www.kamdhenuuni.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kamdhenuuni.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kamdhenuuni.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.kamdhenuuni.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kamdhenuuni.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://kamdhenuuni.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kamdhenuuni.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kamdhenuuni.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kamdhenuuni.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kamdhenuuni.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://kamdhenuuni.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0405": {
+  "id": "in0405",
+  "name": "Odisha University Of Agriculture & Technology",
+  "website": "https://ouat.ac.in/",
+  "listed_website": "https://ouat.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:34Z",
+  "tries": [
+   [
+    "https://ouat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ouat.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ouat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ouat.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ouat.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ouat.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ouat.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ouat.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ouat.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://ouat.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0469": {
+  "id": "in0469",
+  "name": "Saurashtra University",
+  "website": "http://www.saurashtrauniversity.edu/",
+  "listed_website": "http://www.saurashtrauniversity.edu",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:44Z",
+  "tries": [
+   [
+    "https://saurashtrauniversity.edu/",
+    "direct",
+    null
+   ],
+   [
+    "http://saurashtrauniversity.edu/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.saurashtrauniversity.edu/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.saurashtrauniversity.edu/",
+    "direct",
+    502
+   ],
+   [
+    "https://saurashtrauniversity.edu/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0163": {
+  "id": "in0163",
+  "name": "Dharanidhar University",
+  "website": "https://dduniversity.ac.in/",
+  "listed_website": "https://dduniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://dduniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://dduniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.dduniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.dduniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://dduniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://dduniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.dduniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.dduniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://dduniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://dduniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0136": {
+  "id": "in0136",
+  "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+  "website": "http://www.hillagric.ac.in/",
+  "listed_website": "http://hillagric.ac.in:1003/cskhpau/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://hillagric.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://hillagric.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.hillagric.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.hillagric.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://hillagric.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://hillagric.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.hillagric.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.hillagric.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://hillagric.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://hillagric.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0173": {
+  "id": "in0173",
+  "name": "Dr. B. R. Ambedkar University of Social Sciences",
+  "website": "https://brauss.mp.gov.in/",
+  "listed_website": "https://brauss.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://brauss.mp.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://brauss.mp.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.brauss.mp.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.brauss.mp.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://brauss.mp.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0277": {
+  "id": "in0277",
+  "name": "Karnataka  State Law University",
+  "website": "http://kslu.karnataka.gov.in/",
+  "listed_website": "https://kslu.karnataka.gov.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kslu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kslu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.kslu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kslu.karnataka.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://kslu.karnataka.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0291": {
+  "id": "in0291",
+  "name": "Kerala University",
+  "website": "https://keralauniversity.ac.in/",
+  "listed_website": "http://www.keralauniversity.edu",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://keralauniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://keralauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.keralauniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.keralauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://keralauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://keralauniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.keralauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.keralauniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://keralauniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://keralauniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0680": {
+  "id": "in0680",
+  "name": "National Institute of Technology, Srinagar",
+  "website": "http://nitsri.ac.in/",
+  "listed_website": "http://www.nitsri.net",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:04Z",
+  "tries": [
+   [
+    "https://nitsri.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://nitsri.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.nitsri.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.nitsri.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://nitsri.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://nitsri.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.nitsri.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.nitsri.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://nitsri.ac.in/Department/Deptindex.aspx?page=a&ItemID=io&nDeptID=ck",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://nitsri.ac.in/",
+  "home_route": "direct",
+  "home_title": "NIT Srinagar",
+  "candidates": [
+   [
+    5,
+    "https://nitsri.ac.in/Department/Deptindex.aspx?page=a&ItemID=io&nDeptID=ck",
+    "Library"
+   ],
+   [
+    3,
+    "https://opac.nitsri.ac.in/",
+    "Digital Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://nitsri.ac.in/Department/Deptindex.aspx?page=a&ItemID=io&nDeptID=ck",
+  "method": "linked from homepage as \"Library\"",
+  "library_title": "National Institute of Technology Srinagar",
+  "chars": 9388
+ },
+ "in0071": {
+  "id": "in0071",
+  "name": "Andhra University",
+  "website": "http://andhrauniversity.edu.in/",
+  "listed_website": "https://www.andhrauniversity.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://andhrauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://andhrauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.andhrauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.andhrauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://andhrauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://andhrauniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.andhrauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.andhrauniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://andhrauniversity.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://andhrauniversity.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0294": {
+  "id": "in0294",
+  "name": "Kerala University of Health Sciences",
+  "website": "http://kuhs.ac.in/",
+  "listed_website": "http://www.kuhs.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kuhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kuhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.kuhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kuhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://kuhs.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kuhs.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kuhs.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kuhs.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kuhs.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://kuhs.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0747": {
+  "id": "in0747",
+  "name": "Prime Ministers' Museum and Library",
+  "website": "http://pmsangrahalaya.gov.in/",
+  "listed_website": "http://www.nehrumemorial.nic.in/en/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:07Z",
+  "tries": [
+   [
+    "https://pmsangrahalaya.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://pmsangrahalaya.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.pmsangrahalaya.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.pmsangrahalaya.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://pmsangrahalaya.gov.in/",
+    "reader",
+    200
+   ]
+  ],
+  "home": "https://pmsangrahalaya.gov.in/",
+  "home_route": "reader",
+  "home_title": "ERROR: The request could not be satisfied",
+  "status": "captured",
+  "library_url": "https://pmsangrahalaya.gov.in/",
+  "method": "the official website is the library",
+  "library_title": "ERROR: The request could not be satisfied",
+  "chars": 556
+ },
+ "in0251": {
+  "id": "in0251",
+  "name": "Jai Narain Vyas University",
+  "website": "https://jnvu.co.in/",
+  "listed_website": "http://www.jnvu.co.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://jnvu.co.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://jnvu.co.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.jnvu.co.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.jnvu.co.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://jnvu.co.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0663": {
+  "id": "in0663",
+  "name": "All India Institute of Medical Sciences, Gorakhpur",
+  "website": "https://aiimsgorakhpur.edu.in/",
+  "listed_website": "https://www.aiimsjodhpur.edu.in/aiimsgorakhpur/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:01Z",
+  "tries": [
+   [
+    "https://aiimsgorakhpur.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://aiimsgorakhpur.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.aiimsgorakhpur.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.aiimsgorakhpur.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://aiimsgorakhpur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsgorakhpur.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsgorakhpur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsgorakhpur.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsgorakhpur.edu.in/central-library/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://aiimsgorakhpur.edu.in/",
+  "home_route": "direct",
+  "home_title": "home - AIIMS Gorakhpur",
+  "candidates": [
+   [
+    8,
+    "https://aiimsgorakhpur.edu.in/central-library/",
+    "Central Library"
+   ]
+  ],
+  "status": "captured",
+  "library_url": "https://aiimsgorakhpur.edu.in/central-library/",
+  "method": "linked from homepage as \"Central Library\"",
+  "library_title": "Central Library - AIIMS Gorakhpur",
+  "chars": 9603
+ },
+ "in0647": {
+  "id": "in0647",
+  "name": "Indian Institute of Information Technology, Tiruchirappalli",
+  "website": "http://www.iiitt.ac.in/",
+  "listed_website": "http://www.iiitsrirangam.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:57Z",
+  "tries": [
+   [
+    "https://iiitt.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://iiitt.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.iiitt.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.iiitt.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://iiitt.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://iiitt.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.iiitt.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.iiitt.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://iiitt.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.iiitt.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.iiitt.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.iiitt.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.iiitt.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.iiitt.ac.in/library/",
+    "direct",
+    200
+   ]
+  ],
+  "home": "https://iiitt.ac.in/",
+  "home_route": "direct",
+  "home_title": "",
+  "candidates": [],
+  "status": "captured",
+  "library_url": "https://www.iiitt.ac.in/library",
+  "method": "common library address on the institution domain",
+  "library_title": "",
+  "chars": 2808
+ },
+ "in0317": {
+  "id": "in0317",
+  "name": "Lalit Narayan Mithila University",
+  "website": "https://www.lnmu.ac.in/",
+  "listed_website": "https://lnmu.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://lnmu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://lnmu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.lnmu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.lnmu.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://lnmu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://lnmu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.lnmu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.lnmu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://lnmu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://lnmu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0432": {
+  "id": "in0432",
+  "name": "Raiganj University",
+  "website": "https://raiganjuniversity.ac.in/",
+  "listed_website": "http://raiganjuniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:36Z",
+  "tries": [
+   [
+    "https://raiganjuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://raiganjuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.raiganjuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.raiganjuniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://raiganjuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://raiganjuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.raiganjuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.raiganjuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://raiganjuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://raiganjuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0368": {
+  "id": "in0368",
+  "name": "Mangalore University",
+  "website": "http://www.mangaloreuniversity.ac.in/",
+  "listed_website": "http://www.mangaloreuniversity.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:31Z",
+  "tries": [
+   [
+    "https://mangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.mangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mangaloreuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://mangaloreuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mangaloreuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.mangaloreuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mangaloreuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://mangaloreuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://mangaloreuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0531": {
+  "id": "in0531",
+  "name": "Thiruvalluvar University",
+  "website": "https://www.tvu.edu.in/",
+  "listed_website": "https://www.tvu.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:53Z",
+  "tries": [
+   [
+    "https://tvu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://tvu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.tvu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.tvu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://tvu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://tvu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.tvu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.tvu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://tvu.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://tvu.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0100": {
+  "id": "in0100",
+  "name": "Berhampur University",
+  "website": "https://www.buodisha.edu.in/",
+  "listed_website": "https://www.buodisha.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://buodisha.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://buodisha.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.buodisha.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.buodisha.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://buodisha.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://buodisha.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.buodisha.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.buodisha.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://buodisha.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://buodisha.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0068": {
+  "id": "in0068",
+  "name": "Anand Agricultural University",
+  "website": "http://www.aau.in/",
+  "listed_website": "http://www.aau.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://aau.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aau.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aau.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aau.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aau.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0690": {
+  "id": "in0690",
+  "name": "National Institute of Technology, Arunachal Pradesh",
+  "website": "http://www.nitap.ac.in/",
+  "listed_website": "http://www.nitap.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:04Z",
+  "tries": [
+   [
+    "https://nitap.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://nitap.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.nitap.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.nitap.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://nitap.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://nitap.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.nitap.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.nitap.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://nitap.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.nitap.ac.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://www.nitap.ac.in/",
+  "home_route": "direct",
+  "home_title": "NIT Arunachal Pradesh | Institute of National Importance | NIT Arunachal Pradesh (NITAP)",
+  "candidates": [
+   [
+    -1,
+    "https://www.nitap.ac.in/notices/notice-inviting-quotation-for-construction-of-circular-protective-wall-around-the-50ft-high-mast-national-flag-pole-and-development-entry-road-to-the-/",
+    "Dec 09 2026 Notice Inviting Quotation for Construction of Circular Protective Wa"
+   ],
+   [
+    -1,
+    "https://www.nitap.ac.in/notices/notice-inviting-quotation-for-supply-and-installation-for-integrated-rfid-system-at-central-library-of-nit-arunachal-pradesh/",
+    "Nov 25 2026 Notice inviting quotation for Supply and installation for Integrated"
+   ]
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0145": {
+  "id": "in0145",
+  "name": "Cochin Unviersity of Science & Technology",
+  "website": "http://www.cusat.ac.in/",
+  "listed_website": "https://www.cusat.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://cusat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://cusat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.cusat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.cusat.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://cusat.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://cusat.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.cusat.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.cusat.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://cusat.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://cusat.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0421": {
+  "id": "in0421",
+  "name": "Professor Jayashankar Telangana State Agricultural University",
+  "website": "http://www.pjtsau.edu.in/",
+  "listed_website": "http://www.pjtsau.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:35Z",
+  "tries": [
+   [
+    "https://pjtsau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pjtsau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.pjtsau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pjtsau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://pjtsau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pjtsau.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pjtsau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pjtsau.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://pjtsau.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://pjtsau.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0019": {
+  "id": "in0019",
+  "name": "Central University of South Bihar",
+  "website": "http://cusb.ac.in/",
+  "listed_website": "https://www.cusb.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://cusb.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://cusb.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.cusb.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.cusb.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://cusb.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://cusb.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.cusb.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.cusb.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://cusb.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://cusb.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0422": {
+  "id": "in0422",
+  "name": "Pt. Bhagwat Dayal Sharma University of Health Sciences",
+  "website": "http://www.pgimsrohtak.ac.in/",
+  "listed_website": "http://'http://www.uhsr.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:36Z",
+  "tries": [
+   [
+    "https://pgimsrohtak.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pgimsrohtak.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.pgimsrohtak.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pgimsrohtak.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://pgimsrohtak.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pgimsrohtak.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pgimsrohtak.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pgimsrohtak.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://pgimsrohtak.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://pgimsrohtak.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0059": {
+  "id": "in0059",
+  "name": "Acharaya N.G.Ranga Agricultural University",
+  "website": "https://angrau.ac.in/",
+  "listed_website": "https://angrau.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://angrau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://angrau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.angrau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.angrau.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://angrau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://angrau.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.angrau.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.angrau.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://angrau.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://angrau.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0017": {
+  "id": "in0017",
+  "name": "Central University of Punjab",
+  "website": "http://www.cup.edu.in/",
+  "listed_website": "http://www.cup.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://cup.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://cup.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.cup.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.cup.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://cup.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://cup.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.cup.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.cup.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://cup.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://cup.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0403": {
+  "id": "in0403",
+  "name": "Odia University",
+  "website": "https://odiauniversity.ac.in/",
+  "listed_website": "https://odiauniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:32Z",
+  "tries": [
+   [
+    "https://odiauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://odiauniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.odiauniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.odiauniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://odiauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://odiauniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.odiauniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.odiauniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://odiauniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://odiauniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0659": {
+  "id": "in0659",
+  "name": "All India Institute of Medical Sciences, Bhubaneswar",
+  "website": "https://aiimsbhubaneswar.nic.in/",
+  "listed_website": "http://www.aiimsbhubaneswar.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:00Z",
+  "tries": [
+   [
+    "https://aiimsbhubaneswar.nic.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbhubaneswar.nic.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsbhubaneswar.nic.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbhubaneswar.nic.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsbhubaneswar.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbhubaneswar.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsbhubaneswar.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbhubaneswar.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsbhubaneswar.nic.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsbhubaneswar.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0193": {
+  "id": "in0193",
+  "name": "Dr. Y.S.R. Horticultural University",
+  "website": "https://www.drysrhu.ap.gov.in/",
+  "listed_website": "https://drysrhu.ap.gov.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://drysrhu.ap.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://drysrhu.ap.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.drysrhu.ap.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.drysrhu.ap.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://drysrhu.ap.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0750": {
+  "id": "in0750",
+  "name": "Harekrushna Mahtab State Library",
+  "website": "http://hkmsl.gov.in/",
+  "listed_website": "http://hkmsl.gov.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:07Z",
+  "tries": [
+   [
+    "https://hkmsl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://hkmsl.gov.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.hkmsl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.hkmsl.gov.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://hkmsl.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0406": {
+  "id": "in0406",
+  "name": "Odisha University of Health Sciences",
+  "website": "https://www.ouhs.ac.in/",
+  "listed_website": "https://www.ouhs.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:34Z",
+  "tries": [
+   [
+    "https://ouhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ouhs.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ouhs.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ouhs.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ouhs.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://ouhs.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.ouhs.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.ouhs.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://ouhs.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://ouhs.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0273": {
+  "id": "in0273",
+  "name": "Kannur University",
+  "website": "http://www.kannuruniversity.ac.in/",
+  "listed_website": "http://www.kannuruiversity.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kannuruniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://kannuruniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.kannuruniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://kannuruniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kannuruniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kannuruniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kannuruniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "http://hgcl.kannuruniversity.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://hgcl.kannuruniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://admission.kannuruniversity.ac.in/tcl/",
+    "direct",
+    404
+   ],
+   [
+    "https://admission.kannuruniversity.ac.in/tcl/",
+    "reader",
+    null
+   ],
+   [
+    "https://satlibrary.kannuruniversity.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://satlibrary.kannuruniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://kannuruniversity.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.kannuruniversity.ac.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://kannuruniversity.ac.in/en/",
+  "home_route": "direct",
+  "home_title": "Official Website of Kannur University",
+  "candidates": [
+   [
+    5,
+    "http://hgcl.kannuruniversity.ac.in/",
+    "Hermann Gundert Library"
+   ],
+   [
+    5,
+    "https://admission.kannuruniversity.ac.in/tcl/",
+    "Dr. Janaki Ammal Campus Library"
+   ],
+   [
+    5,
+    "https://satlibrary.kannuruniversity.ac.in/",
+    "Swami Anandatheertha Campus Library"
+   ],
+   [
+    2,
+    "https://iqac.kannuruniversity.ac.in/Common/general_documentation/6/33",
+    ""
+   ],
+   [
+    2,
+    "http://iqac.kannuruniversity.ac.in/Common/general_documentation/6/33",
+    "NIRF & ARIIA"
+   ]
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0379": {
+  "id": "in0379",
+  "name": "Mumbai University",
+  "website": "http://mu.ac.in/",
+  "listed_website": "http://www.mu.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:32Z",
+  "tries": [
+   [
+    "https://mu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.mu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://mu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://mu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.mu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.mu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://mu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://mu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0675": {
+  "id": "in0675",
+  "name": "All India Institute of Medical Sciences, Vijaypur",
+  "website": "https://www.aiimsjammu.edu.in/",
+  "listed_website": "https://www.aiimsjammu.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:04Z",
+  "tries": [
+   [
+    "https://aiimsjammu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://aiimsjammu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.aiimsjammu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.aiimsjammu.edu.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://aiimsjammu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsjammu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsjammu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsjammu.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsjammu.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsjammu.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0725": {
+  "id": "in0725",
+  "name": "Postgraduate Institute of Medical Education and Research",
+  "website": "http://www.pgimer.edu.in/",
+  "listed_website": "http://pgimer.nic.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:06Z",
+  "tries": [
+   [
+    "https://pgimer.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://pgimer.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.pgimer.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.pgimer.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://pgimer.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://pgimer.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.pgimer.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.pgimer.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://pgimer.edu.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/library.html",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/en/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/facilities/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/library/",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/central-library.php",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/index.php/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/page/library",
+    "direct",
+    404
+   ],
+   [
+    "https://www.pgimer.edu.in/pages/library",
+    "direct",
+    404
+   ]
+  ],
+  "home": "https://pgimer.edu.in/",
+  "home_route": "direct",
+  "home_title": "Post Graduate Institute of Medical Education and Research, Chandigarh, India",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0500": {
+  "id": "in0500",
+  "name": "Sri Venkateswara Institute of Medical Sciences",
+  "website": "https://svimstpt.ap.nic.in/",
+  "listed_website": "https://svimstpt.ap.nic.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:51Z",
+  "tries": [
+   [
+    "https://svimstpt.ap.nic.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://svimstpt.ap.nic.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.svimstpt.ap.nic.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.svimstpt.ap.nic.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://svimstpt.ap.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://svimstpt.ap.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.svimstpt.ap.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.svimstpt.ap.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://svimstpt.ap.nic.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://svimstpt.ap.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0728": {
+  "id": "in0728",
+  "name": "The Asiatic Society",
+  "website": "https://www.asiaticsociety.culture.gov.in/",
+  "listed_website": "https://www.asiaticsocietykolkata.org/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:06Z",
+  "tries": [
+   [
+    "https://asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://asiaticsociety.culture.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0748": {
+  "id": "in0748",
+  "name": "The Asiatic Society",
+  "website": "https://www.asiaticsociety.culture.gov.in/",
+  "listed_website": "https://www.asiaticsocietykolkata.org/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:07Z",
+  "tries": [
+   [
+    "https://asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://www.asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.asiaticsociety.culture.gov.in/",
+    "direct",
+    200
+   ],
+   [
+    "https://asiaticsociety.culture.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0548": {
+  "id": "in0548",
+  "name": "Utkal University",
+  "website": "https://utkaluniversity.ac.in/",
+  "listed_website": "http://www.utkaluniversity.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:54Z",
+  "tries": [
+   [
+    "https://utkaluniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://utkaluniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.utkaluniversity.ac.in/",
+    "direct",
+    522
+   ],
+   [
+    "http://www.utkaluniversity.ac.in/",
+    "direct",
+    521
+   ],
+   [
+    "https://utkaluniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://utkaluniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.utkaluniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.utkaluniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://utkaluniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://utkaluniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0302": {
+  "id": "in0302",
+  "name": "Kolhan University",
+  "website": "https://www.kolhanuniversity.ac.in/",
+  "listed_website": "http://www.kalhanuniversity.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:25Z",
+  "tries": [
+   [
+    "https://kolhanuniversity.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://kolhanuniversity.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "http://www.kolhanuniversity.ac.in/",
+    "direct",
+    403
+   ],
+   [
+    "https://kolhanuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://kolhanuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.kolhanuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.kolhanuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://kolhanuniversity.ac.in/",
+    "reader",
+    200
+   ],
+   [
+    "https://kolhanuniversity.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/student-services",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/student-services",
+    "reader",
+    null
+   ],
+   [
+    "https://kolhanuniversity.ac.in/library.php",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/library.php",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/library.html",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/en/library",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/facilities/library",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/library/",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/central-library.php",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/index.php/library",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/page/library",
+    "direct",
+    403
+   ],
+   [
+    "https://www.kolhanuniversity.ac.in/pages/library",
+    "direct",
+    403
+   ]
+  ],
+  "home": "https://kolhanuniversity.ac.in/",
+  "home_route": "reader",
+  "home_title": "Kolhan University - Chaibasa",
+  "candidates": [
+   [
+    5,
+    "https://www.kolhanuniversity.ac.in/student-services",
+    "Central Library"
+   ]
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0568": {
+  "id": "in0568",
+  "name": "Vikram Dev University, Jeypore",
+  "website": "https://vikramdevuniversity.ac.in/",
+  "listed_website": "https://www.vikramdevuniversity.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:56Z",
+  "tries": [
+   [
+    "https://vikramdevuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vikramdevuniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.vikramdevuniversity.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vikramdevuniversity.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://vikramdevuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vikramdevuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.vikramdevuniversity.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vikramdevuniversity.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://vikramdevuniversity.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://vikramdevuniversity.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0508": {
+  "id": "in0508",
+  "name": "Swarnim Gujarat Sports University",
+  "website": "https://sgsu.gujarat.gov.in/",
+  "listed_website": "https://sgsu.gujarat.gov.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:52Z",
+  "tries": [
+   [
+    "https://sgsu.gujarat.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://sgsu.gujarat.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.sgsu.gujarat.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.sgsu.gujarat.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://sgsu.gujarat.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0657": {
+  "id": "in0657",
+  "name": "All India Institute of Medical Sciences, Bathinda",
+  "website": "https://aiimsbathinda.edu.in/",
+  "listed_website": "https://aiimsbathinda.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:57Z",
+  "tries": [
+   [
+    "https://aiimsbathinda.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbathinda.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aiimsbathinda.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbathinda.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aiimsbathinda.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbathinda.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsbathinda.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbathinda.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsbathinda.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsbathinda.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0742": {
+  "id": "in0742",
+  "name": "Delhi Public Library",
+  "website": "http://www.dpl.gov.in/",
+  "listed_website": "http://www.dpl.gov.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:06Z",
+  "tries": [
+   [
+    "https://dpl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://dpl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.dpl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.dpl.gov.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://dpl.gov.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0549": {
+  "id": "in0549",
+  "name": "Utkal University of Culture",
+  "website": "http://uuc.ac.in/",
+  "listed_website": "http://www.uuc.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:54Z",
+  "tries": [
+   [
+    "https://uuc.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://uuc.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.uuc.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.uuc.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://uuc.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://uuc.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.uuc.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.uuc.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://uuc.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://uuc.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0560": {
+  "id": "in0560",
+  "name": "Veer Kunwar Singh University",
+  "website": "http://www.vksu.ac.in/",
+  "listed_website": "https://vksu.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:55Z",
+  "tries": [
+   [
+    "https://vksu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vksu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.vksu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vksu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://vksu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vksu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.vksu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vksu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://vksu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://vksu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0718": {
+  "id": "in0718",
+  "name": "National Institute of Pharmaceutical Education and Research, Kolkata",
+  "website": "http://niperkolkata.edu.in/",
+  "listed_website": "http://niperkolkata.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:05Z",
+  "tries": [
+   [
+    "https://niperkolkata.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://niperkolkata.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.niperkolkata.edu.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.niperkolkata.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://niperkolkata.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://niperkolkata.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.niperkolkata.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.niperkolkata.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://niperkolkata.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://niperkolkata.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0558": {
+  "id": "in0558",
+  "name": "Veer Bahadur Singh Purvanchal University",
+  "website": "http://www.vbspu.ac.in/",
+  "listed_website": "http://www.vbspu.ac.in/index",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:55Z",
+  "tries": [
+   [
+    "https://vbspu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vbspu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.vbspu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vbspu.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://vbspu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vbspu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.vbspu.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vbspu.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://vbspu.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://vbspu.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0705": {
+  "id": "in0705",
+  "name": "Visvesvaraya National Institute of Technology, Nagpur",
+  "website": "http://vnit.ac.in/",
+  "listed_website": "http://www.vnit.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:04Z",
+  "tries": [
+   [
+    "https://vnit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://vnit.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.vnit.ac.in/",
+    "direct",
+    200
+   ],
+   [
+    "http://www.vnit.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://vnit.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://vnit.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.vnit.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.vnit.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://vnit.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://vnit.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0658": {
+  "id": "in0658",
+  "name": "All India Institute of Medical Sciences, Bhopal",
+  "website": "http://www.aiimsbhopal.edu.in/",
+  "listed_website": "http://www.aiimsbhopal.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:59Z",
+  "tries": [
+   [
+    "https://aiimsbhopal.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbhopal.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aiimsbhopal.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbhopal.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aiimsbhopal.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbhopal.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsbhopal.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbhopal.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsbhopal.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsbhopal.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0673": {
+  "id": "in0673",
+  "name": "All India Institute of Medical Sciences, Rajkot",
+  "website": "https://www.aiimsrajkot.edu.in/",
+  "listed_website": "https://aiimsrajkot.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:04Z",
+  "tries": [
+   [
+    "https://aiimsrajkot.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsrajkot.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aiimsrajkot.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsrajkot.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aiimsrajkot.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsrajkot.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsrajkot.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsrajkot.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsrajkot.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsrajkot.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0544": {
+  "id": "in0544",
+  "name": "University of Ladakh",
+  "website": "https://uol.ac.in/",
+  "listed_website": "https://uol.ac.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:39:54Z",
+  "tries": [
+   [
+    "https://uol.ac.in/",
+    "direct",
+    522
+   ],
+   [
+    "http://uol.ac.in/",
+    "direct",
+    522
+   ],
+   [
+    "https://www.uol.ac.in/",
+    "direct",
+    522
+   ],
+   [
+    "http://www.uol.ac.in/",
+    "direct",
+    522
+   ],
+   [
+    "https://uol.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://uol.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.uol.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.uol.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://uol.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://uol.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0660": {
+  "id": "in0660",
+  "name": "All India Institute of Medical Sciences, Bibinagar",
+  "website": "https://aiimsbibinagar.edu.in/",
+  "listed_website": "http://www.aiimsbibinagar.edu.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:00Z",
+  "tries": [
+   [
+    "https://aiimsbibinagar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbibinagar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.aiimsbibinagar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbibinagar.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://aiimsbibinagar.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://aiimsbibinagar.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.aiimsbibinagar.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.aiimsbibinagar.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://aiimsbibinagar.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://aiimsbibinagar.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0720": {
+  "id": "in0720",
+  "name": "National Institute of Pharmaceutical Education and Research, Raebareli",
+  "website": "http://niperraebareli.edu.in/",
+  "listed_website": "http://niperraebareli.edu.in/",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:05Z",
+  "tries": [
+   [
+    "https://niperraebareli.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://niperraebareli.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.niperraebareli.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.niperraebareli.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://niperraebareli.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://niperraebareli.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.niperraebareli.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.niperraebareli.ac.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://niperraebareli.edu.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://niperraebareli.ac.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ },
+ "in0716": {
+  "id": "in0716",
+  "name": "National Institute of Pharmaceutical Education and Research, Hajipur",
+  "website": "http://niperhajipur.ac.in/",
+  "listed_website": "http://niperhajipur.ac.in",
+  "website_source": "Wikipedia infobox (read through r.jina.ai)",
+  "utc": "2026-12-23T23:40:05Z",
+  "tries": [
+   [
+    "https://niperhajipur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://niperhajipur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://www.niperhajipur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.niperhajipur.ac.in/",
+    "direct",
+    null
+   ],
+   [
+    "https://niperhajipur.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://niperhajipur.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://www.niperhajipur.edu.in/",
+    "direct",
+    null
+   ],
+   [
+    "http://www.niperhajipur.edu.in/",
+    "direct",
+    502
+   ],
+   [
+    "https://niperhajipur.ac.in/",
+    "reader",
+    null
+   ],
+   [
+    "https://niperhajipur.edu.in/",
+    "reader",
+    null
+   ]
+  ],
+  "status": "still_unreachable"
+ }
+}

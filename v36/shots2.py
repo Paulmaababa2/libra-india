@@ -1,0 +1,16 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/chromium'); pg=b.new_page(viewport={'width':1280,'height':1500})
+    errs=[]; pg.on('pageerror',lambda e:errs.append(str(e))); pg.on('console',lambda m: errs.append(m.text) if m.type=='error' else None)
+    pg.goto('http://localhost:4173/#/library/in0001?tab=planner'); pg.wait_for_timeout(1800)
+    pg.click('[data-pl="route"]'); pg.wait_for_timeout(500)
+    print('msg',pg.inner_text('[data-pl="msg"]'),'|',pg.inner_text('[data-pl="tiles"]').replace('\n',' '),'|',pg.url)
+    pg.screenshot(path='/srv/libra/verify/v36/planner_route.png',full_page=False)
+    pg.goto('http://localhost:4173/#/library/in0054'); pg.wait_for_timeout(1200)
+    pg.click('[data-tab="planner"]'); pg.wait_for_timeout(800)
+    pg.locator('.pl-list input').first.check(); pg.wait_for_timeout(300)
+    print('du',pg.inner_text('[data-pl="tiles"]').replace('\n',' '))
+    pg.locator('.pl-chip').first.click(); pg.wait_for_timeout(300); print('chip',pg.inner_text('[data-pl="tiles"]').replace('\n',' '),pg.url)
+    pg.set_viewport_size({'width':390,'height':1400}); pg.wait_for_timeout(400); pg.screenshot(path='/srv/libra/verify/v36/planner_mobile.png')
+    print('scrollW',pg.evaluate('document.documentElement.scrollWidth'))
+    print('errors',errs[:5])

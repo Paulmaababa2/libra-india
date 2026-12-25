@@ -1,0 +1,451 @@
+{
+ "web_presence": {
+  "register": 742,
+  "scored": 423,
+  "share_scored": 0.57,
+  "unreachable": 119,
+  "no_library_page": 139,
+  "no_website": 26
+ },
+ "central_vs_state": {
+  "n_central_funded": 159,
+  "n_state": 264,
+  "mean_central_funded": 43.2,
+  "mean_state": 31.7,
+  "diff": 11.5,
+  "ci95": [
+   7.7,
+   15.1
+  ]
+ },
+ "central_vs_state_by_dimension": [
+  [
+   "D1",
+   "Access and discovery",
+   70.0,
+   50.4,
+   19.6
+  ],
+  [
+   "D4",
+   "Research support",
+   43.5,
+   24.5,
+   19.0
+  ],
+  [
+   "D9",
+   "Accessibility and inclusion",
+   67.5,
+   52.7,
+   14.9
+  ],
+  [
+   "D5",
+   "Research visibility",
+   42.6,
+   30.2,
+   12.5
+  ],
+  [
+   "D6",
+   "Outreach and promotion",
+   42.4,
+   30.1,
+   12.3
+  ],
+  [
+   "D7",
+   "Digital services and innovation",
+   35.0,
+   23.2,
+   11.8
+  ],
+  [
+   "D2",
+   "User services",
+   43.9,
+   32.7,
+   11.2
+  ],
+  [
+   "D3",
+   "Information literacy",
+   32.4,
+   23.3,
+   9.1
+  ],
+  [
+   "D11",
+   "Library staff information",
+   31.4,
+   22.5,
+   8.9
+  ],
+  [
+   "D10",
+   "Transparency and quality assurance",
+   59.0,
+   52.5,
+   6.5
+  ],
+  [
+   "D8",
+   "Events and reading culture",
+   47.8,
+   42.0,
+   5.8
+  ]
+ ],
+ "triad_by_group": {
+  "Technology institutes": {
+   "D3": 32.1,
+   "D4": 46.1,
+   "D5": 46.6,
+   "n": 67
+  },
+  "Management institutes": {
+   "D3": 29.0,
+   "D4": 45.1,
+   "D5": 44.2,
+   "n": 19
+  },
+  "Medical institutes": {
+   "D3": 24.2,
+   "D4": 28.6,
+   "D5": 16.4,
+   "n": 11
+  },
+  "Specialised institutes": {
+   "D3": 31.0,
+   "D4": 30.6,
+   "D5": 35.7,
+   "n": 14
+  },
+  "Central universities": {
+   "D3": 36.5,
+   "D4": 46.4,
+   "D5": 44.6,
+   "n": 48
+  },
+  "State universities": {
+   "D3": 23.3,
+   "D4": 24.5,
+   "D5": 30.2,
+   "n": 264
+  }
+ },
+ "triad_zero": {
+  "n": 423,
+  "no_IL_evidence": 100,
+  "no_research_support": 128,
+  "no_research_visibility": 108,
+  "none_of_three": 33
+ },
+ "least_visible": [
+  [
+   "RV5",
+   "Open-access or repository deposit policy",
+   "D5",
+   0.9
+  ],
+  [
+   "I6",
+   "Library virtual tour, makerspace, innovation lab or learning commons",
+   "D7",
+   2.1
+  ],
+  [
+   "S6",
+   "Staff strength or posts stated",
+   "D11",
+   3.3
+  ],
+  [
+   "Q2",
+   "Citizen's Charter or published service standards",
+   "D10",
+   3.5
+  ],
+  [
+   "M6",
+   "Other social platform (Bluesky, TikTok and similar)",
+   "D6",
+   4.0
+  ],
+  [
+   "M10",
+   "Professional association engagement (ILA, IASLIC, CALIBER and similar)",
+   "D6",
+   4.5
+  ],
+  [
+   "E1",
+   "User interaction and engagement evidenced (online or offline)",
+   "D2",
+   4.7
+  ],
+  [
+   "M9",
+   "Conferences, seminars or symposia organised or hosted by the library",
+   "D6",
+   5.0
+  ],
+  [
+   "S5",
+   "Staff training or professional development",
+   "D11",
+   5.4
+  ],
+  [
+   "IL3",
+   "Training on e-resources and databases",
+   "D3",
+   10.4
+  ]
+ ],
+ "most_visible": [
+  [
+   "G1",
+   "Mission / about / history",
+   "D10",
+   96.9
+  ],
+  [
+   "G2",
+   "Rules, policies or guidelines",
+   "D10",
+   95.3
+  ],
+  [
+   "A4",
+   "A to Z list of e-journals and databases",
+   "D1",
+   78.0
+  ],
+  [
+   "A1",
+   "Online catalogue (OPAC)",
+   "D1",
+   71.4
+  ],
+  [
+   "X2",
+   "Access for external / public users",
+   "D9",
+   69.0
+  ]
+ ],
+ "collection_vs_service": {
+  "n": 136,
+  "spearman_rho": 0.181,
+  "perm_p": 0.033,
+  "note": "Books and volumes as stated on the library page; values below 100 or above 5,000,000 excluded as implausible."
+ },
+ "quick_wins": {
+  "libraries_one_to_three_checks_from_next_band": 128,
+  "of": 423,
+  "by_next_band": {
+   "Exemplary": 23,
+   "Strong": 46,
+   "Developing": 59
+  },
+  "mean_points_to_next_band": 16.2
+ },
+ "social": {
+  "n": 423,
+  "any_library_social_account": 287,
+  "newsletter_or_alerts": 281,
+  "new_arrivals": 148
+ },
+ "policy_signals": {
+  "n_academic": 423,
+  "plagiarism_service_R4": 206,
+  "shodhganga_RS6": 180,
+  "institutional_repository_R1": 206,
+  "open_access_policy_RV5": 4,
+  "citizens_charter_Q2": 15,
+  "annual_report_or_committee_Q1": 134,
+  "inflibnet_AC1": 125,
+  "onos_nlist_AC2": 216
+ },
+ "states": [
+  [
+   "Kerala",
+   22,
+   13,
+   0.59,
+   48.4
+  ],
+  [
+   "Jammu and Kashmir",
+   15,
+   10,
+   0.67,
+   47.4
+  ],
+  [
+   "Delhi",
+   23,
+   16,
+   0.7,
+   43.5
+  ],
+  [
+   "Madhya Pradesh",
+   39,
+   20,
+   0.51,
+   39.4
+  ],
+  [
+   "Punjab",
+   21,
+   12,
+   0.57,
+   38.6
+  ],
+  [
+   "Odisha",
+   32,
+   17,
+   0.53,
+   37.9
+  ],
+  [
+   "Haryana",
+   28,
+   15,
+   0.54,
+   37.3
+  ],
+  [
+   "Maharashtra",
+   41,
+   26,
+   0.63,
+   37.2
+  ],
+  [
+   "Jharkhand",
+   20,
+   10,
+   0.5,
+   36.8
+  ],
+  [
+   "West Bengal",
+   49,
+   26,
+   0.53,
+   36.2
+  ],
+  [
+   "Telangana",
+   27,
+   13,
+   0.48,
+   36.1
+  ],
+  [
+   "Karnataka",
+   51,
+   25,
+   0.49,
+   36.1
+  ],
+  [
+   "Rajasthan",
+   37,
+   16,
+   0.43,
+   34.9
+  ],
+  [
+   "Assam",
+   36,
+   26,
+   0.72,
+   33.4
+  ],
+  [
+   "Tamil Nadu",
+   34,
+   25,
+   0.74,
+   32.8
+  ],
+  [
+   "Gujarat",
+   41,
+   29,
+   0.71,
+   32.8
+  ],
+  [
+   "Bihar",
+   31,
+   15,
+   0.48,
+   32.4
+  ],
+  [
+   "Andhra Pradesh",
+   42,
+   21,
+   0.5,
+   31.6
+  ],
+  [
+   "Uttar Pradesh",
+   62,
+   40,
+   0.65,
+   31.5
+  ]
+ ],
+ "nirf": [
+  {
+   "nirf_list": "Overall",
+   "n": 42,
+   "measure": "TSC",
+   "spearman_rho": 0.222,
+   "permutation_p": 0.157
+  },
+  {
+   "nirf_list": "Engineering",
+   "n": 42,
+   "measure": "TSC",
+   "spearman_rho": 0.473,
+   "permutation_p": 0.002
+  },
+  {
+   "nirf_list": "Management",
+   "n": 33,
+   "measure": "TSC",
+   "spearman_rho": 0.237,
+   "permutation_p": 0.194
+  },
+  {
+   "nirf_list": "University",
+   "n": 31,
+   "measure": "TSC",
+   "spearman_rho": 0.023,
+   "permutation_p": 0.895
+  }
+ ],
+ "staff": {
+  "n": 423,
+  "S1": 162,
+  "S2": 216,
+  "S3": 50,
+  "S4": 192,
+  "S5": 23,
+  "S6": 14,
+  "none_of_six": 126,
+  "named_librarian_and_contact": 120,
+  "mean_D11": 25.9,
+  "rho_with_rest_of_score": 0.676,
+  "perm_p": 0.0
+ }
+}

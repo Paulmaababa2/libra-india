@@ -1,0 +1,4556 @@
+{
+"in0682": [
+{
+"n": 0,
+"url": "https://nituk.ac.in/library/services",
+"final": "https://nituk.ac.in/library/services",
+"anchor": "Services",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 1,
+"url": "https://nituk.ac.in/library/eresources",
+"final": "https://nituk.ac.in/library/eresources",
+"anchor": "E-Resources",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+}
+],
+"in0587": [
+{
+"n": 0,
+"url": "https://library.iitgn.ac.in/librarypolicy.php",
+"final": "https://library.iitgn.ac.in/librarypolicy.php",
+"anchor": "Library Policies",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 1,
+"url": "https://library.iitgn.ac.in/libannualreport.php",
+"final": "https://library.iitgn.ac.in/libannualreport.php",
+"anchor": "Library Annual Reports",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 2,
+"url": "https://library.iitgn.ac.in/nee.php",
+"final": "https://library.iitgn.ac.in/nee.php",
+"anchor": "News, Events, Exhibitions",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 3,
+"url": "https://library.iitgn.ac.in/faqs.php",
+"final": "https://library.iitgn.ac.in/faqs.php",
+"anchor": "FAQs",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 4,
+"url": "https://library.iitgn.ac.in/digitalrepository.php",
+"final": "https://library.iitgn.ac.in/digitalrepository.php",
+"anchor": "Digital Repository",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 5,
+"url": "https://library.iitgn.ac.in/openaccessresources.php",
+"final": "https://library.iitgn.ac.in/openaccessresources.php",
+"anchor": "Open Access Resources",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+}
+],
+"in0620": [
+{
+"n": 0,
+"url": "https://library.iimtrichy.ac.in/general-faqs/",
+"final": "https://library.iimtrichy.ac.in/general-faqs/",
+"anchor": "General FAQs",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 1,
+"url": "https://library.iimtrichy.ac.in/general-policies-rules-regulations/",
+"final": "https://library.iimtrichy.ac.in/general-policies-rules-regulations/",
+"anchor": "General Policies / Rules & Regulations",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 2,
+"url": "https://library.iimtrichy.ac.in/e-resources/",
+"final": "https://library.iimtrichy.ac.in/e-resources/",
+"anchor": "E-Resources (A-Z)",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 3,
+"url": "https://library.iimtrichy.ac.in/research-support-databases-and-tools/",
+"final": "https://library.iimtrichy.ac.in/research-support-databases-and-tools/",
+"anchor": "Research Support: Databases and Tools \u25bc",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:11Z"
+},
+{
+"n": 4,
+"url": "https://library.iimtrichy.ac.in/services/",
+"final": "https://library.iimtrichy.ac.in/services/",
+"anchor": "Services \u25bc",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 5,
+"url": "https://library.iimtrichy.ac.in/newspaper-clipping-service/",
+"final": "https://library.iimtrichy.ac.in/newspaper-clipping-service/",
+"anchor": "Newspaper Clipping Service",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0582": [
+{
+"n": 0,
+"url": "http://www.iitg.ac.in/lib/bvstatus.html",
+"final": "http://www.iitg.ac.in/lib/bvstatus.html",
+"anchor": "Books/BV Booking & Expenditure",
+"status": 404,
+"chars": 73,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0704": [
+{
+"n": 0,
+"url": "https://www.nitpy.ac.in/library/remote-access",
+"final": "https://www.nitpy.ac.in/library/remote-access",
+"anchor": "Remote Access Facility",
+"status": 200,
+"chars": 14,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0647": [
+{
+"n": 0,
+"url": "https://www.iiitt.ac.in/library/onos",
+"final": "https://www.iiitt.ac.in/library/onos",
+"anchor": "ONOS E-Resources \u2192",
+"status": 200,
+"chars": 1125,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0609": [
+{
+"n": 0,
+"url": "https://www.iimj.ac.in/institute/cie_srinagar.php",
+"final": "https://www.iimj.ac.in/institute/cie_srinagar.php",
+"anchor": "Centre for Innovation and Entrepreneurship (Incubation Centre)",
+"status": 200,
+"chars": 21086,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0645": [
+{
+"n": 0,
+"url": "https://iiits.ac.in/academics/digital-learning/national-digital-library/",
+"final": "https://iiits.ac.in/academics/digital-learning/national-digital-library/",
+"anchor": "National Digital Library",
+"status": 200,
+"chars": 40814,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0694": [
+{
+"n": 0,
+"url": "https://www.nitgoa.ac.in/library/mhrd.html",
+"final": "https://www.nitgoa.ac.in/library/mhrd.html",
+"anchor": "MHRD Digital Initiatives",
+"status": 200,
+"chars": 7310,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+}
+],
+"in0680": [
+{
+"n": 0,
+"url": "https://nitsri.ac.in/Department/DisplayDeptPage.aspx?page=oakgg&ItemID=oaosa&nDeptID=ec",
+"final": "https://nitsri.ac.in/Department/DisplayDeptPage.aspx?page=oakgg&ItemID=oaosa&nDeptID=ec",
+"anchor": "Programmes Offered",
+"status": 200,
+"chars": 9551,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://nitsri.ac.in/Department/DisplayDeptPage.aspx?page=oaqgs&ItemID=ockei&nDeptID=ck",
+"final": "https://nitsri.ac.in/Department/DisplayDeptPage.aspx?page=oaqgs&ItemID=ockei&nDeptID=ck",
+"anchor": "User Services",
+"status": 200,
+"chars": 10487,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 2,
+"url": "https://nitsri.ac.in/Department/Download_File.aspx?file=E-Resources_VPN_Access_LIRC.pdf&target=Deptuploaded_files",
+"final": "https://nitsri.ac.in/Department/Download_File.aspx?file=E-Resources_VPN_Access_LIRC.pdf&target=Deptuploaded_files",
+"anchor": "Remote Access for E-Resources",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 3,
+"url": "https://nitsri.ac.in/Department/Download_File.aspx?file=RFID_Guide_(how_to_use_kiosks",
+"final": "https://nitsri.ac.in/Department/Download_File.aspx?file=RFID_Guide_(how_to_use_kiosks",
+"anchor": "How to use RFID: Guide for Patrons",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+}
+],
+"in0602": [
+{
+"n": 0,
+"url": "https://library.iitkgp.ac.in/pages/eSearch3.0/oap.html",
+"final": "https://library.iitkgp.ac.in/pages/eSearch3.0/oap.html",
+"anchor": "Open Access Publishing",
+"status": 200,
+"chars": 4377,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+}
+],
+"in0667": [
+{
+"n": 0,
+"url": "https://aiimsmangalagiri.ovidds.com/eresources",
+"final": "https://aiimsmangalagiri.ovidds.com/authentication/login?returnUrl=%2Feresources",
+"anchor": "Library e-Resources",
+"status": 200,
+"chars": 2405,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+}
+],
+"in0590": [
+{
+"n": 0,
+"url": "https://library.iitism.ac.in/e-resources.php",
+"final": "https://library.iitism.ac.in/e-resources.php",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 21074,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+}
+],
+"in0683": [
+{
+"n": 0,
+"url": "https://www.nitw.ac.in/library/policies/",
+"final": "https://www.nitw.ac.in/library/policies/",
+"anchor": "Policies",
+"status": 200,
+"chars": 2451,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://www.nitw.ac.in/library/open-access-resources/",
+"final": "https://www.nitw.ac.in/library/open-access-resources/",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 27245,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+}
+],
+"in0597": [
+{
+"n": 0,
+"url": "https://www.iitrpr.ac.in/library/LO.php",
+"final": "https://www.iitrpr.ac.in/library/LO.php",
+"anchor": "Library Orientation",
+"status": 200,
+"chars": 11038,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://www.iitrpr.ac.in/library/library_ar.php",
+"final": "https://www.iitrpr.ac.in/library/library_ar.php",
+"anchor": "Library Annual Reports",
+"status": 200,
+"chars": 10925,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://www.iitrpr.ac.in/library/newlibraryevents.php",
+"final": "https://www.iitrpr.ac.in/library/newlibraryevents.php",
+"anchor": "Library Events",
+"status": 200,
+"chars": 27693,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0588": [
+{
+"n": 0,
+"url": "https://library.iitmandi.ac.in/feedback",
+"final": "https://library.iitmandi.ac.in/feedback",
+"anchor": "Feedback",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iitmandi.ac.in/page/borrowing-facility",
+"final": "https://library.iitmandi.ac.in/page/borrowing-facility",
+"anchor": "Borrowing Facilities",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 2,
+"url": "https://library.iitmandi.ac.in/page/photocopy-facility",
+"final": "https://library.iitmandi.ac.in/page/photocopy-facility",
+"anchor": "Photocopy Facility",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iitmandi.ac.in/page/library-orientation",
+"final": "https://library.iitmandi.ac.in/page/library-orientation",
+"anchor": "Library Orientation",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 4,
+"url": "https://library.iitmandi.ac.in/page/open-access-resources",
+"final": "https://library.iitmandi.ac.in/page/open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 5,
+"url": "https://library.iitmandi.ac.in/page/policy",
+"final": "https://library.iitmandi.ac.in/page/policy",
+"anchor": "E-resource Usage Policy",
+"status": 200,
+"chars": 26,
+"used": false,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0697": [
+{
+"n": 0,
+"url": "https://library.nitk.ac.in/open-access-resources/",
+"final": "https://library.nitk.ac.in/open-access-resources/",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 14412,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.nitk.ac.in/library-usage-statistics/",
+"final": "https://library.nitk.ac.in/library-usage-statistics/",
+"anchor": "Library Usage Statistics",
+"status": 200,
+"chars": 5259,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.nitk.ac.in/user-awareness-program/",
+"final": "https://library.nitk.ac.in/user-awareness-program/",
+"anchor": "User Awareness Programs",
+"status": 200,
+"chars": 6269,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0651": [
+{
+"n": 0,
+"url": "https://library.iiserb.ac.in/about-us/faqs",
+"final": "https://library.iiserb.ac.in/about-us/faqs",
+"anchor": "FAQs",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iiserb.ac.in/services/borrowing",
+"final": "https://library.iiserb.ac.in/services/borrowing",
+"anchor": "Borrowing Facilities",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iiserb.ac.in/services/photocopy",
+"final": "https://library.iiserb.ac.in/services/photocopy",
+"anchor": "Photocopy Facility",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iiserb.ac.in/services/orientation",
+"final": "https://library.iiserb.ac.in/services/orientation",
+"anchor": "Library Orientation",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 4,
+"url": "https://library.iiserb.ac.in/online-resources/az-list",
+"final": "https://library.iiserb.ac.in/online-resources/az-list",
+"anchor": "Subscribed e-Resources 2024 (A-Z List)",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 5,
+"url": "https://library.iiserb.ac.in/online-resources/usage-policy",
+"final": "https://library.iiserb.ac.in/online-resources/usage-policy",
+"anchor": "E-Resource Usage Policy",
+"status": 200,
+"chars": 30,
+"used": false,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0605": [
+{
+"n": 0,
+"url": "http://library.iimb.ac.in/rt",
+"final": "https://library.iimb.ac.in/rt",
+"anchor": "Research Support Tools",
+"status": 200,
+"chars": 9998,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iimb.ac.in/LFF",
+"final": "https://library.iimb.ac.in/LFF",
+"anchor": "Service for Faculty",
+"status": 403,
+"chars": 185,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 2,
+"url": "https://library.iimb.ac.in/orientation",
+"final": "https://library.iimb.ac.in/orientation",
+"anchor": "**Library Orientation Videos**",
+"status": 200,
+"chars": 8129,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "http://library.iimb.ac.in/gm/cp",
+"final": "https://library.iimb.ac.in/gm/cp",
+"anchor": "Circulation Policies",
+"status": 200,
+"chars": 16595,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 4,
+"url": "http://library.iimb.ac.in/gm/cer",
+"final": "https://library.iimb.ac.in/gm/cer",
+"anchor": "Copyright E-Resources",
+"status": 403,
+"chars": 185,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 5,
+"url": "https://library.iimb.ac.in/CompanyInformation/annual",
+"final": "https://library.iimb.ac.in/CompanyInformation/annual",
+"anchor": "Annual Report of Companies",
+"status": 200,
+"chars": 9169,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0681": [
+{
+"n": 0,
+"url": "https://www.nitt.edu:443/home/students/facilitiesnservices/library/Services/",
+"final": "https://www.nitt.edu/home/students/facilitiesnservices/library/Services/",
+"anchor": "Services Offered",
+"status": 200,
+"chars": 19428,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://www.nitt.edu:443/home/students/facilitiesnservices/library/e-resources/",
+"final": "https://www.nitt.edu/home/students/facilitiesnservices/library/e-resources/",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 57835,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 2,
+"url": "https://www.nitt.edu:443/home/students/facilitiesnservices/library/../",
+"final": "https://www.nitt.edu/home/students/facilitiesnservices/",
+"anchor": "Facilities and Services",
+"status": 200,
+"chars": 15440,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0608": [
+{
+"n": 0,
+"url": "https://library.iimidr.ac.in/resources/e-resources/open-educational-resources",
+"final": "https://library.iimidr.ac.in/resources/e-resources/open-educational-resources",
+"anchor": "OERs (Open Access)",
+"status": 200,
+"chars": 14179,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iimidr.ac.in/services/reference-and-information-services",
+"final": "https://library.iimidr.ac.in/services/reference-and-information-services",
+"anchor": "Reference & Information Services",
+"status": 200,
+"chars": 7101,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iimidr.ac.in/services/remote-access-discovery-services",
+"final": "https://library.iimidr.ac.in/services/remote-access-discovery-services",
+"anchor": "Remote Access / Discovery Services",
+"status": 200,
+"chars": 6798,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iimidr.ac.in/services/id-card-service",
+"final": "https://library.iimidr.ac.in/services/id-card-service",
+"anchor": "ID Card Service",
+"status": 200,
+"chars": 6761,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 4,
+"url": "https://library.iimidr.ac.in/services/user-orientation-training",
+"final": "https://library.iimidr.ac.in/services/user-orientation-training",
+"anchor": "User Orientation / Training",
+"status": 200,
+"chars": 6674,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 5,
+"url": "https://library.iimidr.ac.in/services/institute-support-service",
+"final": "https://library.iimidr.ac.in/services/institute-support-service",
+"anchor": "Institute Support Service",
+"status": 200,
+"chars": 8593,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0740": [
+{
+"n": 0,
+"url": "https://iipe.ac.in/library/ejournals.php",
+"final": "https://iipe.ac.in/library/ejournals.php",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 16402,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0621": [
+{
+"n": 0,
+"url": "https://iimu.ac.in/library/research-support-tools/",
+"final": "https://www.iimu.ac.in/library/research-support-tools/",
+"anchor": "Research Support Tools",
+"status": 200,
+"chars": 10618,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0724": [
+{
+"n": 0,
+"url": "https://www.nimhans.ac.in/library/open-access-resources",
+"final": "https://www.nimhans.ac.in/library/open-access-resources",
+"anchor": "Open Access",
+"status": 200,
+"chars": 3368,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0589": [
+{
+"n": 0,
+"url": "https://library.iitjammu.ac.in/Booking/bookingform.html",
+"final": "https://library.iitjammu.ac.in/Booking/bookingform.html",
+"anchor": "DM Booking",
+"status": 200,
+"chars": 234,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iitjammu.ac.in/library-policy/index.html",
+"final": "https://library.iitjammu.ac.in/library-policy/index.html",
+"anchor": "Library Policy",
+"status": 200,
+"chars": 15630,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iitjammu.ac.in/faq/index.html",
+"final": "https://library.iitjammu.ac.in/faq/index.html",
+"anchor": "FAQ",
+"status": 200,
+"chars": 14074,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iitjammu.ac.in/library-orientation/index.html",
+"final": "https://library.iitjammu.ac.in/library-orientation/index.html",
+"anchor": "Library Orientation",
+"status": 200,
+"chars": 12216,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://library.iitjammu.ac.in/upcoming-events/index.html",
+"final": "https://library.iitjammu.ac.in/upcoming-events/index.html",
+"anchor": "Upcoming Events",
+"status": 200,
+"chars": 11991,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 5,
+"url": "https://library.iitjammu.ac.in/e-resources/index.html",
+"final": "https://library.iitjammu.ac.in/e-resources/index.html",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 18558,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0595": [
+{
+"n": 0,
+"url": "https://library.iitbbs.ac.in/discussion-room-booking.php",
+"final": "https://library.iitbbs.ac.in/discussion-room-booking.php",
+"anchor": "Discussion Room Booking",
+"status": 200,
+"chars": 8471,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iitbbs.ac.in/open-access-e-resources.php",
+"final": "https://library.iitbbs.ac.in/open-access-e-resources.php",
+"anchor": "Open Access e-Resources",
+"status": 200,
+"chars": 16127,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iitbbs.ac.in/author-workshop-on-publishing-papers-in-academic-journals.php",
+"final": "https://library.iitbbs.ac.in/author-workshop-on-publishing-papers-in-academic-journals.php",
+"anchor": "Author Workshop 2019",
+"status": 200,
+"chars": 6864,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iitbbs.ac.in/author-workshop-aug-2023.php",
+"final": "https://library.iitbbs.ac.in/author-workshop-aug-2023.php",
+"anchor": "Author Workshop 2023",
+"status": 200,
+"chars": 7508,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://library.iitbbs.ac.in/author-workshop-aug-2025.php",
+"final": "https://library.iitbbs.ac.in/author-workshop-aug-2025.php",
+"anchor": "Author Workshop 2025",
+"status": 200,
+"chars": 7640,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 5,
+"url": "https://library.iitbbs.ac.in/reaxys-training-programme-2026.php",
+"final": "https://library.iitbbs.ac.in/reaxys-training-programme-2026.php",
+"anchor": "REAXYS Training Programme -2026",
+"status": 200,
+"chars": 7640,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0688": [
+{
+"n": 0,
+"url": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=e&ItemID=m",
+"final": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=e&ItemID=m",
+"anchor": "Facilities",
+"status": 200,
+"chars": 16665,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 1,
+"url": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=kc&ItemID=cgk",
+"final": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=kc&ItemID=cgk",
+"anchor": "Ph.D Programme",
+"status": 200,
+"chars": 25387,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 2,
+"url": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=ke&ItemID=ek",
+"final": "https://www.nita.ac.in/UserPanel/DisplayPage.aspx?page=ke&ItemID=ek",
+"anchor": "B.Sc- B.Ed programme (4-Year ITEP)",
+"status": 200,
+"chars": 22184,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+}
+],
+"in0721": [
+{
+"n": 0,
+"url": "https://library.spab.ac.in/know.html",
+"final": "https://library.spab.ac.in/know.html",
+"anchor": "Know Your Library",
+"status": 200,
+"chars": 5113,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 1,
+"url": "https://library.spab.ac.in/Testimonial.html",
+"final": "https://library.spab.ac.in/Testimonial.html",
+"anchor": "User Feedback",
+"status": 404,
+"chars": 277,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0583": [
+{
+"n": 0,
+"url": "https://library.iitp.ac.in/index.php/off-campus-remote-access/",
+"final": "https://library.iitp.ac.in/index.php/guidlines/off-campus-remote-access/",
+"anchor": "E-Resources(Off-campus) VPN",
+"status": 200,
+"chars": 15552,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iitp.ac.in/index.php/faqs/",
+"final": "https://library.iitp.ac.in/index.php/guidlines/faqs/",
+"anchor": "FAQs",
+"status": 200,
+"chars": 14823,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0603": [
+{
+"n": 0,
+"url": "https://library.iima.ac.in/library-statistics.html",
+"final": "https://library.iima.ac.in/library-statistics.html",
+"anchor": "Library Statistics",
+"status": 200,
+"chars": 12430,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iima.ac.in/faqs.html",
+"final": "https://library.iima.ac.in/faqs.html",
+"anchor": "FAQs",
+"status": 200,
+"chars": 29555,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iima.ac.in/services.html",
+"final": "https://library.iima.ac.in/services.html",
+"anchor": "Services",
+"status": 200,
+"chars": 15020,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.iima.ac.in/facilities.html",
+"final": "https://library.iima.ac.in/facilities.html",
+"anchor": "Facilities",
+"status": 200,
+"chars": 14751,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://library.iima.ac.in/kyl.html",
+"final": "https://library.iima.ac.in/kyl.html",
+"anchor": "Know Your Library (KYL)",
+"status": 200,
+"chars": 13908,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 5,
+"url": "https://library.iima.ac.in/event-calendar.html",
+"final": "https://library.iima.ac.in/event-calendar.html",
+"anchor": "Event Calendar",
+"status": 200,
+"chars": 11884,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0593": [
+{
+"n": 0,
+"url": "https://library.iiti.ac.in/?page_id=843",
+"final": "https://library.iiti.ac.in/?page_id=843",
+"anchor": "General Services",
+"status": 200,
+"chars": 6272,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iiti.ac.in/?page_id=1222",
+"final": "https://library.iiti.ac.in/?page_id=1222",
+"anchor": "Services for Persons with Disabilities",
+"status": 200,
+"chars": 5672,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iiti.ac.in/?page_id=2988",
+"final": "https://library.iiti.ac.in/?page_id=2988",
+"anchor": "Document Delivery Service",
+"status": 200,
+"chars": 5579,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.iiti.ac.in/?page_id=172",
+"final": "https://library.iiti.ac.in/?page_id=172",
+"anchor": "Knimbus eLibrary (Off-Campus Access to E-Resources)",
+"status": 200,
+"chars": 6718,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://library.iiti.ac.in/?page_id=4513",
+"final": "https://library.iiti.ac.in/?page_id=4513",
+"anchor": "Research Support",
+"status": 200,
+"chars": 10312,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://library.iiti.ac.in/?page_id=2168",
+"final": "https://library.iiti.ac.in/?page_id=2168",
+"anchor": "Upcoming Events",
+"status": 200,
+"chars": 5237,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0016": [
+{
+"n": 0,
+"url": "https://library.cuo.ac.in/index.php/references-and-information-services/",
+"final": "https://library.cuo.ac.in/index.php/references-and-information-services/",
+"anchor": "References and Information Services",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://library.cuo.ac.in/index.php/document-delivery-services-dds/",
+"final": "https://library.cuo.ac.in/index.php/document-delivery-services-dds/",
+"anchor": "Document Delivery Services (DDS)",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "https://library.cuo.ac.in/index.php/1608-2/",
+"final": "https://library.cuo.ac.in/index.php/1608-2/",
+"anchor": "Institutional Digital Repository (IDR)",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 3,
+"url": "https://library.cuo.ac.in/index.php/facilities/",
+"final": "https://library.cuo.ac.in/index.php/facilities/",
+"anchor": "Library Infrastructure and Facilities",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0654": [
+{
+"n": 0,
+"url": "https://www.iiserpune.ac.in/library/research-support-services/current-awareness-service",
+"final": "https://www.iiserpune.ac.in/library/research-support-services/current-awareness-service",
+"anchor": "Current Awareness Service",
+"status": 200,
+"chars": 14159,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://www.iiserpune.ac.in/library/research-support-services/document-delivery-service",
+"final": "https://www.iiserpune.ac.in/library/research-support-services/document-delivery-service",
+"anchor": "Document Delivery Service",
+"status": 200,
+"chars": 13558,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 2,
+"url": "https://www.iiserpune.ac.in/library/research-support-services/digital-literacy-and-training-programmes",
+"final": "https://www.iiserpune.ac.in/library/research-support-services/digital-literacy-and-training-programmes",
+"anchor": "Digital Literacy and Training Programmes",
+"status": 200,
+"chars": 13686,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://www.iiserpune.ac.in/library/online-resources/other-resources",
+"final": "https://www.iiserpune.ac.in/library/online-resources/other-resources",
+"anchor": "Open Access and Other Resources",
+"status": 200,
+"chars": 19639,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0628": [
+{
+"n": 0,
+"url": "https://library.iiitbh.ac.in/cgi-bin/koha/opac-page.pl?page_id=13",
+"final": "https://library.iiitbh.ac.in/cgi-bin/koha/opac-page.pl?page_id=13",
+"anchor": "SERVICES",
+"status": 200,
+"chars": 5128,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0689": [
+{
+"n": 0,
+"url": "https://nitandhra.ac.in/main/ug.php",
+"final": "https://nitandhra.ac.in/main/ug.php",
+"anchor": "UG Programme",
+"status": 200,
+"chars": 53387,
+"used": true,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://nitandhra.ac.in/main/pg.php",
+"final": "https://nitandhra.ac.in/main/pg.php",
+"anchor": "PG Programme",
+"status": 200,
+"chars": 20913,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://nitandhra.ac.in/main/phdprogramme.php",
+"final": "https://nitandhra.ac.in/main/phdprogramme.php",
+"anchor": "Ph.D. Programme",
+"status": 200,
+"chars": 12812,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://nitandhra.ac.in/main/elcell.php",
+"final": "https://nitandhra.ac.in/main/elcell.php",
+"anchor": "Entrepreneurship & Innovation Cell",
+"status": 200,
+"chars": 17159,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://nitandhra.ac.in/main/moe-events.php",
+"final": "https://nitandhra.ac.in/main/moe-events.php",
+"anchor": "Ministry Of Education - Events",
+"status": 200,
+"chars": 15806,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://nitandhra.ac.in/main/annual_reports.php",
+"final": "https://nitandhra.ac.in/main/annual_reports.php",
+"anchor": "Annual Reports",
+"status": 200,
+"chars": 11251,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0672": [
+{
+"n": 0,
+"url": "https://www.aiimsraipur.edu.in/user/annual-report.php",
+"final": "https://www.aiimsraipur.edu.in/user/annual-report.php",
+"anchor": "annual report",
+"status": 200,
+"chars": 24484,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://www.aiimsraipur.edu.in/user/bwmreport.php",
+"final": "https://www.aiimsraipur.edu.in/user/bwmreport.php",
+"anchor": "Annual Report",
+"status": 200,
+"chars": 22051,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://www.aiimsraipur.edu.in/user/events.php",
+"final": "https://www.aiimsraipur.edu.in/user/events.php",
+"anchor": "news & event",
+"status": 200,
+"chars": 22116,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://www.aiimsraipur.edu.in/user/workshop.php",
+"final": "https://www.aiimsraipur.edu.in/user/workshop.php",
+"anchor": "Workshop",
+"status": 200,
+"chars": 30151,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://www.aiimsraipur.edu.in/user/upcomingevents.php",
+"final": "https://www.aiimsraipur.edu.in/user/upcomingevents.php",
+"anchor": "Upcoming Events",
+"status": 200,
+"chars": 22943,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://www.aiimsraipur.edu.in/user/upcoming-sports-events.php",
+"final": "https://www.aiimsraipur.edu.in/user/upcoming-sports-events.php",
+"anchor": "Upcoming Events",
+"status": 200,
+"chars": 20678,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0732": [
+{
+"n": 0,
+"url": "https://www.isical.ac.in/division/ldisd/content/library-events",
+"final": "https://www.isical.ac.in/division/ldisd/content/library-events",
+"anchor": "Events",
+"status": 200,
+"chars": 105318,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://www.isical.ac.in/division/ldisd/content/photo-galleries",
+"final": "https://www.isical.ac.in/division/ldisd/content/photo-galleries",
+"anchor": "Photo Galleries Library events and photo collections",
+"status": 200,
+"chars": 19482,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0674": [
+{
+"n": 0,
+"url": "http://14.139.54.114/cgi-bin/koha/services.pl",
+"final": "http://14.139.54.114/cgi-bin/koha/services.pl",
+"anchor": "LIBRARY SERVICES",
+"status": 200,
+"chars": 9319,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 1,
+"url": "http://14.139.54.114/cgi-bin/koha/ask_librarian.pl",
+"final": "http://14.139.54.114/cgi-bin/koha/ask_librarian.pl",
+"anchor": "ASK LIBRARIAN",
+"status": 200,
+"chars": 7347,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+}
+],
+"in0611": [
+{
+"n": 0,
+"url": "https://library.iimk.ac.in/general/15",
+"final": "https://library.iimk.ac.in/general/15",
+"anchor": "Research and Reference Services",
+"status": 200,
+"chars": 11263,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iimk.ac.in/general/20",
+"final": "https://library.iimk.ac.in/general/20",
+"anchor": "User Orientation / Training/Events",
+"status": 200,
+"chars": 11483,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iimk.ac.in/general/22",
+"final": "https://library.iimk.ac.in/general/22",
+"anchor": "Remote Access Facility",
+"status": 200,
+"chars": 11684,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.iimk.ac.in/general/23",
+"final": "https://library.iimk.ac.in/general/23",
+"anchor": "Inter-library Loans / Document Delivery Services",
+"status": 200,
+"chars": 11483,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 4,
+"url": "https://library.iimk.ac.in/general/26",
+"final": "https://library.iimk.ac.in/general/26",
+"anchor": "Media Alert Services",
+"status": 200,
+"chars": 11121,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://library.iimk.ac.in/general/67",
+"final": "https://library.iimk.ac.in/general/67",
+"anchor": "Library CSR Initiatives",
+"status": 200,
+"chars": 15322,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0240": [
+{
+"n": 0,
+"url": "https://iitram.ac.in/library/page?p=aboutus&flag=4",
+"final": "https://iitram.ac.in/library/page?p=aboutus&flag=4",
+"anchor": "Ask Librarian",
+"status": 200,
+"chars": 11061,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://iitram.ac.in/library/page?p=academicsearchengines&flag=4",
+"final": "https://iitram.ac.in/library/page?p=academicsearchengines&flag=4",
+"anchor": "Open Access e-Books",
+"status": 200,
+"chars": 13356,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "https://iitram.ac.in/library/page?p=academicsearchengines&flag=5",
+"final": "https://iitram.ac.in/library/page?p=academicsearchengines&flag=5",
+"anchor": "Open Access e-Journals",
+"status": 200,
+"chars": 14054,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0054": [
+{
+"n": 0,
+"url": "https://duls.du.ac.in/duls/e-resources",
+"final": "https://duls.du.ac.in/duls/e-resources",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 11576,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://duls.du.ac.in/duls/oer",
+"final": "https://duls.du.ac.in/duls/oer",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 6544,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "https://duls.du.ac.in/duls/node/110",
+"final": "https://duls.du.ac.in/duls/node/110",
+"anchor": "Click Here for Upcoming Events",
+"status": 200,
+"chars": 44519,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 3,
+"url": "https://duls.du.ac.in/duls/indexce87.html?mact=News,cntnt01,detail,0&cntnt01articleid=32&cntnt01pagelimit=4&cntnt01returnid=219",
+"final": "https://duls.du.ac.in/duls/indexce87.html?mact=News,cntnt01,detail,0&cntnt01articleid=32&cntnt01pagelimit=4&cntnt01returnid=219",
+"anchor": "Innovations@DU",
+"status": 404,
+"chars": 3082,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0685": [
+{
+"n": 0,
+"url": "https://library.mnit.ac.in/referenceservice.php",
+"final": "http://library.mnit.ac.in/referenceservice",
+"anchor": "Reference Service",
+"status": 200,
+"chars": 7085,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.mnit.ac.in/awarenessservice.php",
+"final": "http://library.mnit.ac.in/awarenessservice",
+"anchor": "Current Awareness Service",
+"status": 200,
+"chars": 7101,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.mnit.ac.in/illservice.php",
+"final": "http://library.mnit.ac.in/illservice",
+"anchor": "Inter Library Loan Service",
+"status": 200,
+"chars": 7310,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.mnit.ac.in/docdeliveryservice.php",
+"final": "http://library.mnit.ac.in/docdeliveryservice",
+"anchor": "Document Delivery Service",
+"status": 200,
+"chars": 7312,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 4,
+"url": "https://library.mnit.ac.in/orientationprogram.php",
+"final": "http://library.mnit.ac.in/orientationprogram",
+"anchor": "Library Orientation Programme",
+"status": 200,
+"chars": 7282,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://library.mnit.ac.in/ask_librarian.php",
+"final": "http://library.mnit.ac.in/ask_librarian",
+"anchor": "Ask A Librarian",
+"status": 200,
+"chars": 7269,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0580": [
+{
+"n": 0,
+"url": "https://library.iitj.ac.in/staticBackdrop4",
+"final": "https://library.iitj.ac.in/staticBackdrop4",
+"anchor": "Inter-Library Loan Service",
+"status": 404,
+"chars": 73,
+"used": false,
+"utc": "2026-12-24T15:23:12Z"
+},
+{
+"n": 1,
+"url": "https://library.iitj.ac.in/staticBackdrop3",
+"final": "https://library.iitj.ac.in/staticBackdrop3",
+"anchor": "Document Delivery Service",
+"status": 404,
+"chars": 73,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iitj.ac.in/ssp/subjects/faq.php",
+"final": "https://library.iitj.ac.in/ssp/subjects/faq.php",
+"anchor": "FAQs",
+"status": 500,
+"chars": 73,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 3,
+"url": "https://library.iitj.ac.in/ssp/subjects/guide.php?subject=OER",
+"final": "https://library.iitj.ac.in/ssp/subjects/guide.php?subject=OER",
+"anchor": "OER",
+"status": 500,
+"chars": 109,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 4,
+"url": "https://library.iitj.ac.in/events.php",
+"final": "https://library.iitj.ac.in/events.php",
+"anchor": "Events",
+"status": 500,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0047": [
+{
+"n": 0,
+"url": "https://library.cus.ac.in/index.php/event-gallery/",
+"final": "https://library.cus.ac.in/index.php/event-gallery/",
+"anchor": "Event Gallery",
+"status": 200,
+"chars": 15141,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://library.cus.ac.in/index.php/category/library-news/",
+"final": "https://library.cus.ac.in/index.php/category/library-news/",
+"anchor": "News & Events",
+"status": 200,
+"chars": 17601,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0613": [
+{
+"n": 0,
+"url": "https://www.iimnagpur.ac.in/library/e-resources/",
+"final": "https://www.iimnagpur.ac.in/library/e-resources/academic-research-literature/",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 36710,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0606": [
+{
+"n": 0,
+"url": "https://library.iimbg.ac.in/index.php/Pages/libservice",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "Library Service",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iimbg.ac.in/index.php/Pages/iss",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "Instruction Support Services",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.iimbg.ac.in/index.php/Pages/oar",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "Open Access Resource",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.iimbg.ac.in/index.php/Pages/libusepolicy",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "Library Use Policy",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 4,
+"url": "https://library.iimbg.ac.in/index.php/Pages/faq",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "FAQ",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://library.iimbg.ac.in/index.php/Pages/photogallery",
+"final": "https://library.iimbg.ac.in/challenge",
+"anchor": "LRC Events Photo Gallery",
+"status": 200,
+"chars": 242,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0005": [
+{
+"n": 0,
+"url": "https://library.sanskrit.ac.in/open_access.php",
+"final": "https://library.sanskrit.ac.in/open_access.php",
+"anchor": "Open Access",
+"status": 200,
+"chars": 12129,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://library.sanskrit.ac.in/index.php",
+"final": "https://library.sanskrit.ac.in/index.php",
+"anchor": "eResources",
+"status": 200,
+"chars": 10937,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 2,
+"url": "https://library.sanskrit.ac.in/feedback.php",
+"final": "https://library.sanskrit.ac.in/feedback.php",
+"anchor": "Feedback",
+"status": 200,
+"chars": 4669,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0585": [
+{
+"n": 0,
+"url": "https://library.iitd.ac.in/research/statistics/",
+"final": "https://library.iitd.ac.in/research/statistics/",
+"anchor": "Statistics",
+"status": 200,
+"chars": 10509,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iitd.ac.in/help/",
+"final": "https://library.iitd.ac.in/help/",
+"anchor": "FAQs",
+"status": 200,
+"chars": 7279,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 2,
+"url": "https://library.iitd.ac.in/page/allresources/",
+"final": "https://library.iitd.ac.in/page/allresources/",
+"anchor": "Explore E-Resources",
+"status": 200,
+"chars": 48488,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.iitd.ac.in/announcements/events/",
+"final": "https://library.iitd.ac.in/announcements/events/",
+"anchor": "View All Events",
+"status": 200,
+"chars": 10530,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 4,
+"url": "https://library.iitd.ac.in/page/ill/",
+"final": "https://library.iitd.ac.in/page/ill/",
+"anchor": "ILL Services Inter-library loan facility",
+"status": 200,
+"chars": 9963,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 5,
+"url": "https://library.iitd.ac.in/announcements/events/aaas-editorial-session/",
+"final": "https://library.iitd.ac.in/announcements/events/aaas-editorial-session/",
+"anchor": "04 Dec 2026 Completed Workshop AAAS Editorial Session 2:00 PM Senate Room, IIT D",
+"status": 200,
+"chars": 9502,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0736": [
+{
+"n": 0,
+"url": "http://www.rgniyd.gov.in/content/central-library",
+"final": "https://www.rgniyd.gov.in/content/central-library",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 8110,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://www.rgniyd.gov.in/?q=content/library-services",
+"final": "https://www.rgniyd.gov.in/?q=content/library-services",
+"anchor": "Library Services",
+"status": 200,
+"chars": 4591,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0419": [
+{
+"n": 0,
+"url": "http://www.presiuniv.ac.in/web/library/openaccesshome.php",
+"final": "http://www.presiuniv.ac.in/web/library/openaccesshome.php",
+"anchor": "E-Resources Open Access",
+"status": 200,
+"chars": 4909,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "http://presiuniv.ac.in/web/library/libraryhome.php",
+"final": "http://presiuniv.ac.in/web/library/libraryhome.php",
+"anchor": "Campus Access e-Resources",
+"status": 200,
+"chars": 4791,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+}
+],
+"in0009": [
+{
+"n": 0,
+"url": "https://library.cuh.ac.in/home/libraries/facilities",
+"final": "https://library.cuh.ac.in/home/libraries/facilities",
+"anchor": "Facilities",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://library.cuh.ac.in/home/events",
+"final": "https://library.cuh.ac.in/home/events",
+"anchor": "Events",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "https://library.cuh.ac.in/resources/a-z-e-resources",
+"final": "https://library.cuh.ac.in/resources/a-z-e-resources",
+"anchor": "A-Z e-resources",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 3,
+"url": "https://library.cuh.ac.in/resources/open-access-resources",
+"final": "https://library.cuh.ac.in/resources/open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 4,
+"url": "https://library.cuh.ac.in/services/user-literacy",
+"final": "https://library.cuh.ac.in/services/user-literacy",
+"anchor": "User Literacy",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 5,
+"url": "https://library.cuh.ac.in/services/publishing-services",
+"final": "https://library.cuh.ac.in/services/publishing-services",
+"anchor": "Publishing Services",
+"status": 200,
+"chars": 42,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0686": [
+{
+"n": 0,
+"url": "https://library.manit.ac.in/library-policies/",
+"final": "https://library.manit.ac.in/library-policies/",
+"anchor": "Library Policies",
+"status": 200,
+"chars": 18616,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.manit.ac.in/e-resources/",
+"final": "https://library.manit.ac.in/e-resources/",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 14644,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 2,
+"url": "https://library.manit.ac.in/library-events/",
+"final": "https://library.manit.ac.in/library-events/",
+"anchor": "Library Events",
+"status": 200,
+"chars": 44450,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 3,
+"url": "https://library.manit.ac.in/annual-reports/",
+"final": "https://library.manit.ac.in/annual-reports/",
+"anchor": "Annual Reports",
+"status": 200,
+"chars": 15038,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 4,
+"url": "https://library.manit.ac.in/oa-resources/",
+"final": "https://library.manit.ac.in/oa-resources/",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 17378,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 5,
+"url": "https://library.manit.ac.in/wp-content/uploads/2025/03/Book-Issuing-Facility-to-Faculty-Members-07-08-2024.pdf\"",
+"final": "https://library.manit.ac.in/wp-content/uploads/2025/03/Book-Issuing-Facility-to-Faculty-Members-07-08-2024.pdf",
+"anchor": "Book Issuing Facility to Faculty Members - 07-08-2024",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0030": [
+{
+"n": 0,
+"url": "http://lib.jnu.ac.in/FAQs",
+"final": "http://lib.jnu.ac.in/FAQs",
+"anchor": "FAQs",
+"status": 200,
+"chars": 20680,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "http://lib.jnu.ac.in/Library_Policy",
+"final": "http://lib.jnu.ac.in/Library_Policy",
+"anchor": "Library Policy",
+"status": 404,
+"chars": 9467,
+"used": false,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "http://lib.jnu.ac.in/library-statistics",
+"final": "http://lib.jnu.ac.in/library-statistics",
+"anchor": "Library Statistics",
+"status": 404,
+"chars": 9471,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 3,
+"url": "http://lib.jnu.ac.in/annual-report",
+"final": "http://lib.jnu.ac.in/annual-report",
+"anchor": "Annual Report",
+"status": 404,
+"chars": 9466,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 4,
+"url": "http://lib.jnu.ac.in/sites/default/files/imds/imds.htm",
+"final": "http://lib.jnu.ac.in/sites/default/files/imds/imds.htm",
+"anchor": "Institutional Repository",
+"status": 200,
+"chars": 6650,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 5,
+"url": "http://lib.jnu.ac.in/Open_Access",
+"final": "http://lib.jnu.ac.in/Open_Access",
+"anchor": "Open Access",
+"status": 404,
+"chars": 9464,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0104": [
+{
+"n": 0,
+"url": "https://www.bdu.ac.in/library/open-access-resources.php",
+"final": "https://www.bdu.ac.in/library/open-access-resources.php",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 5131,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0390": [
+{
+"n": 0,
+"url": "https://nluo.ac.in/library/open-access-e-resources/",
+"final": "https://nluo.ac.in/library/open-access-e-resources/",
+"anchor": "Open Access E-Resources",
+"status": 200,
+"chars": 19971,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0617": [
+{
+"n": 0,
+"url": "https://library.iimsambalpur.ac.in/library/services",
+"final": "https://library.iimsambalpur.ac.in/library/services",
+"anchor": "Explore Services",
+"status": 404,
+"chars": 4578,
+"used": false,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.iimsambalpur.ac.in/notice/13",
+"final": "https://library.iimsambalpur.ac.in/notice/13",
+"anchor": "04 Sep 2026 Notice ELSEVIER Webinar: September 8, 2026 @ 3:00 p.m.",
+"status": 200,
+"chars": 5943,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 2,
+"url": "https://library.iimsambalpur.ac.in/notice/12",
+"final": "https://library.iimsambalpur.ac.in/notice/12",
+"anchor": "17 Aug 2026 Notice Database Training: Tracxn (Online) - On 29 Aug 2026",
+"status": 200,
+"chars": 7059,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 3,
+"url": "https://library.iimsambalpur.ac.in/notice/11",
+"final": "https://library.iimsambalpur.ac.in/notice/11",
+"anchor": "10 Aug 2026 Notice Newly Added E-Resources",
+"status": 200,
+"chars": 5746,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 4,
+"url": "https://library.iimsambalpur.ac.in/notice/8",
+"final": "https://library.iimsambalpur.ac.in/notice/8",
+"anchor": "03 Aug 2026 Notice Webinar: ONOS and APC support",
+"status": 200,
+"chars": 6062,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 5,
+"url": "https://library.iimsambalpur.ac.in/notice/23",
+"final": "https://library.iimsambalpur.ac.in/notice/23",
+"anchor": "Sage Online Webinar on 07.12.2026 at 15:00 hrs.",
+"status": 200,
+"chars": 5922,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0065": [
+{
+"n": 0,
+"url": "http://library.alagappauniversity.ac.in/cl/E-Resource",
+"final": "http://library.alagappauniversity.ac.in/cl/E-Resource",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 4545,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0347": [
+{
+"n": 0,
+"url": "https://library.mnlumumbai.edu.in/coming-soon.php",
+"final": "https://library.mnlumumbai.edu.in/coming-soon.php",
+"anchor": "National Digital Library",
+"status": 404,
+"chars": 174,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://library.mnlumumbai.edu.in/events.php",
+"final": "https://library.mnlumumbai.edu.in/events.php",
+"anchor": "Events & News",
+"status": 404,
+"chars": 174,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+}
+],
+"in0245": [
+{
+"n": 0,
+"url": "https://www.jcboseust.ac.in/outreach/Library/university-policies",
+"final": "https://www.jcboseust.ac.in/outreach/Library/university-policies",
+"anchor": "Policies",
+"status": 500,
+"chars": 38,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://dspace-jcboseust.refread.com/xmlui/feedback",
+"final": "https://dspace-jcboseust.refread.com/xmlui/feedback",
+"anchor": "Send Feedback",
+"status": 500,
+"chars": 29814,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0382": [
+{
+"n": 0,
+"url": "https://www.uni-mysore.ac.in/english-version/library/www.doabooks.org/",
+"final": "https://www.uni-mysore.ac.in/english-version/library/www.doabooks.org/",
+"anchor": "Directory of Open Access Journals (DOAJ)",
+"status": 404,
+"chars": 34,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0727": [
+{
+"n": 0,
+"url": "https://jipmer.edu.in/department/central-library/services",
+"final": "https://jipmer.edu.in/department/central-library/services",
+"anchor": "Services",
+"status": 200,
+"chars": 72245,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0072": [
+{
+"n": 0,
+"url": "https://library.annauniv.edu/onos_ejournals.php",
+"final": "https://library.annauniv.edu/onos_ejournals.php",
+"anchor": "ONOS E-Resources",
+"status": 200,
+"chars": 4510,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://library.annauniv.edu/auerc/login.php",
+"final": "https://library.annauniv.edu/auerc/login.php",
+"anchor": "Anna University E-Resource Consortium Declaration Form",
+"status": 404,
+"chars": 73,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0477": [
+{
+"n": 0,
+"url": "https://library.ssus.ac.in/library-resources/open-access-resources",
+"final": "https://library.ssus.ac.in/library-resources/open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 2913,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://library.ssus.ac.in/e-Resources",
+"final": "https://library.ssus.ac.in/e-Resources",
+"anchor": "Explore E-Resources \u2192",
+"status": 200,
+"chars": 3271,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0239": [
+{
+"n": 0,
+"url": "https://libweb.iiitd.ac.in/events",
+"final": "https://libweb.iiitd.ac.in/events",
+"anchor": "Events",
+"status": 200,
+"chars": 6836,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://libweb.iiitd.ac.in/faqs",
+"final": "https://libweb.iiitd.ac.in/faqs",
+"anchor": "FAQs",
+"status": 200,
+"chars": 6244,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 2,
+"url": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGSR.html",
+"final": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGSR.html",
+"anchor": "( Current booking status )",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 3,
+"url": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGSR2.html",
+"final": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGSR2.html",
+"anchor": "( Current booking status )",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 4,
+"url": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGDR.html",
+"final": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LGDR.html",
+"anchor": "( Current booking status )",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LR1.html",
+"final": "https://library.iiitd.edu.in/opac-tmpl/bootstrap/en/includes/LR1.html",
+"anchor": "( Current booking status )",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0155": [
+{
+"n": 0,
+"url": "https://ddugu.ac.in/lib-reading-book.php",
+"final": "https://ddugu.ac.in/lib-reading-book.php",
+"anchor": "Reading Room",
+"status": 200,
+"chars": 24932,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://ddugu.ac.in/lib-library-events.php",
+"final": "https://ddugu.ac.in/lib-library-events.php",
+"anchor": "Library Events",
+"status": 200,
+"chars": 27391,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0125": [
+{
+"n": 0,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=BarrierFreeEnv",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=BarrierFreeEnv",
+"anchor": "Facilities for Differently Abled",
+"status": 200,
+"chars": 23561,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20242025",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20242025",
+"anchor": "Annual Report: 2024-2025",
+"status": 200,
+"chars": 23525,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20232024",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20232024",
+"anchor": "Annual Report: 2023-2024",
+"status": 200,
+"chars": 23525,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20222023",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20222023",
+"anchor": "Annual Report: 2022-2023",
+"status": 200,
+"chars": 23525,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20212022",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=AR20212022",
+"anchor": "Annual Report: 2021-2022",
+"status": 200,
+"chars": 23525,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=GreenPolicy",
+"final": "https://www.buruniv.ac.in/Demo/Template.php?menu=AboutUs&submenu=GreenPolicy",
+"anchor": "Environmental/Green Policy",
+"status": 200,
+"chars": 23534,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0669": [
+{
+"n": 0,
+"url": "https://www.aiims.edu/index.php/en/lib-team/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"final": "https://www.aiims.edu/index.php/en/lib-team/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"anchor": "Privacy Policy for Mobile Apps",
+"status": 200,
+"chars": 50798,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://www.aiims.edu/index.php/en/library_policy/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"final": "https://www.aiims.edu/index.php/en/library_policy/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"anchor": "Privacy Policy for Mobile Apps",
+"status": 200,
+"chars": 50966,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 2,
+"url": "https://www.aiims.edu/index.php/en/lib_events/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"final": "https://www.aiims.edu/index.php/en/lib_events/79-about-aiims/10515-privacy-policy-for-mobile-applications",
+"anchor": "Privacy Policy for Mobile Apps",
+"status": 200,
+"chars": 50854,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0197": [
+{
+"n": 0,
+"url": "http://www.gmuniversity.ac.in/library/oar.php",
+"final": "http://www.gmuniversity.ac.in/library/oar.php",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 2315,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0489": [
+{
+"n": 0,
+"url": "https://www.sndt.ac.in/index.php/library/open-access-free-resources/oar-portal",
+"final": "https://www.sndt.ac.in/index.php/library/open-access-free-resources/oar-portal",
+"anchor": "Open Access/Free Resources Portal",
+"status": 200,
+"chars": 9487,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0563": [
+{
+"n": 0,
+"url": "https://centrallibrary.vssut.ac.in/events.php",
+"final": "https://centrallibrary.vssut.ac.in/events.php",
+"anchor": "Events",
+"status": 200,
+"chars": 4981,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://centrallibrary.vssut.ac.in/Open-Access.php",
+"final": "https://centrallibrary.vssut.ac.in/Open-Access.php",
+"anchor": "Open Access",
+"status": 200,
+"chars": 8195,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://centrallibrary.vssut.ac.in/Facilities.php?name=Internet-Based-Lab-Facility",
+"final": "https://centrallibrary.vssut.ac.in/Facilities.php?name=Internet-Based-Lab-Facility",
+"anchor": "Internet-Based Lab Facility",
+"status": 200,
+"chars": 5789,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0148": [
+{
+"n": 0,
+"url": "https://cottonuniversity.ac.in/library/section_page.php?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=ZWIzK1cwd2NHUytoKzdJVnhxSWtLUT09",
+"final": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=ZWIzK1cwd2NHUytoKzdJVnhxSWtLUT09",
+"anchor": "Previous Year Question Paper",
+"status": 200,
+"chars": 7061,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://cottonuniversity.ac.in/library/section_page.php?page=TWJnUXdOaUJPb2J6Ry9CaE9VaFNQQT09&title=data-statistics",
+"final": "https://cottonuniversity.ac.in/library/section_page?page=TWJnUXdOaUJPb2J6Ry9CaE9VaFNQQT09&title=data-statistics",
+"anchor": "Library Statistics New",
+"status": 200,
+"chars": 7132,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=OTVoQWxWRldiWStpTmpZR1c5a1BUZz09",
+"final": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=OTVoQWxWRldiWStpTmpZR1c5a1BUZz09",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 12350,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 3,
+"url": "https://cottonuniversity.ac.in/library/section_page.php?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=NDVIc0t1QzZMY3F2bC9BQWczcURZUT09",
+"final": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=NDVIc0t1QzZMY3F2bC9BQWczcURZUT09",
+"anchor": "NDLI Club Member",
+"status": 200,
+"chars": 7025,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=N0ozNk8yQndQVWs2NHNvTzF3VTVUdz09",
+"final": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=N0ozNk8yQndQVWs2NHNvTzF3VTVUdz09",
+"anchor": "Library Activities & Events",
+"status": 200,
+"chars": 7998,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=VmJNZnZQcmNwQTRGNWcwMlNKWXR1QT09",
+"final": "https://cottonuniversity.ac.in/library/section_page?section=eW1nN3dCRWJDNXJ6WFR3NzBML0dhZz09&page=VmJNZnZQcmNwQTRGNWcwMlNKWXR1QT09",
+"anchor": "Research Support",
+"status": 200,
+"chars": 10433,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+}
+],
+"in0200": [
+{
+"n": 0,
+"url": "https://unigoa.ac.in/facilities/national-service-scheme-nss.html",
+"final": "https://unigoa.ac.in/facilities/national-service-scheme-nss.html",
+"anchor": "National Service Scheme (NSS)",
+"status": 200,
+"chars": 25484,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0036": [
+{
+"n": 0,
+"url": "https://library.nagalanduniversity.ac.in/suberesource.html",
+"final": "https://library.nagalanduniversity.ac.in/suberesource",
+"anchor": "Subscribed E-Resources",
+"status": 200,
+"chars": 3980,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://library.nagalanduniversity.ac.in/OAeb.html",
+"final": "https://library.nagalanduniversity.ac.in/OAeb",
+"anchor": "Open Access E-Books",
+"status": 200,
+"chars": 12085,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 2,
+"url": "https://library.nagalanduniversity.ac.in/OAej.html",
+"final": "https://library.nagalanduniversity.ac.in/OAej",
+"anchor": "Open Access E-Journals",
+"status": 200,
+"chars": 14646,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 3,
+"url": "https://library.nagalanduniversity.ac.in/OAlaw.html",
+"final": "https://library.nagalanduniversity.ac.in/OAlaw",
+"anchor": "Open Access Law Resources",
+"status": 200,
+"chars": 14924,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 4,
+"url": "https://library.nagalanduniversity.ac.in/copyright.html",
+"final": "https://library.nagalanduniversity.ac.in/copyright",
+"anchor": "Copyright Policy",
+"status": 200,
+"chars": 3095,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://library.nagalanduniversity.ac.in/hyperpolicy.html",
+"final": "https://library.nagalanduniversity.ac.in/hyperpolicy",
+"anchor": "Hyperlinking Policy",
+"status": 200,
+"chars": 3326,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0284": [
+{
+"n": 0,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=eresources-centre",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=eresources-centre",
+"anchor": "E-Resources Centre",
+"status": 200,
+"chars": 23875,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=247",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=247",
+"anchor": "24x7 Library Facilities Centre",
+"status": 200,
+"chars": 18953,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=liisc",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=liisc",
+"anchor": "Library Innovation and IT Support Centre",
+"status": 200,
+"chars": 19073,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=eResources",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=eResources",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 19234,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=ca67bb35-6f4d-4142-b4fa-d506a772100c",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=ca67bb35-6f4d-4142-b4fa-d506a772100c",
+"anchor": "Ask a Librarian",
+"status": 200,
+"chars": 19814,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=VISUALLYIMPAIRED",
+"final": "https://ail.uok.edu.in/Main/ViewPage.aspx?Page=VISUALLYIMPAIRED",
+"anchor": "FACILITIES FOR DIFFERENTLY ABLED",
+"status": 200,
+"chars": 20133,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0722": [
+{
+"n": 0,
+"url": "https://www.spa.ac.in/en/quicktabs/nojs/library/4",
+"final": "https://www.spa.ac.in/en/quicktabs/nojs/library/4",
+"anchor": "Open Access",
+"status": 200,
+"chars": 12507,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0476": [
+{
+"n": 0,
+"url": "https://www.unishivaji.ac.in/library/Events-and-Programmes",
+"final": "https://www.unishivaji.ac.in/library/Events-and-Programmes",
+"anchor": "Events and Programmes",
+"status": 200,
+"chars": 9702,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0447": [
+{
+"n": 0,
+"url": "https://rdwu.ac.in/LibraryEResources.aspx",
+"final": "https://rdwu.ac.in/LibraryEResources.aspx",
+"anchor": "E-RESOURCES & USEFUL LINKS",
+"status": 200,
+"chars": 14433,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0052": [
+{
+"n": 0,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-resources-en/old-question-papers-pg-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-resources-en/old-question-papers-pg-en",
+"anchor": "Old Question papers (PG)",
+"status": 200,
+"chars": 37558,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-resources-en/central-library-open-access-resources-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-resources-en/central-library-open-access-resources-en",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 54896,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-research-support-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-research-support-en",
+"anchor": "Research Support",
+"status": 200,
+"chars": 39965,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-digitization-service-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-digitization-service-en",
+"anchor": "Digitization Service",
+"status": 200,
+"chars": 38223,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/reference-service-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/reference-service-en",
+"anchor": "Reference Service",
+"status": 200,
+"chars": 39248,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 5,
+"url": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-user-orientation-programme-en",
+"final": "https://www.tripurauniv.ac.in/site/index.php/en/central-library-services-en/central-library-user-orientation-programme-en",
+"anchor": "User Orientation Programme",
+"status": 200,
+"chars": 38724,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0015": [
+{
+"n": 0,
+"url": "https://library.cukerala.ac.in/programmes/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Recent Programmes",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://library.cukerala.ac.in/circulation-services/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Circulation Services",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 2,
+"url": "https://library.cukerala.ac.in/reference-service/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Reference service",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 3,
+"url": "https://library.cukerala.ac.in/reprography-service/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Reprography Service",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://library.cukerala.ac.in/library-orientation/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Library orientation",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 5,
+"url": "https://library.cukerala.ac.in/current-awareness-service/",
+"final": "https://library.cukerala.ac.in/cgi-sys/suspendedpage.cgi",
+"anchor": "Current awareness service",
+"status": 200,
+"chars": 121,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0060": [
+{
+"n": 0,
+"url": "https://nagarjunauniversity.ac.in/library/e-resources",
+"final": "https://nagarjunauniversity.ac.in/library/e-resources",
+"anchor": "E-Resources",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 1,
+"url": "https://nagarjunauniversity.ac.in/library/ebsco-eresources",
+"final": "https://nagarjunauniversity.ac.in/library/ebsco-eresources",
+"anchor": "EBSCO-E-Resources",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0373": [
+{
+"n": 0,
+"url": "https://www.vnmkvlibrary.in/digital-library/open-access-resources",
+"final": "https://www.vnmkvlibrary.in/digital-library/open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 6104,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0238": [
+{
+"n": 0,
+"url": "https://www.iksv.ac.in/portal/university-library?qt-library=2",
+"final": "https://www.iksv.ac.in/portal/university-library?qt-library=2",
+"anchor": "Library Services",
+"status": 200,
+"chars": 42096,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0391": [
+{
+"n": 0,
+"url": "https://nludelhi.ac.in/library/library-services-facilities/",
+"final": "https://nludelhi.ac.in/library/library-services-facilities/",
+"anchor": "Library Services & Facilities",
+"status": 403,
+"chars": 16,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0127": [
+{
+"n": 0,
+"url": "https://library.uoc.ac.in/en/2016-06-16-10-20-34/green-initiatives",
+"final": "https://library.uoc.ac.in/en/2016-06-16-10-20-34/green-initiatives",
+"anchor": "Green Initiatives",
+"status": 200,
+"chars": 6910,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://library.uoc.ac.in/en/resources/digital",
+"final": "https://library.uoc.ac.in/en/resources/digital",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 9546,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://library.uoc.ac.in/en/lending-renew-return-policies",
+"final": "https://library.uoc.ac.in/en/lending-renew-return-policies",
+"anchor": "Lending, Renew, Return Policies",
+"status": 200,
+"chars": 9803,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "https://library.uoc.ac.in/en/events/162-rpe2026",
+"final": "https://library.uoc.ac.in/en/events/162-rpe2026",
+"anchor": "Workshop on Research and Publication Ethics 6-10 July,2026",
+"status": 404,
+"chars": 92,
+"used": false,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 4,
+"url": "https://library.uoc.ac.in/en/rpe2025",
+"final": "https://library.uoc.ac.in/en/rpe2025",
+"anchor": "Workshop on Research and Publication Ethics, 21-25 January 2025",
+"status": 200,
+"chars": 7983,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 5,
+"url": "https://library.uoc.ac.in/en/news-updates/141-workshop-on-research-and-publication-ethics-14-18-may-2024",
+"final": "https://library.uoc.ac.in/en/news-updates/141-workshop-on-research-and-publication-ethics-14-18-may-2024",
+"anchor": "Workshop on Research and Publication Ethics 14-18 May, 2024",
+"status": 200,
+"chars": 8395,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0166": [
+{
+"n": 0,
+"url": "https://dhwu.ac.in/lib-workinghour.php",
+"final": "https://dhwu.ac.in/lib-workinghour.php",
+"anchor": "Services",
+"status": 403,
+"chars": 304,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+}
+],
+"in0365": [
+{
+"n": 0,
+"url": "https://www.muoc.ac.in/library/downloads/prev-year-papers",
+"final": "https://www.muoc.ac.in/library/downloads/prev-year-papers",
+"anchor": "Prev. Year Question Papers",
+"status": 200,
+"chars": 8115,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0146": [
+{
+"n": 0,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=8",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=8",
+"anchor": "Open Access Journal Publisher",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=7",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=7",
+"anchor": "Indian Open Access Journals",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=10",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=10",
+"anchor": "Open Access E-books",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=17",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=17",
+"anchor": "Open Access Video Lectures",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=9",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=9",
+"anchor": "Open Access e-Journals Hosting",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 5,
+"url": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=6",
+"final": "https://library.coeptech.ac.in/UsefulWebs.aspx?str=6",
+"anchor": "Open Access Search Engines",
+"status": 200,
+"chars": 10245,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0012": [
+{
+"n": 0,
+"url": "https://library.cuj.ac.in/self_checkin_checkout/",
+"final": "https://library.cuj.ac.in/self_checkin_checkout/",
+"anchor": "Self Check and Check-out",
+"status": 200,
+"chars": 11118,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://library.cuj.ac.in/oer/",
+"final": "https://library.cuj.ac.in/oer/",
+"anchor": "Open Educational Resources (OER)",
+"status": 200,
+"chars": 14140,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://library.cuj.ac.in/feedback/",
+"final": "https://library.cuj.ac.in/feedback/",
+"anchor": "Share Feedback",
+"status": 200,
+"chars": 9584,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "http://library.cuj.ac.in/oer/",
+"final": "https://library.cuj.ac.in/oer/",
+"anchor": "Open Educational Resources (OER)",
+"status": 200,
+"chars": 14140,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "https://library.cuj.ac.in/e-books/",
+"final": "https://library.cuj.ac.in/e-books/",
+"anchor": "E-resources",
+"status": 200,
+"chars": 13167,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0545": [
+{
+"n": 0,
+"url": "http://www.lkouniv.ac.in/en/page/en/page/library-services1",
+"final": "http://www.lkouniv.ac.in/frmErrorPage.aspx?aspxerrorpath=/en/page/en/page/library-services1",
+"anchor": "Library Services",
+"status": 200,
+"chars": 25356,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "http://www.lkouniv.ac.in/en/page/en/page/library-events",
+"final": "http://www.lkouniv.ac.in/frmErrorPage.aspx?aspxerrorpath=/en/page/en/page/library-events",
+"anchor": "Library events",
+"status": 200,
+"chars": 25344,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 2,
+"url": "http://www.lkouniv.ac.in/en/page/library-events",
+"final": "http://www.lkouniv.ac.in/en/page/library-events",
+"anchor": "Library events",
+"status": 200,
+"chars": 52937,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0205": [
+{
+"n": 0,
+"url": "http://gnlu.ac.in/Library/Ask-A-Librarian",
+"final": "https://gnlu.ac.in/Library/Ask-A-Librarian",
+"anchor": "ASK A LIBRARIAN",
+"status": 200,
+"chars": 3260,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://gnlu.ac.in/Library/Open-Access-Resources",
+"final": "https://gnlu.ac.in/Library/Open-Access-Resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 5787,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "http://gnlu.ac.in/Library/Library-Services",
+"final": "https://gnlu.ac.in/Library/Library-Services",
+"anchor": "Library Services",
+"status": 200,
+"chars": 9036,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "https://gnlu.ac.in/Library/photo-gallery/Advanced+Training+Programe+on+Koha+Library+Management+Sofware+(27-28+April%2c+2019",
+"final": "https://gnlu.ac.in/Library/photo-gallery/Advanced+Training+Programe+on+Koha+Library+Management+Sofware+(27-28+April%2c+2019",
+"anchor": "Advanced Training Programe on Koha Library Management Sofware (27-28 April, 2019",
+"status": 200,
+"chars": 4650,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 4,
+"url": "https://gnlu.ac.in/Library/photo-gallery/Training+Programme+on+Law+Librarianship+(12-15+November%2c+2018",
+"final": "https://gnlu.ac.in/Library/photo-gallery/Training+Programme+on+Law+Librarianship+(12-15+November%2c+2018",
+"anchor": "Training Programme on Law Librarianship (12-15 November, 2018)",
+"status": 200,
+"chars": 4327,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0311": [
+{
+"n": 0,
+"url": "https://kbvsasun.ac.in/know-your-library/",
+"final": "https://kbvsasun.ac.in/know-your-library/",
+"anchor": "Know Your Library",
+"status": 200,
+"chars": 27822,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Question+papers&filtername=subject&filtertype=equals",
+"final": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Question+papers&filtername=subject&filtertype=equals",
+"anchor": "Question papers",
+"status": 200,
+"chars": 10881,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 2,
+"url": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Philosophy+question+papers&filtername=subject&filtertype=equals",
+"final": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Philosophy+question+papers&filtername=subject&filtertype=equals",
+"anchor": "Philosophy question papers",
+"status": 200,
+"chars": 7262,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Political+science+question+papers&filtername=subject&filtertype=equals",
+"final": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Political+science+question+papers&filtername=subject&filtertype=equals",
+"anchor": "Political science question papers",
+"status": 200,
+"chars": 7196,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Nyaya+Question+papers&filtername=subject&filtertype=equals",
+"final": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Nyaya+Question+papers&filtername=subject&filtertype=equals",
+"anchor": "Nyaya Question papers",
+"status": 200,
+"chars": 6895,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 5,
+"url": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Education+question+papers&filtername=subject&filtertype=equals",
+"final": "http://kbvsasun.digitallibrary.co.in/handle/123456789/1/simple-search?filterquery=Education+question+papers&filtername=subject&filtertype=equals",
+"anchor": "Education question papers",
+"status": 200,
+"chars": 7171,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0414": [
+{
+"n": 0,
+"url": "https://library.puchd.ac.in/show-noticeboard.php?2026&nbid=8&id=17828",
+"final": "https://library.puchd.ac.in/show-noticeboard.php?2026&nbid=8&id=17828",
+"anchor": "A. C. Joshi Library in collaboration with Elsevier is organizing a one-day Autho",
+"status": 200,
+"chars": 5508,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0249": [
+{
+"n": 0,
+"url": "https://jbu.ac.in/index.php/national-digital-library",
+"final": "https://jbu.ac.in/index.php/national-digital-library",
+"anchor": "National Digital Library",
+"status": 200,
+"chars": 18092,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0535": [
+{
+"n": 0,
+"url": "https://www.uprtou.ac.in/library_opaccdilib.php",
+"final": "https://www.uprtou.ac.in/library_opaccdilib.php",
+"anchor": "OPEN ACCESS DIGITAL LIBRARY",
+"status": 200,
+"chars": 18227,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0677": [
+{
+"n": 0,
+"url": "https://library.nitrkl.ac.in/index.php/resources/electronic-resources/list-of-full-text-e-resources",
+"final": "https://library.nitrkl.ac.in/index.php/resources/electronic-resources/list-of-full-text-e-resources",
+"anchor": "Full Text e-Resources",
+"status": 200,
+"chars": 16603,
+"used": true,
+"utc": "2026-12-24T15:23:13Z"
+},
+{
+"n": 1,
+"url": "https://library.nitrkl.ac.in/index.php/initiatives/research-project-support-service",
+"final": "https://library.nitrkl.ac.in/index.php/initiatives/research-project-support-service",
+"anchor": "Research / Project Support Service",
+"status": 200,
+"chars": 22120,
+"used": true,
+"utc": "2026-12-24T15:23:14Z"
+},
+{
+"n": 2,
+"url": "https://library.nitrkl.ac.in/index.php/bpcl-events/workshop-conference",
+"final": "https://library.nitrkl.ac.in/index.php/bpcl-events/workshop-conference",
+"anchor": "Workshop / Conference",
+"status": 200,
+"chars": 22070,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 3,
+"url": "https://library.nitrkl.ac.in/index.php/bpcl-events/user-awareness-workshop",
+"final": "https://library.nitrkl.ac.in/index.php/bpcl-events/user-awareness-workshop",
+"anchor": "User Awareness Workshop",
+"status": 200,
+"chars": 24125,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "https://library.nitrkl.ac.in/index.php/odia-collections",
+"final": "https://library.nitrkl.ac.in/index.php/odia-collections",
+"anchor": "Odia e-Resources",
+"status": 200,
+"chars": 21506,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 5,
+"url": "https://library.nitrkl.ac.in/index.php/list-of-fulltext-resources",
+"final": "https://library.nitrkl.ac.in/index.php/list-of-fulltext-resources",
+"anchor": "Full-Text e-Resources",
+"status": 200,
+"chars": 16609,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0340": [
+{
+"n": 0,
+"url": "https://msdulibrary.in/gallerys",
+"final": "https://msdulibrary.in/gallerys",
+"anchor": "Library Facilities",
+"status": 200,
+"chars": 4454,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+}
+],
+"in0000": [
+{
+"n": 0,
+"url": "https://www.amu.ac.in/libraries/maulana-azad-library/e-resources",
+"final": "https://www.amu.ac.in/libraries/maulana-azad-library/e-resources",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 18269,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://www.amu.ac.in/libraries/maulana-azad-library/library-events",
+"final": "https://www.amu.ac.in/libraries/maulana-azad-library/library-events",
+"anchor": "Library Events",
+"status": 200,
+"chars": 23756,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://www.amu.ac.in/libraries/maulana-azad-library/ndli-club",
+"final": "https://www.amu.ac.in/libraries/maulana-azad-library/ndli-club",
+"anchor": "NDLI Club",
+"status": 200,
+"chars": 19072,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "https://www.amu.ac.in/libraries/maulana-azad-library/outreach-programme",
+"final": "https://www.amu.ac.in/libraries/maulana-azad-library/outreach-programme",
+"anchor": "Outreach Programme",
+"status": 200,
+"chars": 18130,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "https://www.amu.ac.in/libraries/maulana-azad-library/user-awareness",
+"final": "https://www.amu.ac.in/libraries/maulana-azad-library/user-awareness",
+"anchor": "User Awareness Programme",
+"status": 200,
+"chars": 18785,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0286": [
+{
+"n": 0,
+"url": "https://nmu.ac.in/knowledge_resource_center/en-us/e-Resource-Library-Portal",
+"final": "https://nmu.ac.in/knowledge_resource_center/en-us/e-Resource-Library-Portal",
+"anchor": "e-Resource Library Portal",
+"status": 200,
+"chars": 19528,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://nmu.ac.in/knowledge_resource_center/e-Resource-Library-Portal",
+"final": "https://nmu.ac.in/knowledge_resource_center/e-Resource-Library-Portal",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 19456,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 2,
+"url": "https://nmu.ac.in/knowledge_resource_center/Facilities/Center-Services",
+"final": "https://nmu.ac.in/knowledge_resource_center/Facilities/Center-Services",
+"anchor": "Center Services",
+"status": 200,
+"chars": 6663,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0066": [
+{
+"n": 0,
+"url": "https://aliah.ac.in/department/cms-page.php?key=central-library&page_key=library-policy",
+"final": "https://aliah.ac.in/department/cms-page.php?key=central-library&page_key=library-policy",
+"anchor": "LIBRARY POLICY",
+"status": 200,
+"chars": 13205,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://aliah.ac.in/department/cms-page.php?key=central-library&page_key=ndltd",
+"final": "https://aliah.ac.in/department/cms-page.php?key=central-library&page_key=ndltd",
+"anchor": "NATIONAL DIGITAL LIBRARY OF INDIA",
+"status": 200,
+"chars": 13615,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0361": [
+{
+"n": 0,
+"url": "https://library.mgu.ac.in/e-resources/",
+"final": "https://library.mgu.ac.in/e-resources/",
+"anchor": "e-resources",
+"status": 200,
+"chars": 11297,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 1,
+"url": "https://library.mgu.ac.in/category/event/",
+"final": "https://library.mgu.ac.in/category/event/",
+"anchor": "Event",
+"status": 200,
+"chars": 16362,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://library.mgu.ac.in/category/training/",
+"final": "https://library.mgu.ac.in/category/training/",
+"anchor": "Training",
+"status": 200,
+"chars": 15324,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 3,
+"url": "http://library.mgu.ac.in/index.php/e-resources/",
+"final": "https://library.mgu.ac.in/index.php/e-resources/",
+"anchor": "e-resources",
+"status": 503,
+"chars": 176,
+"used": false,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 4,
+"url": "https://library.mgu.ac.in/internship-programme-for-advanced-certificate-in-digital-library-applications/",
+"final": "https://library.mgu.ac.in/internship-programme-for-advanced-certificate-in-digital-library-applications/",
+"anchor": "Internship Programme for Advanced Certificate in Digital Library Applications",
+"status": 200,
+"chars": 16790,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 5,
+"url": "https://library.mgu.ac.in/research-ethics-and-digital-literacy-class-2026-for-phd-scholars/",
+"final": "https://library.mgu.ac.in/research-ethics-and-digital-literacy-class-2026-for-phd-scholars/",
+"anchor": "Research Ethics and Digital Literacy class 2026 for PhD scholars",
+"status": 200,
+"chars": 15761,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0484": [
+{
+"n": 0,
+"url": "https://library.sibsagaruniversity.ac.in/library_policies.php",
+"final": "https://library.sibsagaruniversity.ac.in/library_policies.php",
+"anchor": "Library Policies",
+"status": 200,
+"chars": 4931,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://library.sibsagaruniversity.ac.in/library_links.php",
+"final": "https://library.sibsagaruniversity.ac.in/library_links.php",
+"anchor": "E-resources",
+"status": 200,
+"chars": 5866,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 2,
+"url": "https://library.sibsagaruniversity.ac.in/openaccessedatabase.php",
+"final": "https://library.sibsagaruniversity.ac.in/openaccessedatabase.php",
+"anchor": "Open access E-database",
+"status": 200,
+"chars": 4473,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0018": [
+{
+"n": 0,
+"url": "https://curaj.ac.in/library/resource/open-source/",
+"final": "https://curaj.ac.in/library/resource/open-source/",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 11439,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://curaj.ac.in/library/library-events",
+"final": "https://curaj.ac.in/library/library-events",
+"anchor": "Library Events",
+"status": 200,
+"chars": 13336,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://curaj.ac.in/library/resource/training-materials",
+"final": "https://curaj.ac.in/library/resource/training-materials",
+"anchor": "Training Materials",
+"status": 200,
+"chars": 9714,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "https://curaj.ac.in/library/resource/userpolicy",
+"final": "https://curaj.ac.in/library/resource/userpolicy",
+"anchor": "User Policy and Fair Use",
+"status": 200,
+"chars": 12290,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 4,
+"url": "https://curaj.ac.in/library/sdi-service",
+"final": "https://curaj.ac.in/library/sdi-service",
+"anchor": "SDI Service",
+"status": 200,
+"chars": 9558,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 5,
+"url": "https://curaj.ac.in/library/document-delivery-service",
+"final": "https://curaj.ac.in/library/document-delivery-service",
+"anchor": "Document Delivery Service",
+"status": 200,
+"chars": 10015,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0168": [
+{
+"n": 0,
+"url": "https://doonuniversity.ac.in/library-services",
+"final": "https://doonuniversity.ac.in/library-services",
+"anchor": "Library Services",
+"status": 200,
+"chars": 16593,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://doonuniversity.ac.in/library-faqs",
+"final": "https://doonuniversity.ac.in/library-faqs",
+"anchor": "FAQ about Library",
+"status": 200,
+"chars": 16488,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0213": [
+{
+"n": 0,
+"url": "https://gjust.ac.in/Page/Index_Department_Content/Library_Services/1993",
+"final": "https://gjust.ac.in/Page/Index_Department_Content/Library-Services/1993",
+"anchor": "Library Services",
+"status": 200,
+"chars": 64668,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0526": [
+{
+"n": 0,
+"url": "https://www.rgnul.ac.in/library/library-institutional-epository",
+"final": "https://www.rgnul.ac.in/library/library-institutional-epository",
+"anchor": "Institutional Repository",
+"status": 500,
+"chars": 4510,
+"used": false,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://www.rgnul.ac.in/library/library/0/library-e-resource",
+"final": "https://www.rgnul.ac.in/library/library/0/library-e-resource",
+"anchor": "E-Resources",
+"status": 404,
+"chars": 196,
+"used": false,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 2,
+"url": "https://www.rgnul.ac.in/library/library-old-question-paper",
+"final": "https://www.rgnul.ac.in/library/library-old-question-paper",
+"anchor": "Old Question Paper",
+"status": 500,
+"chars": 4510,
+"used": false,
+"utc": "2026-12-24T15:23:21Z"
+}
+],
+"in0417": [
+{
+"n": 0,
+"url": "https://www.periyaruniversity.ac.in/Library_Home/oaj.html",
+"final": "https://www.periyaruniversity.ac.in/Library_Home/oaj.html",
+"anchor": "Open Access Journals",
+"status": 200,
+"chars": 3383,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://www.periyaruniversity.ac.in/Library_Home/oab.html",
+"final": "https://www.periyaruniversity.ac.in/Library_Home/oab.html",
+"anchor": "Open Access E-Book",
+"status": 200,
+"chars": 1831,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 2,
+"url": "https://www.periyaruniversity.ac.in/Library_Home/el.html",
+"final": "https://www.periyaruniversity.ac.in/Library_Home/el.html",
+"anchor": "E-Learning Facilities: NPTEL",
+"status": 200,
+"chars": 2193,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 3,
+"url": "https://www.periyaruniversity.ac.in/Library_Home/digital.html",
+"final": "https://www.periyaruniversity.ac.in/Library_Home/digital.html",
+"anchor": "DIGITAL LIBRARY SERVICES",
+"status": 200,
+"chars": 1606,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+}
+],
+"in0336": [
+{
+"n": 0,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=j9b%2BcDblItwuFk%2BtcbqlLVlVx1Sl6GVwd1qnRsBWbtAVKuuyhplDO0fIE%2BwoXUppRm7USQauE2k%2Bi1njjVJYOg%3D%3D",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=j9b%2BcDblItwuFk%2BtcbqlLVlVx1Sl6GVwd1qnRsBWbtAVKuuyhplDO0fIE%2BwoXUppRm7USQauE2k%2Bi1njjVJYOg%3D%3D",
+"anchor": "Statistics",
+"status": 401,
+"chars": 257,
+"used": false,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/exam_question_paper.php",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/exam_question_paper.php",
+"anchor": "Question Paper",
+"status": 200,
+"chars": 14798,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 2,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=c8yaykqxFDsGpzL2yURRDO6DsG10bIOvwoai4%2F8TUIlzz8NXMd9DJxcq3sGkFlx8T3a5vtMSed9I95gtBiB5pA%3D%3D",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=c8yaykqxFDsGpzL2yURRDO6DsG10bIOvwoai4%2F8TUIlzz8NXMd9DJxcq3sGkFlx8T3a5vtMSed9I95gtBiB5pA%3D%3D",
+"anchor": "Statistics",
+"status": 401,
+"chars": 257,
+"used": false,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 3,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=DWfy%2FeC361wvJd0lPqIb6N2gt29toKZ5NYFdzKQexODldDUehNlmgqLdsALB24iEwqJy1d8htlHH6ElzDsGjIg%3D%3D",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=DWfy%2FeC361wvJd0lPqIb6N2gt29toKZ5NYFdzKQexODldDUehNlmgqLdsALB24iEwqJy1d8htlHH6ElzDsGjIg%3D%3D",
+"anchor": "Statistics",
+"status": 401,
+"chars": 257,
+"used": false,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 4,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/external_privacy_policy.php",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/external_privacy_policy.php",
+"anchor": "Privacy Policy",
+"status": 200,
+"chars": 17851,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 5,
+"url": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=f3yq7FnRnVQ3NGvhsY4hgDtA1tJThrzxxqDvGQ%2FXQPHFGdqVK7OFrR5GimqnoA7eNtHs9P2iJO4w6bQKVlhSZA%3D%3D",
+"final": "https://www.mkbhavuni.edu.in/mkbhavuniweb/department.php?IdCode=f3yq7FnRnVQ3NGvhsY4hgDtA1tJThrzxxqDvGQ%2FXQPHFGdqVK7OFrR5GimqnoA7eNtHs9P2iJO4w6bQKVlhSZA%3D%3D",
+"anchor": "Statistics",
+"status": 401,
+"chars": 257,
+"used": false,
+"utc": "2026-12-24T15:23:22Z"
+}
+],
+"in0185": [
+{
+"n": 0,
+"url": "https://www.pdkv.ac.in/?page_id=1784",
+"final": "https://www.pdkv.ac.in/?page_id=1784",
+"anchor": "Library Services",
+"status": 200,
+"chars": 6992,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+}
+],
+"in0187": [
+{
+"n": 0,
+"url": "https://www.rmlau.ac.in/New/FeedbackGeneral.aspx",
+"final": "https://www.rmlau.ac.in/New/FeedbackGeneral.aspx",
+"anchor": "General Feedback",
+"status": 200,
+"chars": 15575,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://www.rmlau.ac.in/New/FeedbackStudent.aspx",
+"final": "https://www.rmlau.ac.in/New/FeedbackStudent.aspx",
+"anchor": "Student Feedback",
+"status": 200,
+"chars": 15768,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 2,
+"url": "https://www.rmlau.ac.in/New/FeedbackAlumni.aspx",
+"final": "https://www.rmlau.ac.in/New/FeedbackAlumni.aspx",
+"anchor": "Alumni Feedback",
+"status": 200,
+"chars": 16448,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 3,
+"url": "https://www.rmlau.ac.in/New/FeedbackFaculty.aspx",
+"final": "https://www.rmlau.ac.in/New/FeedbackFaculty.aspx",
+"anchor": "Faculty Feedback",
+"status": 200,
+"chars": 17298,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 4,
+"url": "https://www.rmlau.ac.in/New/CenterForEconomicPolicyAndDevelopmentStudies.aspx",
+"final": "https://www.rmlau.ac.in/New/CenterForEconomicPolicyAndDevelopmentStudies.aspx",
+"anchor": "Dr. Ram Manohar Lohia Center For Economic Policy And Development Studies",
+"status": 200,
+"chars": 26608,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 5,
+"url": "https://www.rmlau.ac.in/New/NationalEducationPolicy.aspx",
+"final": "https://www.rmlau.ac.in/New/NationalEducationPolicy.aspx",
+"anchor": "National Education Policy",
+"status": 200,
+"chars": 25450,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+}
+],
+"in0041": [
+{
+"n": 0,
+"url": "https://lib.pondiuni.edu.in/eoldqp.php",
+"final": "https://lib.pondiuni.edu.in/eoldqp.php",
+"anchor": "Question Papers",
+"status": 200,
+"chars": 11282,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://lib.pondiuni.edu.in/service.php",
+"final": "https://lib.pondiuni.edu.in/service.php",
+"anchor": "Services",
+"status": 404,
+"chars": 86,
+"used": false,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://lib.pondiuni.edu.in/openacess.php",
+"final": "https://lib.pondiuni.edu.in/openacess.php",
+"anchor": "Open Access",
+"status": 200,
+"chars": 33974,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 3,
+"url": "https://lib.pondiuni.edu.in/services.php",
+"final": "https://lib.pondiuni.edu.in/services.php",
+"anchor": "Services",
+"status": 200,
+"chars": 118,
+"used": false,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 4,
+"url": "https://lib.pondiuni.edu.in/sp/subjects/guide.php?subject=MATS",
+"final": "https://lib.pondiuni.edu.in/sp/subjects/guide.php?subject=MATS",
+"anchor": "Mathematics & Statistics",
+"status": 200,
+"chars": 10241,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0386": [
+{
+"n": 0,
+"url": "https://library.nalsar.ac.in/open-access-resources/",
+"final": "https://library.nalsar.ac.in/open-access-resources/",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 15264,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 1,
+"url": "https://library.nalsar.ac.in/policies/",
+"final": "https://library.nalsar.ac.in/policies/",
+"anchor": "Policies",
+"status": 200,
+"chars": 2148,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 2,
+"url": "https://library.nalsar.ac.in/academic-policies/",
+"final": "https://library.nalsar.ac.in/academic-policies/",
+"anchor": "Academic Policies",
+"status": 200,
+"chars": 3035,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 3,
+"url": "https://library.nalsar.ac.in/library-policies-redirected/",
+"final": "https://library.nalsar.ac.in/library-policies-redirected/",
+"anchor": "Library Policies",
+"status": 200,
+"chars": 4513,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 4,
+"url": "https://library.nalsar.ac.in/university-policies/",
+"final": "https://library.nalsar.ac.in/university-policies/",
+"anchor": "University Policies",
+"status": 200,
+"chars": 3301,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0020": [
+{
+"n": 0,
+"url": "https://centrallibrary.cutn.ac.in/services/",
+"final": "https://centrallibrary.cutn.ac.in/services/",
+"anchor": "Services",
+"status": 200,
+"chars": 9474,
+"used": true,
+"utc": "2026-12-24T15:23:16Z"
+},
+{
+"n": 1,
+"url": "https://centrallibrary.cutn.ac.in/services/reference-service/",
+"final": "https://centrallibrary.cutn.ac.in/services/reference-service/",
+"anchor": "Reference Service",
+"status": 200,
+"chars": 10686,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 2,
+"url": "https://centrallibrary.cutn.ac.in/services/institutional-digital-repository/",
+"final": "https://centrallibrary.cutn.ac.in/services/institutional-digital-repository/",
+"anchor": "Institutional Digital Repository",
+"status": 200,
+"chars": 10270,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 3,
+"url": "https://centrallibrary.cutn.ac.in/services/question-papers-2/",
+"final": "https://centrallibrary.cutn.ac.in/services/question-papers-2/",
+"anchor": "Question Papers",
+"status": 200,
+"chars": 10063,
+"used": true,
+"utc": "2026-12-24T15:23:20Z"
+},
+{
+"n": 4,
+"url": "https://centrallibrary.cutn.ac.in/facilities/",
+"final": "https://centrallibrary.cutn.ac.in/facilities/",
+"anchor": "Facilities",
+"status": 200,
+"chars": 9496,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 5,
+"url": "https://centrallibrary.cutn.ac.in/facilities/rfid-kiosk/",
+"final": "https://centrallibrary.cutn.ac.in/facilities/rfid-kiosk/",
+"anchor": "RFID Kiosk",
+"status": 200,
+"chars": 9855,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0290": [
+{
+"n": 0,
+"url": "http://library.kau.in/library/facilities",
+"final": "https://library.kau.in/library/facilities",
+"anchor": "Physical Facilities",
+"status": 200,
+"chars": 5854,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "http://library.kau.in/e-resources",
+"final": "https://library.kau.in/e-resources",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 15187,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 2,
+"url": "https://library.kau.in/e-resources",
+"final": "https://library.kau.in/e-resources",
+"anchor": "e-Resources",
+"status": 200,
+"chars": 15187,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0228": [
+{
+"n": 0,
+"url": "https://www.hpnlu.ac.in/30/library-open-access-resources",
+"final": "https://www.hpnlu.ac.in/30/library-open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 41320,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://www.hpnlu.ac.in/23/page.aspx?page=26",
+"final": "https://www.hpnlu.ac.in/23/page.aspx?page=26",
+"anchor": "Library Services",
+"status": 200,
+"chars": 35918,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 2,
+"url": "https://www.hpnlu.ac.in/58/page.aspx?page=26",
+"final": "https://www.hpnlu.ac.in/58/page.aspx?page=26",
+"anchor": "Library Services",
+"status": 200,
+"chars": 33065,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 3,
+"url": "https://www.hpnlu.ac.in/26/page.aspx?page=26",
+"final": "https://www.hpnlu.ac.in/26/page.aspx?page=26",
+"anchor": "Library Services",
+"status": 200,
+"chars": 33103,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 4,
+"url": "https://www.hpnlu.ac.in/74/page.aspx?page=26",
+"final": "https://www.hpnlu.ac.in/74/page.aspx?page=26",
+"anchor": "Library Services",
+"status": 200,
+"chars": 34108,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 5,
+"url": "https://www.hpnlu.ac.in/28/page.aspx?page=26",
+"final": "https://www.hpnlu.ac.in/28/page.aspx?page=26",
+"anchor": "Library Services",
+"status": 200,
+"chars": 35010,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0186": [
+{
+"n": 0,
+"url": "https://library.rpnlup.ac.in/e-resources/",
+"final": "https://library.rpnlup.ac.in/e-resources/",
+"anchor": "E-Resources",
+"status": 200,
+"chars": 1921,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0164": [
+{
+"n": 0,
+"url": "https://library.mpdnlu.ac.in/library-workshops-training/",
+"final": "https://library.mpdnlu.ac.in/library-workshops-training/",
+"anchor": "Library Workshops & Training",
+"status": 200,
+"chars": 9903,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 1,
+"url": "https://library.mpdnlu.ac.in/reading-rooms/",
+"final": "https://library.mpdnlu.ac.in/reading-rooms/",
+"anchor": "Reading Rooms",
+"status": 200,
+"chars": 9923,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 2,
+"url": "https://library.mpdnlu.ac.in/current-events/",
+"final": "https://library.mpdnlu.ac.in/current-events/",
+"anchor": "Current Events",
+"status": 200,
+"chars": 9833,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 3,
+"url": "https://library.mpdnlu.ac.in/past-events/",
+"final": "https://library.mpdnlu.ac.in/past-events/",
+"anchor": "Past Events",
+"status": 200,
+"chars": 10037,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0190": [
+{
+"n": 0,
+"url": "https://dsmru.up.nic.in/main/User/u_act.aspx",
+"final": "https://dsmru.up.nic.in/main/User/u_act.aspx",
+"anchor": "Act, Statute & Policies",
+"status": 200,
+"chars": 6611,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://dsmru.up.nic.in/main/User/course.aspx",
+"final": "https://dsmru.up.nic.in/main/User/content/ProgramDetail.pdf",
+"anchor": "Academic Programmes",
+"status": 200,
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:23Z"
+}
+],
+"in0529": [
+{
+"n": 0,
+"url": "https://library.nujs.edu/open-access-law-journals/",
+"final": "https://library.nujs.edu/open-access-law-journals/",
+"anchor": "Open Access LAW Journals",
+"status": 200,
+"chars": 11851,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://library.nujs.edu/question-papers/",
+"final": "https://library.nujs.edu/question-papers/",
+"anchor": "Question Papers",
+"status": 200,
+"chars": 20861,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+}
+],
+"in0594": [
+{
+"n": 0,
+"url": "https://www.library.iitb.ac.in/e-resources/open-access-resource/",
+"final": "https://www.library.iitb.ac.in/e-resources/open-access-resource/",
+"anchor": "Open Access Resources",
+"status": "error:RemoteProtocolError",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 1,
+"url": "https://www.library.iitb.ac.in/services/facility-for-visually-impaired-students/",
+"final": "https://www.library.iitb.ac.in/services/facility-for-visually-impaired-students/",
+"anchor": "Facility For Visually-Impaired Students",
+"status": 200,
+"chars": 12700,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 2,
+"url": "https://www.library.iitb.ac.in/services/reference/",
+"final": "https://www.library.iitb.ac.in/services/reference/",
+"anchor": "Reference Service",
+"status": 200,
+"chars": 11068,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 3,
+"url": "https://www.library.iitb.ac.in/services/users-awareness/",
+"final": "https://www.library.iitb.ac.in/services/users-awareness/",
+"anchor": "Users Awareness Programme",
+"status": 200,
+"chars": 10719,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+}
+],
+"in0315": [
+{
+"n": 0,
+"url": "http://www.kuvempu.ac.in/eng/caste_disc.php",
+"final": "http://www.kuvempu.ac.in/eng/caste_disc.php",
+"anchor": "Prevent Caste Discrimination",
+"status": 200,
+"chars": 6049,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 1,
+"url": "http://www.kuvempu.ac.in/eng/universityevents.php",
+"final": "http://www.kuvempu.ac.in/eng/universityevents.php",
+"anchor": "University Events Gallery",
+"status": 200,
+"chars": 6414,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 2,
+"url": "http://www.kuvempu.ac.in/eng/libraryeresource.php",
+"final": "http://www.kuvempu.ac.in/eng/libraryeresource.php",
+"anchor": "Library E-Resource",
+"status": 200,
+"chars": 9152,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+}
+],
+"in0050": [
+{
+"n": 0,
+"url": "https://library.tezu.ernet.in/accessibility-policy",
+"final": "https://library.tezu.ernet.in/accessibility-policy",
+"anchor": "Accessibility Policy",
+"status": 200,
+"chars": 13405,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 1,
+"url": "https://library.tezu.ernet.in/event-calendar",
+"final": "https://library.tezu.ernet.in/event-calendar",
+"anchor": "Event Calendar",
+"status": 200,
+"chars": 11396,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 2,
+"url": "https://library.tezu.ernet.in/services/circulation-service",
+"final": "https://library.tezu.ernet.in/services/circulation-service",
+"anchor": "Circulation Service",
+"status": 200,
+"chars": 15109,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 3,
+"url": "https://library.tezu.ernet.in/online-resources/open-educational-resources",
+"final": "https://library.tezu.ernet.in/online-resources/open-educational-resources",
+"anchor": "Open Educational Resources (OER)",
+"status": 200,
+"chars": 30285,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 4,
+"url": "https://library.tezu.ernet.in/online-resources/guidelines-fair-use-e-resources",
+"final": "https://library.tezu.ernet.in/online-resources/guidelines-fair-use-e-resources",
+"anchor": "Guidelines for Fair User of e-Resources",
+"status": 200,
+"chars": 15934,
+"used": true,
+"utc": "2026-12-24T15:23:25Z"
+},
+{
+"n": 5,
+"url": "https://library.tezu.ernet.in/using-library/information-literacy-programmes",
+"final": "https://library.tezu.ernet.in/using-library/information-literacy-programmes",
+"anchor": "Information Literacy Programmes",
+"status": 200,
+"chars": 13612,
+"used": true,
+"utc": "2026-12-24T15:23:26Z"
+}
+],
+"in0337": [
+{
+"n": 0,
+"url": "https://library.mrsptu.ac.in/qpyearwise/",
+"final": "https://library.mrsptu.ac.in/qpyearwise/",
+"anchor": "Question Papers",
+"status": 200,
+"chars": 6800,
+"used": true,
+"utc": "2026-12-24T15:23:17Z"
+},
+{
+"n": 1,
+"url": "https://library.mrsptu.ac.in/events-2/",
+"final": "https://library.mrsptu.ac.in/events-2/",
+"anchor": "Events",
+"status": 200,
+"chars": 6593,
+"used": true,
+"utc": "2026-12-24T15:23:19Z"
+},
+{
+"n": 2,
+"url": "https://library.mrsptu.ac.in/general-help-desk/",
+"final": "https://library.mrsptu.ac.in/login-2/?redirect_to=https%3A%2F%2Flibrary.mrsptu.ac.in%2Fgeneral-help-desk%2F",
+"anchor": "Help Desk",
+"status": 200,
+"chars": 7591,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 3,
+"url": "https://library.mrsptu.ac.in/users-guide/complaints-suggestions-faq/",
+"final": "https://library.mrsptu.ac.in/login-2/?redirect_to=https%3A%2F%2Flibrary.mrsptu.ac.in%2Fusers-guide%2Fcomplaints-suggestions-faq%2F",
+"anchor": "Suggestions/Feedback",
+"status": 200,
+"chars": 7890,
+"used": true,
+"utc": "2026-12-24T15:23:23Z"
+},
+{
+"n": 4,
+"url": "https://library.mrsptu.ac.in/rate-library-services/",
+"final": "https://library.mrsptu.ac.in/login-2/?redirect_to=https%3A%2F%2Flibrary.mrsptu.ac.in%2Frate-library-services%2F",
+"anchor": "Rate Library Services",
+"status": 200,
+"chars": 7643,
+"used": true,
+"utc": "2026-12-24T15:23:25Z"
+},
+{
+"n": 5,
+"url": "https://library.mrsptu.ac.in/events/",
+"final": "https://library.mrsptu.ac.in/events/",
+"anchor": "Find More Events",
+"status": 200,
+"chars": 7103,
+"used": true,
+"utc": "2026-12-24T15:23:26Z"
+}
+],
+"in0650": [
+{
+"n": 0,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=library-policies",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=library-policies",
+"anchor": "Library Policies",
+"status": 200,
+"chars": 26497,
+"used": true,
+"utc": "2026-12-24T15:23:15Z"
+},
+{
+"n": 1,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=open-access-resources",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=open-access-resources",
+"anchor": "Open Access Resources",
+"status": 200,
+"chars": 36571,
+"used": true,
+"utc": "2026-12-24T15:23:18Z"
+},
+{
+"n": 2,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=reference-and-information-services",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=reference-and-information-services",
+"anchor": "Reference and Information Services",
+"status": 200,
+"chars": 13353,
+"used": true,
+"utc": "2026-12-24T15:23:21Z"
+},
+{
+"n": 3,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=dds",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=dds",
+"anchor": "Document Delivery Services (DDS)",
+"status": 200,
+"chars": 13106,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 4,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=library-orientation",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=library-orientation",
+"anchor": "Library Orientation",
+"status": 200,
+"chars": 13319,
+"used": true,
+"utc": "2026-12-24T15:23:27Z"
+},
+{
+"n": 5,
+"url": "https://library.iiserbpr.ac.in/pages.pl?p=CAS-SDI",
+"final": "https://library.iiserbpr.ac.in/pages.pl?p=CAS-SDI",
+"anchor": "CAS and SDI Service",
+"status": 200,
+"chars": 12874,
+"used": true,
+"utc": "2026-12-24T15:23:30Z"
+}
+],
+"in0470": [
+{
+"n": 0,
+"url": "http://lib.unipune.ac.in:8080/xmlui/",
+"final": "http://lib.unipune.ac.in:8080/xmlui/",
+"anchor": "Thesis_Repository",
+"status": "error:ReadTimeout",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:32Z"
+}
+],
+"in0408": [
+{
+"n": 0,
+"url": "https://library.osmania.ac.in/annualreports.php",
+"final": "https://library.osmania.ac.in/annualreports.php",
+"anchor": "Annual Reports",
+"status": 200,
+"chars": 25193,
+"used": true,
+"utc": "2026-12-24T15:23:22Z"
+},
+{
+"n": 1,
+"url": "https://library.osmania.ac.in/newinitiatives.php",
+"final": "https://library.osmania.ac.in/newinitiatives.php",
+"anchor": "New Initiatives",
+"status": 200,
+"chars": 32548,
+"used": true,
+"utc": "2026-12-24T15:23:24Z"
+},
+{
+"n": 2,
+"url": "https://library.osmania.ac.in/policy-making-body.php",
+"final": "https://library.osmania.ac.in/policy-making-body.php",
+"anchor": "Policy Making Bodies",
+"status": 200,
+"chars": 31462,
+"used": true,
+"utc": "2026-12-24T15:23:26Z"
+},
+{
+"n": 3,
+"url": "https://library.osmania.ac.in/academic-programs.php",
+"final": "https://library.osmania.ac.in/academic-programs.php",
+"anchor": "Details of Academic Programmes",
+"status": 200,
+"chars": 27286,
+"used": true,
+"utc": "2026-12-24T15:23:28Z"
+},
+{
+"n": 4,
+"url": "https://library.osmania.ac.in/academic-innovations.php",
+"final": "https://library.osmania.ac.in/academic-innovations.php",
+"anchor": "Academic Innovations",
+"status": 200,
+"chars": 28594,
+"used": true,
+"utc": "2026-12-24T15:23:30Z"
+},
+{
+"n": 5,
+"url": "https://library.osmania.ac.in/fdp.php",
+"final": "https://library.osmania.ac.in/fdp.php",
+"anchor": "Faculty Development Programme",
+"status": 200,
+"chars": 25269,
+"used": true,
+"utc": "2026-12-24T15:23:32Z"
+}
+],
+"in0033": [
+{
+"n": 0,
+"url": "https://www.manipuruniv.ac.in/department/library-info-sc-department/events-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+"final": "https://www.manipuruniv.ac.in/department/library-info-sc-department/events-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+"anchor": "Events",
+"status": "error:ReadTimeout",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:30Z"
+},
+{
+"n": 1,
+"url": "https://www.manipuruniv.ac.in/department/library-info-sc-department/facilities-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1",
+"final": "https://www.manipuruniv.ac.in/department/library-info-sc-department/facilities-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1",
+"anchor": "Facilities",
+"status": "error:ReadTimeout",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:45Z"
+}
+],
+"in0438": [
+{
+"n": 0,
+"url": "https://library.uniraj.ac.in/index.php?mid=1201",
+"final": "https://library.uniraj.ac.in/index.php?mid=1201",
+"anchor": "Academic Programmes",
+"status": "error:ConnectTimeout",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:36Z"
+},
+{
+"n": 1,
+"url": "https://library.uniraj.ac.in/index.php?mid=112",
+"final": "https://library.uniraj.ac.in/index.php?mid=112",
+"anchor": "Policies",
+"status": "error:ReadTimeout",
+"chars": 0,
+"used": false,
+"utc": "2026-12-24T15:23:51Z"
+},
+{
+"n": 2,
+"url": "https://library.uniraj.ac.in/index.php?mid=2201&ccid=1",
+"final": "https://library.uniraj.ac.in/index.php?mid=2201&ccid=1",
+"anchor": "Ph.D. Programmes",
+"status": 200,
+"chars": 27774,
+"used": true,
+"utc": "2026-12-24T15:24:12Z"
+},
+{
+"n": 3,
+"url": "https://library.uniraj.ac.in/index.php?mid=2203&ccid=2",
+"final": "https://library.uniraj.ac.in/index.php?mid=2203&ccid=2",
+"anchor": "Post Postgraduate Diploma Programmes",
+"status": 200,
+"chars": 25418,
+"used": true,
+"utc": "2026-12-24T15:24:14Z"
+},
+{
+"n": 4,
+"url": "https://library.uniraj.ac.in/index.php?mid=2204&ccid=3",
+"final": "https://library.uniraj.ac.in/index.php?mid=2204&ccid=3",
+"anchor": "Postgraduate Programmes",
+"status": 200,
+"chars": 29608,
+"used": true,
+"utc": "2026-12-24T15:24:19Z"
+},
+{
+"n": 5,
+"url": "https://library.uniraj.ac.in/index.php?mid=2205&ccid=4",
+"final": "https://library.uniraj.ac.in/index.php?mid=2205&ccid=4",
+"anchor": "Postgraduate Diploma Programmes",
+"status": 200,
+"chars": 25905,
+"used": true,
+"utc": "2026-12-24T15:24:24Z"
+}
+]
+}
