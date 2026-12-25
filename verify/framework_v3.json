@@ -1,0 +1,837 @@
+{
+ "name": "LIBRA India",
+ "full": "Library Index for Benchmarking, Ranking and Assessment",
+ "version": "3.2",
+ "date": "2026-12-24",
+ "formula": "Score = 0.75 x Core (11 dimensions, weights sum to 100) + 0.25 x Peer-group module",
+ "core_share": 0.75,
+ "module_share": 0.25,
+ "bands": [
+  [
+   75,
+   "Exemplary"
+  ],
+  [
+   60,
+   "Strong"
+  ],
+  [
+   45,
+   "Developing"
+  ],
+  [
+   0,
+   "Emerging"
+  ]
+ ],
+ "core": [
+  {
+   "id": "D1",
+   "name": "Access and discovery",
+   "hi": "पहुँच एवं खोज",
+   "weight": 11,
+   "std": "ISO 11620:2023 (resources, access and infrastructure); NAAC Key Indicator 4.2",
+   "items": [
+    {
+     "id": "A1",
+     "label": "Online catalogue (OPAC)",
+     "hi": "ऑनलाइन कैटलॉग (OPAC)",
+     "rx": "opac|catalog(ue)?|searchworks|idiscover|solo\\.bodleian|koha|libcat|search (the|our) (catalogue|catalog|collections)|borrow\\.nypl|onesearch|catalogue search|katalog",
+     "std": ""
+    },
+    {
+     "id": "A2",
+     "label": "Discovery search across collections",
+     "hi": "संग्रहों में एकीकृत खोज (डिस्कवरी)",
+     "rx": "discovery|single window|summon|searchworks articles|ebscohost.*eds|primo|idiscover|search solo|articles\\+",
+     "std": ""
+    },
+    {
+     "id": "A3",
+     "label": "Remote / off-campus access",
+     "hi": "परिसर से बाहर दूरस्थ पहुँच",
+     "rx": "remote access|off[- ]campus|myloft|vpn|ezproxy|infed|access from anywhere|using resources from home|from home|remote|online access|access (anywhere|online)",
+     "std": ""
+    },
+    {
+     "id": "A4",
+     "label": "A to Z list of e-journals and databases",
+     "hi": "ई-जर्नल एवं डेटाबेस की सूची",
+     "rx": "a-z|e-?journals|databases|eresources|e-resources|online resources|digital resources",
+     "std": ""
+    },
+    {
+     "id": "A5",
+     "label": "e-Books collection page",
+     "hi": "ई-पुस्तक संग्रह",
+     "rx": "e-?books",
+     "std": ""
+    },
+    {
+     "id": "A6",
+     "label": "Opening hours published",
+     "hi": "खुलने का समय प्रकाशित",
+     "rx": "hours|timings|open 24|opening time",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "name": "User services",
+   "hi": "उपयोगकर्ता सेवाएँ",
+   "weight": 10,
+   "std": "ISO 11620:2023 (use); ISO 2789:2022 (services)",
+   "items": [
+    {
+     "id": "U1",
+     "label": "Online account / renew / hold",
+     "hi": "ऑनलाइन खाता, नवीनीकरण, आरक्षण",
+     "rx": "renew|my account|my library|book hold|reserve/hold|opac-user|loans and reservations|holds|my account|sign in to your account|renewals?",
+     "std": ""
+    },
+    {
+     "id": "U3",
+     "label": "Inter-library loan / document delivery",
+     "hi": "अंतर-पुस्तकालय ऋण / प्रलेख आपूर्ति",
+     "rx": "inter[- ]?library|\\bill\\b|document delivery|scan and deliver|request for article|get materials|interlibrary|document supply|copies service",
+     "std": ""
+    },
+    {
+     "id": "U4",
+     "label": "Ask-a-librarian / chat / reference",
+     "hi": "पुस्तकालयाध्यक्ष से पूछें / संदर्भ सेवा",
+     "rx": "ask us|ask a librarian|live chat|tawk\\.to|chat|ask nalanda|reference service|research consultation|ask a question|ask us|enquir|inquir|contact a librarian",
+     "std": ""
+    },
+    {
+     "id": "U5",
+     "label": "FAQ / help pages",
+     "hi": "सामान्य प्रश्न / सहायता पृष्ठ",
+     "rx": "faq|frequently asked|how do i|help",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "name": "Information literacy",
+   "hi": "सूचना साक्षरता",
+   "weight": 11,
+   "std": "ACRL Framework for Information Literacy (2016; revised 2026); ISO 11620:2023 user-training indicators; IFLA-UNESCO Manifesto 2022",
+   "items": [
+    {
+     "id": "L1",
+     "label": "Orientation or induction for new users",
+     "hi": "नए उपयोगकर्ताओं हेतु अभिमुखीकरण",
+     "rx": "orientation|induction|getting started",
+     "std": ""
+    },
+    {
+     "id": "L2",
+     "label": "User training, workshops or awareness sessions",
+     "hi": "उपयोगकर्ता प्रशिक्षण / कार्यशालाएँ",
+     "rx": "workshop|training|awareness|webinar|interactive session|user education",
+     "std": ""
+    },
+    {
+     "id": "IL1",
+     "label": "Online tutorials, video or step-by-step guides",
+     "hi": "ऑनलाइन ट्यूटोरियल / वीडियो मार्गदर्शिकाएँ",
+     "rx": "tutorials?|video guides?|how[- ]to videos?|e-?learning modules?|user guides?|guide to (using|search)|quick guides?|library guide",
+     "std": ""
+    },
+    {
+     "id": "IL2",
+     "label": "Subject or research guides, subject librarians",
+     "hi": "विषय / शोध मार्गदर्शिकाएँ",
+     "rx": "subject guides?|libguides|subject specialists?|subject librarians?|pathfinders?|research guides?|subject portals?|subject gateway",
+     "std": ""
+    },
+    {
+     "id": "IL3",
+     "label": "Training on e-resources and databases",
+     "hi": "ई-संसाधन एवं डेटाबेस प्रशिक्षण",
+     "rx": "(scopus|web of science|ieee|springer|elsevier|sciencedirect|jstor|emerald|wiley|proquest|ebsco|taylor|sage|database|e-?resources?|e-?journals?)\\W{1,3}(training|workshop|awareness|orientation|session|webinar|demonstration)|(training|workshop|awareness programme|session|webinar|demonstration)s? on (the )?(use of |effective use of )?(e-?resources|databases|e-?journals|scopus|web of science|ieee|springer|jstor)|user awareness programme",
+     "std": ""
+    },
+    {
+     "id": "IL4",
+     "label": "Information or digital literacy programme or course",
+     "hi": "सूचना / डिजिटल साक्षरता कार्यक्रम",
+     "rx": "information literacy|digital literacy|media literacy|research skills|library skills|literacy programme|literacy program|information skills|credit course",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "name": "Research support",
+   "hi": "शोध सहायता",
+   "weight": 11,
+   "applies": [
+    "Academic",
+    "Special"
+   ],
+   "std": "UGC (Promotion of Academic Integrity and Prevention of Plagiarism) Regulations 2018; ISO 11620:2023 research-support indicators",
+   "items": [
+    {
+     "id": "R4",
+     "label": "Plagiarism checking and research-integrity service",
+     "hi": "साहित्यिक चोरी जाँच / शोध सत्यनिष्ठा",
+     "rx": "turnitin|drillbit|plagiarism|ouriginal|ithenticate",
+     "std": ""
+    },
+    {
+     "id": "R8",
+     "label": "Reference management and writing tools",
+     "hi": "संदर्भ प्रबंधन एवं लेखन उपकरण",
+     "rx": "zotero|mendeley|endnote|refworks|reference manag|citation manag|research support tools|research tools|academic tools|overleaf|latex|grammarly|quillbot|editage|paperpal|trinka",
+     "std": ""
+    },
+    {
+     "id": "R7",
+     "label": "Publishing advice: open access, UGC-CARE, predatory journals",
+     "hi": "प्रकाशन परामर्श: मुक्त अभिगम, UGC-CARE",
+     "rx": "open access|\\bapc\\b|article (publishing|processing) charge|scholarly communication|ugc[- ]care|predatory|journal finder|where to publish|publishing support|author services|read and publish|transformative agreement",
+     "std": ""
+    },
+    {
+     "id": "R5",
+     "label": "Research data management support",
+     "hi": "शोध डेटा प्रबंधन सहायता",
+     "rx": "research data(?!bases?)|data management|\\bdmp\\b|data services|data sharing|data repositor|dataverse|\\bdatasets?\\b",
+     "std": ""
+    },
+    {
+     "id": "RS5",
+     "label": "Bibliometrics, citation analysis or research metrics",
+     "hi": "ग्रंथमिति / उद्धरण विश्लेषण",
+     "rx": "bibliometric|scientometric|citation analysis|research metrics|research impact|h-index|altmetric|scival|incites",
+     "std": ""
+    },
+    {
+     "id": "RS6",
+     "label": "Shodhganga thesis repository: link or submission guidance",
+     "hi": "शोधगंगा में शोध-प्रबंध जमा",
+     "rx": "shodhganga|shodhgangotri|thesis submission|submission of (ph\\.?\\s?d\\.?\\s)?thes[ie]s|e-?thesis submission|deposit (of )?thes[ie]s",
+     "std": ""
+    },
+    {
+     "id": "RS7",
+     "label": "Citation databases (Scopus, Web of Science and similar)",
+     "hi": "उद्धरण डेटाबेस (स्कोपस, वेब ऑफ़ साइंस)",
+     "rx": "scopus|web of science|\\bwos\\b|scifinder|journal citation reports|\\bjcr\\b|dimensions\\.ai",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "name": "Research visibility",
+   "hi": "शोध दृश्यता",
+   "weight": 10,
+   "applies": [
+    "Academic",
+    "Special"
+   ],
+   "std": "INFLIBNET Shodhganga and IRINS services; Berlin Principle 8 (outcomes over inputs); open-access policy practice",
+   "items": [
+    {
+     "id": "R1",
+     "label": "Institutional repository",
+     "hi": "संस्थागत रिपॉज़िटरी",
+     "rx": "institutional repository|dspace|eprints|vslir|shodhbhagirathi|gyan\\.iitg|research\\.iimb|dome\\.mit|repository",
+     "std": ""
+    },
+    {
+     "id": "R2",
+     "label": "Theses and dissertations collection (ETD)",
+     "hi": "शोध-प्रबंध संग्रह (ETD)",
+     "rx": "thes[ie]s|dissertation|etd",
+     "std": ""
+    },
+    {
+     "id": "R3",
+     "label": "Faculty publications, research dashboard or IRINS",
+     "hi": "संकाय प्रकाशन / IRINS",
+     "rx": "faculty publications?|institutional publications|research dashboard|irins|publications @|faculty-author|research publications|publications of (the )?faculty|h-index",
+     "std": ""
+    },
+    {
+     "id": "RV4",
+     "label": "Researcher profiles (ORCID, Vidwan, Google Scholar)",
+     "hi": "शोधकर्ता प्रोफ़ाइल (ORCID, विद्वान)",
+     "rx": "orcid|vidwan|google scholar|researcher ?id|scopus author|researchgate|researcher profiles?",
+     "std": ""
+    },
+    {
+     "id": "RV5",
+     "label": "Open-access or repository deposit policy",
+     "hi": "मुक्त अभिगम / जमा नीति",
+     "rx": "open access policy|\\boa policy|oa mandate|open access mandate|repository policy|deposit policy|open science policy|ir policy",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "name": "Outreach and promotion",
+   "hi": "प्रसार एवं प्रचार",
+   "weight": 8,
+   "std": "IFLA-UNESCO Public Library Manifesto 2022 (communication); ISO 11620:2023 (awareness indicators)",
+   "items": [
+    {
+     "id": "M1",
+     "label": "Facebook (library account)",
+     "hi": "फ़ेसबुक (पुस्तकालय खाता)",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M2",
+     "label": "X / Twitter (library account)",
+     "hi": "एक्स / ट्विटर (पुस्तकालय खाता)",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M3",
+     "label": "Instagram (library account)",
+     "hi": "इंस्टाग्राम (पुस्तकालय खाता)",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M4",
+     "label": "YouTube (library account)",
+     "hi": "यूट्यूब (पुस्तकालय खाता)",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M5",
+     "label": "LinkedIn (library account)",
+     "hi": "लिंक्डइन (पुस्तकालय खाता)",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M6",
+     "label": "Other social platform (Bluesky, TikTok and similar)",
+     "hi": "अन्य सामाजिक मंच",
+     "rx": null,
+     "std": ""
+    },
+    {
+     "id": "M7",
+     "label": "Newsletter, blog or alert service",
+     "hi": "न्यूज़लेटर, ब्लॉग या अलर्ट",
+     "rx": "newsletter|blog|subscribe|alert",
+     "std": ""
+    },
+    {
+     "id": "M8",
+     "label": "New arrivals or current awareness list",
+     "hi": "नई प्राप्तियाँ / सामयिक जागरूकता",
+     "rx": "new arrival|new books|new collection|new online resources|what.s new|latest content",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D7",
+   "name": "Digital services and innovation",
+   "hi": "डिजिटल सेवाएँ एवं नवाचार",
+   "weight": 8,
+   "std": "ISO 11620:2023 (electronic services); ISO 2789:2022 (digital collections)",
+   "items": [
+    {
+     "id": "I1",
+     "label": "Online chat or virtual enquiry assistant",
+     "hi": "ऑनलाइन चैट / आभासी सहायक",
+     "rx": "chatbot|virtual assistant|ask nalanda|tawk\\.to|library assistant|chat is (on|off)line",
+     "std": ""
+    },
+    {
+     "id": "I2",
+     "label": "Guidance on new research technologies",
+     "hi": "नई शोध प्रौद्योगिकियों पर मार्गदर्शन",
+     "rx": "\\bai\\b|artificial intelligence|generative|agentic|quillbot|ai tool",
+     "std": ""
+    },
+    {
+     "id": "I4",
+     "label": "Digital collections / digitised heritage",
+     "hi": "डिजिटल संग्रह / डिजिटीकृत धरोहर",
+     "rx": "digital collection|digital library|archives|digitised|digitized|cudl|spotlight exhibits|heritage",
+     "std": ""
+    },
+    {
+     "id": "I5",
+     "label": "Mobile app or mobile catalogue",
+     "hi": "मोबाइल ऐप / मोबाइल कैटलॉग",
+     "rx": "(?<!for )mobile apps?|android app|ios app|play\\.google\\.com/store/apps|apps\\.apple|\\bm-?opac|mobile opac|myloft|library app",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D8",
+   "name": "Events and reading culture",
+   "hi": "आयोजन एवं पठन संस्कृति",
+   "weight": 6,
+   "std": "IFLA-UNESCO Public Library Manifesto 2022 (reading habits); NAAC Key Indicator 4.2",
+   "items": [
+    {
+     "id": "L3",
+     "label": "Events calendar or programme",
+     "hi": "आयोजन कैलेंडर",
+     "rx": "events?",
+     "std": ""
+    },
+    {
+     "id": "L4",
+     "label": "Exhibitions, book clubs, cultural or reading programmes",
+     "hi": "प्रदर्शनियाँ, पुस्तक क्लब, पठन कार्यक्रम",
+     "rx": "exhibition|exhibit|book club|reading hall competition|drawing competition|hindi (fortnight|pakhwada)|author talk|virtual tour|wellbeing",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D9",
+   "name": "Accessibility and inclusion",
+   "hi": "सुगम्यता एवं समावेशन",
+   "weight": 7,
+   "std": "GIGW 3.0, Guidelines for Indian Government Websites and Apps (bilingual content; WCAG 2.1 success criteria)",
+   "items": [
+    {
+     "id": "X1",
+     "label": "Accessibility statement / assistive technology",
+     "hi": "सुगम्यता वक्तव्य / सहायक प्रौद्योगिकी",
+     "rx": "accessibilit|assistive|visually impaired|screen reader|dyslexia",
+     "std": ""
+    },
+    {
+     "id": "X2",
+     "label": "Access for external / public users",
+     "hi": "बाहरी / सार्वजनिक उपयोगकर्ताओं हेतु पहुँच",
+     "rx": "external (user|membership)|join the libraries|open to all|membership|reader card|for all|visitors|plan your visit|free (to|for)|open to the public|everyone",
+     "std": ""
+    },
+    {
+     "id": "X3",
+     "label": "Hindi, regional-language or multilingual content",
+     "hi": "हिंदी / क्षेत्रीय भाषा सामग्री",
+     "rx": "hindi|translate|[\\u0900-\\u097f]{4,}|languages",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "name": "Transparency and quality assurance",
+   "hi": "पारदर्शिता एवं गुणवत्ता आश्वासन",
+   "weight": 10,
+   "std": "ISO 16439:2014 (impact assessment); ISO 2789:2022 (statistics); NAAC Key Indicator 4.2; Citizen’s Charter practice in Indian public bodies",
+   "items": [
+    {
+     "id": "G1",
+     "label": "Mission / about / history",
+     "hi": "उद्देश्य / परिचय / इतिहास",
+     "rx": "mission|about us|about the|history|about vsl",
+     "std": ""
+    },
+    {
+     "id": "G2",
+     "label": "Rules, policies or guidelines",
+     "hi": "नियम, नीतियाँ, दिशानिर्देश",
+     "rx": "rules|polic(y|ies)|guidelines|regulations|copyright",
+     "std": ""
+    },
+    {
+     "id": "G3",
+     "label": "Collection or service statistics published",
+     "hi": "संग्रह / सेवा आँकड़े प्रकाशित",
+     "rx": "\\d[\\d,]{3,}\\+?\\s*(\\*\\*)?\\s*(e-?books|books|e-?journals|members|users|items|document)|in numbers|at a glance|million",
+     "std": ""
+    },
+    {
+     "id": "U6",
+     "label": "Feedback channel or user survey offered",
+     "hi": "प्रतिक्रिया माध्यम / उपयोगकर्ता सर्वेक्षण",
+     "rx": "feedback|survey|tell us|testimonial",
+     "std": ""
+    },
+    {
+     "id": "Q1",
+     "label": "Annual report or library committee",
+     "hi": "वार्षिक प्रतिवेदन / पुस्तकालय समिति",
+     "rx": "library (advisory )?committee|library annual report|annual report of (the )?(central )?library|library advisory (board|council)|advisory committee of (the )?library|library statistics",
+     "std": ""
+    },
+    {
+     "id": "Q2",
+     "label": "Citizen's Charter or published service standards",
+     "hi": "नागरिक घोषणापत्र / सेवा मानक",
+     "rx": "citizen'?s?\\W? charter|service charter|service standards|service level|users?'? charter|readers?'? charter",
+     "std": ""
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "name": "Library staff and expertise",
+   "hi": "पुस्तकालय कर्मी एवं विशेषज्ञता",
+   "weight": 8,
+   "std": "ISO 2789:2022 (library staff counted as a human-resources statistic); ISO 11620:2023 (indicators on staff potential and development); UGC Regulations 2018 (qualifications for Librarian, Deputy Librarian and Assistant Librarian); NAAC Key Indicator 4.2",
+   "items": [
+    {
+     "id": "S1",
+     "label": "Librarian named with designation",
+     "hi": "पुस्तकालयाध्यक्ष का नाम एवं पदनाम",
+     "rx": "(?:dr\\.?|prof\\.?|mr\\.?|ms\\.?|mrs\\.?|shri|smt\\.?|sri)\\s+[a-z][a-z .]{2,40}?[\\s,|\\-–()]{1,6}(?:university |chief |deputy |assistant |senior |institute |central |officiating |i/c |in-charge )*librarian\\b|(?:university |chief |deputy |assistant |senior |central |officiating )*librarian\\s*(?:\\(i/c\\)|in-charge)?\\s*[:\\-–,|]?\\s*(?:dr\\.?|prof\\.?|mr\\.?|ms\\.?|mrs\\.?|shri|smt\\.?|sri)\\s+[a-z]",
+     "std": ""
+    },
+    {
+     "id": "S2",
+     "label": "Library staff list or directory",
+     "hi": "पुस्तकालय कर्मियों की सूची",
+     "rx": "library staff|staff of the (central )?library|library team|our team|meet the team|staff directory|who'?s who|library officials|library personnel|professional staff|staff members|library faculty",
+     "std": ""
+    },
+    {
+     "id": "S3",
+     "label": "Professional qualifications of staff stated",
+     "hi": "कर्मियों की व्यावसायिक योग्यता",
+     "rx": "\\bm\\.?\\s?lib\\.?\\s?(?:i\\.?\\s?)?sc\\b|\\bmlisc\\b|\\bmlis\\b|\\bb\\.?\\s?lib\\.?\\s?(?:i\\.?\\s?)?sc\\b|\\bblisc\\b|ph\\.?\\s?d\\.?\\s*\\(?(?:in )?(?:library|lis\\b)|ugc[- ]?net|ugc[- ]?set|m\\.?\\s?phil\\.?\\s*\\(?(?:in )?(?:library|lis\\b)",
+     "std": ""
+    },
+    {
+     "id": "S4",
+     "label": "Direct contact for library staff",
+     "hi": "पुस्तकालय कर्मियों से सीधा संपर्क",
+     "rx": "librarian@|library@|lib@|libr[a-z]*\\.[a-z]+@|ask (?:a|the|our) librarian|contact (?:the )?librarian|librarian[^.]{0,40}(?:e-?mail|phone|tel|ext)",
+     "std": ""
+    },
+    {
+     "id": "S5",
+     "label": "Staff training or professional development",
+     "hi": "कर्मियों का प्रशिक्षण एवं व्यावसायिक विकास",
+     "rx": "staff (?:training|development)|professional development|capacity building[^.]{0,30}(?:staff|librar)|training (?:programme|program|course)s? for (?:library )?(?:staff|professionals)|refresher (?:course|programme)|library professionals? (?:training|workshop|development)|continuing professional development|\\bcpd\\b",
+     "std": ""
+    },
+    {
+     "id": "S6",
+     "label": "Staff strength or posts stated",
+     "hi": "कर्मियों की संख्या या स्वीकृत पद",
+     "rx": "\\b\\d{1,3}\\s+(?:professional|semi-professional|non-professional|library|supporting|technical|qualified)\\s+staff|staff strength|sanctioned (?:posts|strength)|no\\.? of (?:library )?staff|number of (?:library )?staff|total staff|library manpower|manpower\\s*:",
+     "std": ""
+    }
+   ]
+  }
+ ],
+ "modules": {
+  "Academic": [
+   {
+    "id": "U2",
+    "label": "Purchase or book suggestion",
+    "hi": "पुस्तक क्रय सुझाव",
+    "rx": "suggest(ion)?s? (form|a|for)|book suggestion|purchase suggestion|recommend a (book|purchase)|request for procurement",
+    "std": ""
+   },
+   {
+    "id": "U7",
+    "label": "Space / room booking",
+    "hi": "स्थान / कक्ष बुकिंग",
+    "rx": "room(s)? booking|book(ing)? (a )?(group )?study room|discussion room|facilities booking|book and use the audio|group study rooms|places to study|study space",
+    "std": ""
+   },
+   {
+    "id": "A7",
+    "label": "Extended or 24x7 access",
+    "hi": "विस्तारित / 24x7 पहुँच",
+    "rx": "24\\s?x\\s?7|24/7|24 hours|round-the-clock|after hours|24\\*7|open 24",
+    "std": ""
+   },
+   {
+    "id": "I3",
+    "label": "Self-service technology (RFID / kiosk / book drop)",
+    "hi": "स्व-सेवा प्रौद्योगिकी (RFID / कियोस्क)",
+    "rx": "rfid|kiosk|self[- ]check|book drop",
+    "std": ""
+   },
+   {
+    "id": "AC1",
+    "label": "INFLIBNET or e-ShodhSindhu resources",
+    "hi": "इनफ्लिबनेट / ई-शोधसिंधु संसाधन",
+    "rx": "e-?s[h]?odh ?sindhu|ess\\.inflibnet|ugc-infonet|inflibnet (facilities|services|resources|consortium|centre)",
+    "std": ""
+   },
+   {
+    "id": "AC2",
+    "label": "One Nation One Subscription (ONOS) or N-LIST",
+    "hi": "एक राष्ट्र एक सदस्यता (ONOS) / एन-लिस्ट",
+    "rx": "one nation one subscription|\\bonos\\b|n-?list",
+    "std": ""
+   },
+   {
+    "id": "AC3",
+    "label": "Previous question-paper archive",
+    "hi": "पिछले प्रश्न-पत्र संग्रह",
+    "rx": "question papers?|previous years?'? papers|old papers|exam papers",
+    "std": ""
+   },
+   {
+    "id": "AC4",
+    "label": "National Digital Library of India (NDLI) link or club",
+    "hi": "राष्ट्रीय डिजिटल पुस्तकालय (NDLI)",
+    "rx": "\\bndli\\b|national digital library of india|ndl india|ndl\\.iitkgp|ndl\\.gov",
+    "std": ""
+   }
+  ],
+  "Public": [
+   {
+    "id": "P1",
+    "label": "Free library card / membership",
+    "hi": "नि:शुल्क सदस्यता कार्ड",
+    "rx": "library card|get a card|membership|join the library|become a member|sign up",
+    "std": ""
+   },
+   {
+    "id": "P2",
+    "label": "Children's services / storytime",
+    "hi": "बाल सेवाएँ",
+    "rx": "storytime|story time|children|kids|early read|toddler|baby",
+    "std": ""
+   },
+   {
+    "id": "P3",
+    "label": "Teen / young-adult services",
+    "hi": "किशोर सेवाएँ",
+    "rx": "\\bteens?\\b|young adult|youth",
+    "std": ""
+   },
+   {
+    "id": "P4",
+    "label": "Branch / location finder",
+    "hi": "शाखा / स्थान खोजक",
+    "rx": "locations|branches|find a (library|branch)|our libraries|library near|neighbou?rhood librar",
+    "std": ""
+   },
+   {
+    "id": "P5",
+    "label": "e-Lending platforms (eBooks, audiobooks, streaming)",
+    "hi": "ई-ऋण मंच",
+    "rx": "libby|overdrive|hoopla|borrowbox|pressreader|kanopy|cloudlibrary|audiobooks|naxos",
+    "std": ""
+   },
+   {
+    "id": "P6",
+    "label": "Digital inclusion (tech help, Wi-Fi, devices)",
+    "hi": "डिजिटल समावेशन",
+    "rx": "tech help|computer (classes|help|access)|wi-?fi|digital (skills|literacy|inclusion)|laptop|hotspot|internet access|public computers",
+    "std": ""
+   },
+   {
+    "id": "P7",
+    "label": "Lifelong learning / ESOL / literacy classes",
+    "hi": "आजीवन शिक्षण / साक्षरता कक्षाएँ",
+    "rx": "esol|english (classes|conversation)|adult literacy|adult learning|learnx|lifelong|classes \\(not esol\\)|courses",
+    "std": ""
+   },
+   {
+    "id": "P8",
+    "label": "Jobs, business, citizen or health information",
+    "hi": "रोज़गार, नागरिक या स्वास्थ्य सूचना",
+    "rx": "\\bjobs?\\b|career|small business|citizenship|immigra|tax help|health information|financial literacy",
+    "std": ""
+   },
+   {
+    "id": "P9",
+    "label": "Cultural programmes / exhibitions / author talks",
+    "hi": "सांस्कृतिक कार्यक्रम",
+    "rx": "exhibitions?|author talk|concerts?|film series|festival|cultural|performances?|book club|reading club",
+    "std": ""
+   },
+   {
+    "id": "P10",
+    "label": "Makerspace / creative technology",
+    "hi": "मेकरस्पेस",
+    "rx": "makerspace|maker space|3d print|recording studio|digital innovation hub|sewing|makeit|urban workshop",
+    "std": ""
+   },
+   {
+    "id": "P11",
+    "label": "Room / venue booking",
+    "hi": "कक्ष बुकिंग",
+    "rx": "book (a )?(room|venue|space)|room booking|meeting rooms?|venue hire|spaces for hire|reserve a space",
+    "std": ""
+   },
+   {
+    "id": "P12",
+    "label": "Outreach to underserved groups (home, mobile, prison)",
+    "hi": "वंचित समूहों तक पहुँच",
+    "rx": "home (library )?service|homebound|bookmobile|mobile library|department of correction|prison|molly|library at home|deliver(y|ed) to your home",
+    "std": ""
+   },
+   {
+    "id": "P13",
+    "label": "Reading promotion (lists, campaigns, top reads)",
+    "hi": "पठन प्रोत्साहन",
+    "rx": "best books|top checkouts|most popular|reading (movement|challenge|list)|recommended reads|staff picks|book lists?|read\\.gov",
+    "std": ""
+   }
+  ],
+  "National": [
+   {
+    "id": "N1",
+    "label": "Legal deposit",
+    "hi": "विधिक निक्षेप",
+    "rx": "legal deposit|delivery of books|deposit (of )?(your )?publications|pflichtexemplar|abliefer|deposit your",
+    "std": ""
+   },
+   {
+    "id": "N2",
+    "label": "National bibliography / ISBN / ISSN / CIP",
+    "hi": "राष्ट्रीय ग्रंथसूची / ISBN",
+    "rx": "national bibliograph|\\bisbn\\b|\\bissn\\b|cataloguing[- ]in[- ]publication|bibliografie|bibliography",
+    "std": ""
+   },
+   {
+    "id": "N3",
+    "label": "Digitised national heritage / digital library",
+    "hi": "डिजिटीकृत राष्ट्रीय धरोहर",
+    "rx": "digiti[sz]ed|digital collections?|digital library|trove|national library online|manuscripts|rare books",
+    "std": ""
+   },
+   {
+    "id": "N4",
+    "label": "Web archiving",
+    "hi": "वेब संग्रहण",
+    "rx": "web ?archiv|archived web|websites collection|pandora|webarchiv",
+    "std": ""
+   },
+   {
+    "id": "N5",
+    "label": "Reading rooms / reader registration",
+    "hi": "वाचनालय / पाठक पंजीकरण",
+    "rx": "reading rooms?|reader (pass|card|registration|ticket)|register (as a|to) read|become a reader|library card|membership",
+    "std": ""
+   },
+   {
+    "id": "N6",
+    "label": "Research and reference services for scholars",
+    "hi": "शोधार्थियों हेतु संदर्भ सेवा",
+    "rx": "for researchers|research (services|guides|help)|ask a librarian|ask us|reference (service|enquir)|fellowships?",
+    "std": ""
+   },
+   {
+    "id": "N7",
+    "label": "Exhibitions, events and heritage programmes",
+    "hi": "प्रदर्शनियाँ एवं धरोहर कार्यक्रम",
+    "rx": "exhibitions?|guided tours?|talks|events",
+    "std": ""
+   },
+   {
+    "id": "N8",
+    "label": "Preservation / conservation",
+    "hi": "संरक्षण",
+    "rx": "preservation|conservation|restoration|bestandserhaltung",
+    "std": ""
+   },
+   {
+    "id": "N9",
+    "label": "Leadership of the library sector (standards, cataloguing, union catalogue)",
+    "hi": "पुस्तकालय क्षेत्र का नेतृत्व",
+    "rx": "standards|authority (file|data)|\\bgnd\\b|union catalogue|for librarians|for libraries|library sector|professional",
+    "std": ""
+   },
+   {
+    "id": "N10",
+    "label": "Copyright, reproduction and rights services",
+    "hi": "कॉपीराइट एवं प्रतिलिपि सेवा",
+    "rx": "copyright|reproductions?|image (requests|licensing)|rights and permissions|permissions|licensing",
+    "std": ""
+   },
+   {
+    "id": "N11",
+    "label": "Open data, APIs and metadata services",
+    "hi": "खुला डेटा / मेटाडेटा सेवा",
+    "rx": "\\bapis?\\b|open data|linked data|metadata|data services|datasets",
+    "std": ""
+   }
+  ],
+  "Special": [
+   {
+    "id": "S1",
+    "label": "Specialised subject databases / portal",
+    "hi": "विशिष्ट विषय डेटाबेस",
+    "rx": "pubmed|agricola|medline|inspire|databases|data ?bank|subject portal|clinicaltrials",
+    "std": ""
+   },
+   {
+    "id": "S2",
+    "label": "Mediated / expert literature search",
+    "hi": "मध्यस्थ साहित्य खोज",
+    "rx": "literature search|expert search|search request|mediated search|research assistance|ask a question|ask a librarian",
+    "std": ""
+   },
+   {
+    "id": "S3",
+    "label": "Current awareness / alerts / SDI",
+    "hi": "सामयिक जागरूकता / SDI",
+    "rx": "current awareness|alerts?|newsletters?|\\bsdi\\b|selective dissemination|announcements",
+    "std": ""
+   },
+   {
+    "id": "S4",
+    "label": "Document delivery / article request",
+    "hi": "प्रलेख आपूर्ति",
+    "rx": "document delivery|interlibrary|inter-library|article request|request (an? )?(article|item|copy)|journals",
+    "std": ""
+   },
+   {
+    "id": "S5",
+    "label": "Evidence synthesis / systematic review support",
+    "hi": "साक्ष्य संश्लेषण सहायता",
+    "rx": "systematic review|evidence synthesis|meta-analysis|scoping review",
+    "std": ""
+   },
+   {
+    "id": "S6",
+    "label": "Domain skills training (data, tools, methods)",
+    "hi": "विषय कौशल प्रशिक्षण",
+    "rx": "training|workshops?|python|data science|webinars?|courses?",
+    "std": ""
+   },
+   {
+    "id": "S7",
+    "label": "Grey literature / reports / repository",
+    "hi": "ग्रे साहित्य / रिपोर्ट",
+    "rx": "grey literature|gray literature|technical reports|repository|preprints|working papers|cds\\.cern|reports",
+    "std": ""
+   },
+   {
+    "id": "S9",
+    "label": "Defined clientele / eligibility statement",
+    "hi": "निर्धारित उपयोगकर्ता वर्ग",
+    "rx": "who can use|eligib|nih staff|for nih|registered users|access policy|cern users|for members|join the library",
+    "std": ""
+   },
+   {
+    "id": "S11",
+    "label": "Specialised collections / archives",
+    "hi": "विशिष्ट संग्रह / अभिलेखागार",
+    "rx": "special collections?|archives|rare books|historical collections|manuscripts",
+    "std": ""
+   }
+  ]
+ },
+ "changes_from_3_1": [
+  "New core dimension D11 Library staff and expertise (six items, S1 to S6), weight 8.",
+  "Item G4 (staff directory or named contacts) removed from D10; its content is now measured more precisely by S2 and S4.",
+  "Weights rebalanced to keep the total at 100: D1 12 to 11, D3 12 to 11, D4 12 to 11, D6 10 to 8, D9 8 to 7, D10 12 to 10."
+ ]
+}

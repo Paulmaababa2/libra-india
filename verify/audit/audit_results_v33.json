@@ -1,0 +1,246 @@
+{
+ "checks": {
+  "F1 core weights sum to 100": {
+   "pass": true,
+   "detail": 100
+  },
+  "F2 core item ids unique": {
+   "pass": true,
+   "detail": 57
+  },
+  "F3 core items = 57, dimensions = 11": {
+   "pass": true,
+   "detail": "57 items, 11 dimensions"
+  },
+  "F4 every item has a text pattern (social accounts M1 to M6: account-link rule) and a standard basis": {
+   "pass": true,
+   "detail": ""
+  },
+  "F5 G4 removed (no double count with S4)": {
+   "pass": true,
+   "detail": ""
+  },
+  "F6 every pattern compiles": {
+   "pass": true,
+   "detail": ""
+  },
+  "S1 every score recomputed from marks (core, module, total, 11 dimensions)": {
+   "pass": true,
+   "detail": "409 libraries; max difference 0.050; mismatches []"
+  },
+  "S2 band matches thresholds for every library": {
+   "pass": true,
+   "detail": ""
+  },
+  "S3 band counts": {
+   "pass": true,
+   "detail": {
+    "Strong": 15,
+    "Developing": 59,
+    "Emerging": 335
+   }
+  },
+  "S4 no score outside 0 to 100": {
+   "pass": true,
+   "detail": ""
+  },
+  "P1 every place is a correct competition rank within its peer group": {
+   "pass": true,
+   "detail": []
+  },
+  "P2 no cross-group (all-India) rank is published": {
+   "pass": true,
+   "detail": ""
+  },
+  "P3 tied scores share a place": {
+   "pass": true,
+   "detail": "56 tied score values"
+  },
+  "G1 peer-group listed, scored, mean, median and maximum": {
+   "pass": true,
+   "detail": []
+  },
+  "G2 summary order matches peer-group order used by the interface": {
+   "pass": true,
+   "detail": ""
+  },
+  "G3 group mean and median stored with the same half-up rounding the portal displays": {
+   "pass": true,
+   "detail": "all 7 groups exact"
+  },
+  "R1 register ids unique; 758 institutions": {
+   "pass": true,
+   "detail": 758
+  },
+  "R2 57 Central and 523 State universities": {
+   "pass": true,
+   "detail": ""
+  },
+  "R3 scored register entries = scored libraries": {
+   "pass": true,
+   "detail": "409 vs 409"
+  },
+  "R4 coverage table equals register status counts": {
+   "pass": true,
+   "detail": ""
+  },
+  "R5 no private or deemed institution (IISc the only deemed)": {
+   "pass": true,
+   "detail": {
+    "Central Government": 218,
+    "State Government": 528,
+    "Central Government (Ministry of Culture)": 10,
+    "Central Government (Ministry of Education, ICSSR)": 1,
+    "Central Government (Ministry of Education)": 1
+   }
+  },
+  "R6 every institution has a map position": {
+   "pass": true,
+   "detail": ""
+  },
+  "R7 unscored institutions carry no score": {
+   "pass": true,
+   "detail": ""
+  },
+  "R8 re-check totals add up": {
+   "pass": true,
+   "detail": {
+    "checked": 179,
+    "found": 31,
+    "homepage_only": 21,
+    "still_unreachable": 127,
+    "first": "2026-12-23 20:12 to 21:40 UTC",
+    "second": "2026-12-23 23:18 to 23:58 UTC",
+    "website_updated": 26
+   }
+  },
+  "R9 unreachable count matches register": {
+   "pass": true,
+   "detail": ""
+  },
+  "I1 web presence": {
+   "pass": true,
+   "detail": ""
+  },
+  "I2 central vs state means and n": {
+   "pass": true,
+   "detail": "35.49 (n 152) vs 27.47 (n 253)"
+  },
+  "I3 bootstrap CI reproduced with a different seed (within 0.5)": {
+   "pass": true,
+   "detail": "5.2 to 10.9 vs [5.2, 10.8]"
+  },
+  "I4 research and literacy zero counts": {
+   "pass": true,
+   "detail": ""
+  },
+  "I5 least and most visible services (prevalence)": {
+   "pass": true,
+   "detail": []
+  },
+  "I6 staff counts S1 to S6 and none of six": {
+   "pass": true,
+   "detail": ""
+  },
+  "I7 staff vs rest of score is positive and moderate": {
+   "pass": true,
+   "detail": "independent rho (D11 vs core without D11) 0.478; published 0.486"
+  },
+  "I8 holdings vs score": {
+   "pass": true,
+   "detail": "rho 0.167, n 136"
+  },
+  "I9 social media and outreach counts": {
+   "pass": true,
+   "detail": ""
+  },
+  "I10 policy signals": {
+   "pass": true,
+   "detail": ""
+  },
+  "I11 NIRF correlations": {
+   "pass": true,
+   "detail": []
+  },
+  "D1 every download matches its SHA-256 checksum": {
+   "pass": true,
+   "detail": "23 files; bad []"
+  },
+  "D2 libraries_scores.csv: 409 rows, scores equal JSON": {
+   "pass": true,
+   "detail": "409 rows, column Score (TSC)"
+  },
+  "D3 register.csv: 758 rows": {
+   "pass": true,
+   "detail": 758
+  },
+  "D4 recheck_register.csv: 179 rows": {
+   "pass": true,
+   "detail": 179
+  },
+  "D5 findings.csv covers findings 1 to 10": {
+   "pass": true,
+   "detail": [
+    "1",
+    "10",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ]
+  },
+  "D6 JSON download identical to portal data": {
+   "pass": true,
+   "detail": ""
+  },
+  "U1 feedback_meta present and every scored library has a feedback record": {
+   "pass": true,
+   "detail": 409
+  },
+  "U2 feedback counts equal the per-library records": {
+   "pass": true,
+   "detail": {
+    "channel": 170,
+    "testimonials": 13,
+    "suggestion": 12,
+    "survey_results": 0,
+    "external": 0,
+    "any_signal": 176
+   }
+  },
+  "U3 no rejected feedback item is shown as accepted": {
+   "pass": true,
+   "detail": []
+  },
+  "U4 no external rating without a named source": {
+   "pass": true,
+   "detail": []
+  },
+  "U5 feedback group totals add up": {
+   "pass": true,
+   "detail": {
+    "Technology institutes": 65,
+    "Management institutes": 17,
+    "Medical institutes": 11,
+    "Specialised institutes": 14,
+    "Central universities": 45,
+    "State universities": 253,
+    "Library bodies": 4
+   }
+  },
+  "U6 scores, places, weights and records unchanged from the baseline release": {
+   "pass": true,
+   "detail": {
+    "changed_libraries": [],
+    "changed_sections": []
+   }
+  }
+ },
+ "failed": [],
+ "n_checks": 48,
+ "n_failed": 0
+}

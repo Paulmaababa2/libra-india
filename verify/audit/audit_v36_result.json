@@ -1,0 +1,80 @@
+[
+ {
+  "id": "W1",
+  "desc": "EOI in 0-100 and equals the sum of its components for every library",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W2",
+  "desc": "LIBRA score, place and band unchanged from release 3.5 for all 423",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W3",
+  "desc": "Every YouTube figure shown matches the captured channel record",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W4",
+  "desc": "Every X follower count shown matches the captured profile",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W5",
+  "desc": "No figure is shown for Facebook, Instagram or LinkedIn (login required)",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W6",
+  "desc": "E1, E2 and the 12-month activity flags recomputed independently",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W7",
+  "desc": "EOI peer-group places follow competition ranking",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W8",
+  "desc": "Feedback layer covers all 423 libraries in every peer group",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "W9",
+  "desc": "Every accepted testimonial or suggestion excerpt carries its page address",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W10",
+  "desc": "No rejected testimonial is shown",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "id": "W11",
+  "desc": "NIRF context counts and means recomputed",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "id": "W12",
+  "desc": "Engagement index CSV has one row per library",
+  "ok": true,
+  "detail": "426"
+ },
+ {
+  "id": "W13",
+  "desc": "Personal librarian account not counted as a library account",
+  "ok": true,
+  "detail": ""
+ }
+]

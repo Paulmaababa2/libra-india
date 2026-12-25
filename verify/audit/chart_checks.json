@@ -1,0 +1,162 @@
+{
+ "library_pages": {
+  "checked": 47,
+  "passed": 47
+ },
+ "dashboards": [
+  {
+   "group": "Technology institutes",
+   "stats": [
+    "87",
+    "65",
+    "36.0",
+    "35.5",
+    "64.1"
+   ],
+   "expected": [
+    "87",
+    "65",
+    "36.0",
+    "35.5",
+    "64.1"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "Management institutes",
+   "stats": [
+    "22",
+    "17",
+    "40.7",
+    "35.4",
+    "71.0"
+   ],
+   "expected": [
+    "22",
+    "17",
+    "40.7",
+    "35.4",
+    "71.0"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "Medical institutes",
+   "stats": [
+    "23",
+    "11",
+    "27.8",
+    "28.4",
+    "38.9"
+   ],
+   "expected": [
+    "23",
+    "11",
+    "27.8",
+    "28.4",
+    "38.9"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "Specialised institutes",
+   "stats": [
+    "30",
+    "14",
+    "31.0",
+    "32.6",
+    "61.3"
+   ],
+   "expected": [
+    "30",
+    "14",
+    "31.0",
+    "32.6",
+    "61.3"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "Central universities",
+   "stats": [
+    "57",
+    "45",
+    "36.2",
+    "37.4",
+    "69.9"
+   ],
+   "expected": [
+    "57",
+    "45",
+    "36.2",
+    "37.4",
+    "69.9"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "State universities",
+   "stats": [
+    "523",
+    "253",
+    "27.5",
+    "26.6",
+    "71.8"
+   ],
+   "expected": [
+    "523",
+    "253",
+    "27.5",
+    "26.6",
+    "71.8"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  },
+  {
+   "group": "Library bodies",
+   "stats": [
+    "16",
+    "4",
+    "41.9",
+    "43.8",
+    "55.2"
+   ],
+   "expected": [
+    "16",
+    "4",
+    "41.9",
+    "43.8",
+    "55.2"
+   ],
+   "order_ok": true,
+   "ranks_ok": true
+  }
+ ],
+ "dimension_place_ok": true,
+ "sort_ok": true,
+ "explore_iit_rows": 20,
+ "register_h1": "Every institution on the register",
+ "howread_cards": 4,
+ "findings_numbers_present": {
+  "35.5": true,
+  "27.5": true,
+  "8.0": true,
+  "5.2": true,
+  "10.8": true
+ },
+ "findings_gap_rows": 11,
+ "least_visible_rows": 10,
+ "feedback_text_ok": true,
+ "feedback_chart_bars": 21,
+ "map_dots": 758,
+ "hindi_h1": "\u092a\u0941\u0938\u094d\u0924\u0915\u093e\u0932\u092f \u0916\u094b\u091c\u0947\u0902",
+ "hindi_lang_attr": "hi",
+ "page_errors": [],
+ "fails": []
+}

@@ -1,0 +1,43 @@
+{
+ "sample": "spot_sample4.json",
+ "date": "2026-12-24",
+ "n": 40,
+ "correct": 32,
+ "weak": 4,
+ "wrong": 4,
+ "wrong_items": [
+  [
+   "in0292",
+   "repo"
+  ],
+  [
+   "in0386",
+   "digitise"
+  ],
+  [
+   "in0179",
+   "repo"
+  ],
+  [
+   "in0726",
+   "maker"
+  ]
+ ],
+ "note": "Judged by reading the excerpt with the matched term highlighted. Weak = the mention is real but shows a link or a passing reference, not a described service.",
+ "earlier_rounds": [
+  {
+   "round": 1,
+   "n": 40,
+   "correct": 25,
+   "weak": 6,
+   "wrong": 9
+  },
+  {
+   "round": 3,
+   "n": 40,
+   "correct": 29,
+   "weak": 4,
+   "wrong": 7
+  }
+ ]
+}

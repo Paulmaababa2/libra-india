@@ -1,0 +1,192 @@
+{
+ "xss_triggered": [],
+ "dialogs": [],
+ "console_errors": [],
+ "page_errors": [],
+ "route_results": {
+  "#/": {
+   "heading": "Good libraries. Visible evidence.",
+   "inputs": 1,
+   "xss": false
+  },
+  "#/explore": {
+   "heading": "Find a library",
+   "inputs": 1,
+   "xss": false
+  },
+  "#/ranking": {
+   "heading": "Use LIBRA before an evaluation",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/map": {
+   "heading": "Where the libraries are",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/dashboard": {
+   "heading": "Peer-group rankings",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/compare": {
+   "heading": "Compare libraries side by side",
+   "inputs": 2,
+   "xss": false
+  },
+  "#/check": {
+   "heading": "Check your library against the standard",
+   "inputs": 2,
+   "xss": false
+  },
+  "#/improve": {
+   "heading": "How to improve library services and visibility",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/guide": {
+   "heading": "What a quality library shows",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/downloads": {
+   "heading": "Take the data into your own decisions",
+   "inputs": 2,
+   "xss": false
+  },
+  "#/method": {
+   "heading": "How LIBRA India is built and tested",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/register": {
+   "heading": "Every institution on the register",
+   "inputs": 1,
+   "xss": false
+  },
+  "#/desk": {
+   "heading": "Report a library problem and follow it to the end",
+   "inputs": 4,
+   "xss": false
+  },
+  "#/survey": {
+   "heading": "Service quality survey",
+   "inputs": 1,
+   "xss": false
+  },
+  "#/reply": {
+   "heading": "Submit evidence or a reply",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/practice": {
+   "heading": "Good practice from the leading libraries",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/global": {
+   "heading": "Global benchmark",
+   "inputs": 0,
+   "xss": false
+  },
+  "#/data": {
+   "heading": "Take the data into your own decisions",
+   "inputs": 2,
+   "xss": false
+  }
+ },
+ "bad_routes": {
+  "#/library/<img src=x onerror=\"window.__x=1\">": {
+   "text": "Record not found Back to the explorer",
+   "xss": false
+  },
+  "#/library/in9999": {
+   "text": "Record not found Back to the explorer",
+   "xss": false
+  },
+  "#/item/\"><svg onload=\"window.__x=1\">": {
+   "text": "LIBRA  Check not found  Back to the criteria",
+   "xss": false
+  },
+  "#/nonexistent": {
+   "text": "India Library Rankings 2026  1 2 3 4 5 \u275a\u275a  SERVICE QUALITY RANKING OF GOVERNMENT LIBRARIES IN INDIA  Good libraries. Visible evidence.  One ",
+   "xss": false
+  },
+  "#/explore?q=<img src=x onerror=\"window.__x=1\">": {
+   "text": "LIBRARY EXPLORER  Find a library  Look up any of the 745 central and state government institutions, whether or not its library could be scor",
+   "xss": false
+  },
+  "#//": {
+   "text": "India Library Rankings 2026  1 2 3 4 5 \u275a\u275a  SERVICE QUALITY RANKING OF GOVERNMENT LIBRARIES IN INDIA  Good libraries. Visible evidence.  One ",
+   "xss": false
+  },
+  "#/library/": {
+   "text": "Record not found Back to the explorer",
+   "xss": false
+  }
+ },
+ "inputs_tested": 16,
+ "overflow": {
+  "360": {
+   "#/": 0,
+   "#/ranking": 0,
+   "#/explore": 0,
+   "#/library/in0585": 0,
+   "#/map": 0,
+   "#/dashboard": 0,
+   "#/downloads": 0,
+   "#/data": 0,
+   "#/desk": 0
+  },
+  "375": {
+   "#/": 0,
+   "#/ranking": 0,
+   "#/explore": 0,
+   "#/library/in0585": 0,
+   "#/map": 0,
+   "#/dashboard": 0,
+   "#/downloads": 0,
+   "#/data": 0,
+   "#/desk": 0
+  },
+  "768": {
+   "#/": 0,
+   "#/ranking": 0,
+   "#/explore": 0,
+   "#/library/in0585": 0,
+   "#/map": 0,
+   "#/dashboard": 0,
+   "#/downloads": 0,
+   "#/data": 0,
+   "#/desk": 0
+  },
+  "1280": {
+   "#/": 0,
+   "#/ranking": 0,
+   "#/explore": 0,
+   "#/library/in0585": 0,
+   "#/map": 0,
+   "#/dashboard": 0,
+   "#/downloads": 0,
+   "#/data": 0,
+   "#/desk": 0
+  }
+ },
+ "keyboard": {
+  "first_tab_stops": [
+   "A:Skip to main content",
+   "BUTTON:English",
+   "BUTTON:\u0939\u093f\u0928\u094d\u0926\u0940",
+   "A:LIBRAIndiaService Quality Rank",
+   "A:Explore",
+   "A:Map"
+  ],
+  "focus_visible_rule": true
+ },
+ "refresh": {
+  "#/ranking": "Use LIBRA before an evaluation",
+  "#/library/in0585": "IIT Delhi",
+  "#/map": "Where the libraries are",
+  "#/downloads": "Take the data into your own decisions"
+ }
+}

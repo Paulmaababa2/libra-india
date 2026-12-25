@@ -1,0 +1,317 @@
+[
+ {
+  "test": "A1 framework version 4.0, dated, change log of 6 lines",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "A2 61 core checks in 11 dimensions, 8 module checks, ids unique",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "A3 weights unchanged from 3.9 and sum to 100",
+  "ok": true,
+  "info": "{'D1': 11, 'D2': 10, 'D3': 11, 'D4': 11, 'D5': 10, 'D6': 8, 'D7': 8, 'D8': 6, 'D9': 7, 'D10': 10, 'D11': 8}"
+ },
+ {
+  "test": "A4 423 libraries, unique keys and URLs",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "A5 peer groups are the six academic groups only",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "A6 every library has a 0/1 mark for all 69 checks",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "A7 every mark has a stored evidence excerpt",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "A8 no private or deemed institutions scored (IISc excepted)",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B1 dimension scores recomputed",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B2 core and module indices recomputed",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B3 total score recomputed (0.75 core + 0.25 module) for all 423",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B4 band thresholds 75/60/45 applied",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B5 parameter-head scores recomputed",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B6 competition ranks, group sizes and core ranks recomputed",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B7 band counts in stats",
+  "ok": true,
+  "info": "11 / 45 / 74 / 293"
+ },
+ {
+  "test": "B8 peer-group summary recomputed",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "B9 KR-20 and Cronbach alpha recomputed",
+  "ok": true,
+  "info": "(0.93, 0.891)"
+ },
+ {
+  "test": "B10 per-check library counts in stats are current",
+  "ok": true,
+  "info": "{}"
+ },
+ {
+  "test": "B11 pages-read total in stats",
+  "ok": true,
+  "info": "(2197, 2197)"
+ },
+ {
+  "test": "B12 next-step lists are the eight largest unseen gains",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "C1 no mark removed since 3.9",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "C2 every added mark is logged in new_marks_v40 and vice versa",
+  "ok": true,
+  "info": "(33, 33)"
+ },
+ {
+  "test": "C3 evidence CSV rows = added marks",
+  "ok": true,
+  "info": "33"
+ },
+ {
+  "test": "C4 score-change CSV matches 3.9 and 4.0 data",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "C5 scores only rose",
+  "ok": true,
+  "info": "17"
+ },
+ {
+  "test": "C6 every new 4.0 mark: excerpt found verbatim in the cited page or document",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "C7 documents added to pages read = documents counted in stats",
+  "ok": true,
+  "info": "(44, 44)"
+ },
+ {
+  "test": "C8 no vendor manual, prospectus or institution-wide regulation among documents read",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "C9 scanned-document count matches the index",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "C10 IIT Delhi: AC1, Q1, I6 credited; AC4, RV5, Q2, S3, S6, E1 not credited",
+  "ok": true,
+  "info": "(89.4, 1)"
+ },
+ {
+  "test": "C11 IIT Delhi texts confirm the six items are not published",
+  "ok": true,
+  "info": "{'AC4 NDLI': False, 'Q2 charter': False, 'S6 strength': False, 'RV5 OA policy': False}"
+ },
+ {
+  "test": "D1 reference counts recomputed from reference marks",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "D2 global must-haves = checks met by at least 4 of 5",
+  "ok": true,
+  "info": "34"
+ },
+ {
+  "test": "D3 India-specific checks never marked at reference libraries",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "D4 every reference mark traced to its own saved page (excerpt or social link)",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "D5 five references, pages read 131",
+  "ok": true,
+  "info": "[31, 31, 24, 14, 31]"
+ },
+ {
+  "test": "E1 manifest version 4.0 and every file checksum matches",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "E2 zip contents identical to the published files",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "E3 zip holds the 4.0 change, evidence and benchmark files",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_central_universities.csv)",
+  "ok": true,
+  "info": "(48, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_management.csv)",
+  "ok": true,
+  "info": "(19, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_medical.csv)",
+  "ok": true,
+  "info": "(11, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_scores.csv)",
+  "ok": true,
+  "info": "(423, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_specialised.csv)",
+  "ok": true,
+  "info": "(14, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_state_universities.csv)",
+  "ok": true,
+  "info": "(264, [])"
+ },
+ {
+  "test": "E4 library CSV scores equal the data file (libraries_technology.csv)",
+  "ok": true,
+  "info": "(67, [])"
+ },
+ {
+  "test": "E4b CSV header states the current number of checks",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "E5 every Excel workbook opens",
+  "ok": true,
+  "info": "(2, [])"
+ },
+ {
+  "test": "E6 README names release 4.0",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "F1 both reports state version 4.0 and carry a Release 4.0 section",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "F2 method note KR-20 and alpha match data",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "F3 report peer-group table matches data",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "F4 report top-five tables match data",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "F5 Word footers say release 4.0",
+  "ok": true,
+  "info": "{'LIBRA_India_method_and_coverage.docx': 'LIBRA India: method and coverage, release 4.0   Page        ', 'LIBRA_India_Findings_and_Data_Report.docx': 'LIBRA India: findings and data report, release 4.0   Page   '}"
+ },
+ {
+  "test": "F6 method PDF regenerated with release 4.0 text",
+  "ok": true,
+  "info": "17"
+ },
+ {
+  "test": "F7 Word and PDF reports included in downloads and identical to the rebuilt files",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "G1 every interface string in the 4.0 code has a Hindi version",
+  "ok": true,
+  "info": "(32, [])"
+ },
+ {
+  "test": "G2 the release 4.0 method section is bilingual",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "G3 the published plan tab uses the new grouped panel",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "G4 all portal scripts parse",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "G5 no emoji in the interface code",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "G6 straight apostrophes in new 4.0 strings",
+  "ok": true,
+  "info": "0"
+ },
+ {
+  "test": "G7 no government logos among assets",
+  "ok": true,
+  "info": "[]"
+ }
+]

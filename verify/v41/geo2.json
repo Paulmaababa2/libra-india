@@ -1,0 +1,248 @@
+{
+ "in0176": {
+  "q": "KD Paliwal Park Agra",
+  "src": "OpenStreetMap: university main campus at Paliwal Park, Agra",
+  "hit": [
+   27.2013942,
+   78.0140523,
+   "KD Paliwal Park, Civil Lines, Agra, Uttar Pradesh, India"
+  ]
+ },
+ "in0150": {
+  "q": "Balurghat",
+  "src": "Town-level: Balurghat (OpenStreetMap); town per UGC PIN 733101",
+  "hit": [
+   25.2234352,
+   88.7780654,
+   "Balurghat, Dakshin Dinajpur, West Bengal, 733101, India"
+  ]
+ },
+ "in0432": {
+  "q": "Raiganj University",
+  "src": "OpenStreetMap",
+  "hit": [
+   25.6045506,
+   88.1283421,
+   "Raiganj University, Bou Bazar Road, Raiganj, Uttar Dinajpur, West Bengal, 733134, India"
+  ]
+ },
+ "in0692": {
+  "q": "National Institute of Technology Delhi Narela",
+  "src": "OpenStreetMap",
+  "hit": [
+   28.8138867,
+   77.1325636,
+   "National Institute of Technology Delhi, Grand Trunk Road, Narela, Delhi, Outer North Delhi, Delhi, 110036, India"
+  ]
+ },
+ "in0638": {
+  "q": "IIIT Lucknow",
+  "src": "OpenStreetMap",
+  "hit": [
+   26.8002946,
+   81.0241575,
+   "IIIT Lucknow, Sultanpur Road, Marhar Mau Khurd, Lucknow, Uttar Pradesh, 226002, India"
+  ]
+ },
+ "in0647": {
+  "q": "Tiruchirappalli",
+  "src": "Town-level: Tiruchirappalli (OpenStreetMap); city in institution name",
+  "hit": [
+   10.8071144,
+   78.6880939,
+   "Tiruchirappalli, Tamil Nadu, India"
+  ]
+ },
+ "in0371": {
+  "q": "Manonmaniam Sundaranar University",
+  "src": "OpenStreetMap",
+  "hit": [
+   8.7655469,
+   77.6510044,
+   "Manonmaniam Sundaranar University, Tirunelveli - Shencottai - Kollam Road, Gandhi Nagar, Tirunelveli, Tamil Nadu, 627001, India"
+  ]
+ },
+ "in0443": {
+  "q": "Rajiv Gandhi University of Health Sciences Bengaluru",
+  "src": "OpenStreetMap",
+  "hit": [
+   12.926286,
+   77.5923238,
+   "Rajiv Gandhi University of Health Sciences, 32nd Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India"
+  ]
+ },
+ "in0489": {
+  "q": "SNDT Women's University Juhu",
+  "src": "OpenStreetMap",
+  "hit": [
+   19.0877701,
+   72.8310322,
+   "SNDT Women's University,Juhu, Juhu Tara Road, Rizvi Nagar, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400056, India"
+  ],
+  "ok": true
+ },
+ "NEW_AIIMSJ": {
+  "q": "All India Institute of Medical Sciences Jodhpur",
+  "src": "OpenStreetMap",
+  "hit": [
+   26.2414383,
+   73.0039194,
+   "All India institute of medical sciences jodhpur, Basni GiDC road, Basni, Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, 342005, India"
+  ]
+ },
+ "NEW_ITRA": {
+  "q": "Institute of Teaching and Research in Ayurveda Jamnagar",
+  "src": "Town-level: Jamnagar (OpenStreetMap)",
+  "hit": [
+   22.4732415,
+   70.0552102,
+   "Jamnagar, Jamnagar City Taluka, Jamnagar, Gujarat, 361001, India"
+  ]
+ },
+ "in0639": {
+  "q": "Imphal",
+  "src": "Town-level: Imphal (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   24.7991162,
+   93.9364419,
+   "Imphal, Lamphelpat, Imphal West, Manipur, 795001, India"
+  ]
+ },
+ "in0678": {
+  "q": "Ravangla",
+  "src": "Town-level: Ravangla (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   27.3051271,
+   88.3644723,
+   "Ravangla, Ravongla, Namchi, Sikkim, 737139, India"
+  ]
+ },
+ "in0682": {
+  "q": "Srinagar",
+  "src": "Town-level: Srinagar (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   30.2231321,
+   78.7899494,
+   "Srinagar, Pauri Garhwal, Uttarakhand, 246174, India"
+  ]
+ },
+ "in0702": {
+  "q": "Ch\u00fcmoukedima",
+  "src": "Town-level: Ch\u00fcmoukedima (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   25.808681,
+   93.714867,
+   "Ch\u00fcmoukedima, Nagaland, India"
+  ]
+ },
+ "in0709": {
+  "q": "Jorhat",
+  "src": "Town-level: Jorhat (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   26.7577925,
+   94.2079645,
+   "Jorhat, Jorhat East, Jorhat, Assam, 785001, India"
+  ]
+ },
+ "in0710": {
+  "q": "Kurukshetra",
+  "src": "Town-level: Kurukshetra (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   29.9693747,
+   76.8482787,
+   "Kurukshetra, Thanesar, Kurukshetra, Haryana, 136118, India"
+  ]
+ },
+ "in0711": {
+  "q": "Bhopal",
+  "src": "Town-level: Bhopal (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   23.2584857,
+   77.401989,
+   "Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India"
+  ]
+ },
+ "in0721": {
+  "q": "School of Planning and Architecture Bhopal",
+  "src": "OpenStreetMap",
+  "hit": [
+   23.2970143,
+   77.268648,
+   "School of Planning and Architecture Bhopal, SPA Entrance Rotarty, Barkhera Bandar, Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India"
+  ],
+  "ok": true
+ },
+ "in0723": {
+  "q": "Vijayawada",
+  "src": "Town-level: Vijayawada (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   16.5191525,
+   80.6238204,
+   "Vijayawada, Vijayawada Urban, NTR, Andhra Pradesh, 520001, India"
+  ]
+ },
+ "in0726": {
+  "q": "Thiruvananthapuram",
+  "src": "Town-level: Thiruvananthapuram (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   8.4882267,
+   76.947551,
+   "Thiruvananthapuram, Kerala, 695001, India"
+  ]
+ },
+ "in0727": {
+  "q": "JIPMER",
+  "src": "OpenStreetMap",
+  "hit": [
+   11.9510632,
+   79.800526,
+   "Jawaharlal Institute of Post Graduate Medical Education and Research, Animal House Road, JIPMER Campus, Dhanvantari Nagar, Ozhukarai, Ozhukarai Taluk, Puducherry, 605006, India"
+  ],
+  "ok": true
+ },
+ "in0730": {
+  "q": "Chennai",
+  "src": "Town-level: Chennai (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   13.0800915,
+   80.2807978,
+   "Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, India"
+  ]
+ },
+ "in0733": {
+  "q": "Ghaziabad",
+  "src": "Town-level: Ghaziabad (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   28.7749966,
+   77.4586967,
+   "Ghaziabad, Uttar Pradesh, India"
+  ]
+ },
+ "in0734": {
+  "q": "Noida",
+  "src": "Town-level: Noida (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   28.5706333,
+   77.3272147,
+   "Noida, Dadri, Gautam Buddha Nagar, Uttar Pradesh, India"
+  ]
+ },
+ "in0735": {
+  "q": "New Delhi",
+  "src": "Town-level: New Delhi (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   28.6138954,
+   77.2090057,
+   "New Delhi, Delhi, India"
+  ]
+ },
+ "in0739": {
+  "q": "Anand",
+  "src": "Town-level: Anand (OpenStreetMap); city from the Wikipedia list of Institutes of National Importance",
+  "hit": [
+   22.4739858,
+   72.7361779,
+   "Anand, Gujarat, India"
+  ]
+ }
+}
