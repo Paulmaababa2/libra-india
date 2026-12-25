@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or this software, please cite it as below."
+title: "LIBRA India: Service Quality Ranking of Government Libraries in India"
+abstract: "A service-quality measurement of the public web evidence of academic library services in central and state government institutions in India: 745 institutions, 423 libraries scored on 69 checks (61 core checks in eleven dimensions and 8 academic module checks), placed within six peer groups."
+type: dataset
+version: "4.3.5"
+date-released: "2026-12-24"
+authors:
+  - family-names: "Paul"
+    given-names: "Snehasish"
+url: "https://YOUR-USERNAME.github.io/libra-india"
+license: CC-BY-4.0
+keywords:
+  - academic libraries
+  - library service quality
+  - quality assurance
+  - India
+  - university rankings

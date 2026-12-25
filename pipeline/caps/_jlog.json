@@ -1,0 +1,4656 @@
+{
+ "in0077": {
+  "id": "in0077",
+  "name": "Assam Rajiv Gandhi University of Co-operative Management",
+  "group": "State universities",
+  "website": "https://www.argucom.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0064": {
+  "id": "in0064",
+  "name": "Agriculture University",
+  "group": "State universities",
+  "website": "https://aukota.org/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0062": {
+  "id": "in0062",
+  "name": "Adikavi Nannaya University",
+  "group": "State universities",
+  "website": "http://www.nannayauniversity.info/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0086": {
+  "id": "in0086",
+  "name": "Awadesh Pratap Singh University",
+  "group": "State universities",
+  "website": "http://www.apsurewa.nic.in",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0089": {
+  "id": "in0089",
+  "name": "Baba Farid University of Health Sciences",
+  "group": "State universities",
+  "website": "http://www.bfuhs.ac.in",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0088": {
+  "id": "in0088",
+  "name": "Baba Amte Divyang University",
+  "group": "State universities",
+  "website": "https://amtedivyanguniversity.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0094": {
+  "id": "in0094",
+  "name": "Bangalore University",
+  "group": "State universities",
+  "website": "https://eng.bangaloreuniversity.ac.in/",
+  "utc": "2026-12-23T20:20:07Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0096": {
+  "id": "in0096",
+  "name": "Barkatullaah University",
+  "group": "State universities",
+  "website": "http://www.bubhopal.nic.in",
+  "utc": "2026-12-23T20:20:08Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0099": {
+  "id": "in0099",
+  "name": "Bengaluru North University",
+  "group": "State universities",
+  "website": "https://eng.bnu.ac.in/",
+  "utc": "2026-12-23T20:20:08Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0105": {
+  "id": "in0105",
+  "name": "Bhatkhande Sanskriti Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://bhatkhandemusic.edu.in/",
+  "utc": "2026-12-23T20:20:08Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0060": {
+  "id": "in0060",
+  "name": "Acharya Nagarjuna University",
+  "group": "State universities",
+  "website": "https://nagarjunauniversity.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://nagarjunauniversity.ac.in/library",
+    "text": "Library"
+   },
+   {
+    "score": -1,
+    "url": "https://www.nagarjunauniversity.ac.in/results/pg/mlis1stsemregapril2024.php",
+    "text": "MASTER LIBRARY & INFORMATION SCIENCE I SEMESTER REGULAR EXAMS APRIL-2024 RESULTS"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://nagarjunauniversity.ac.in/library",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "ANU - ACHARYA NAGARJUNA UNIVERSITY",
+  "chars": 28847
+ },
+ "in0107": {
+  "id": "in0107",
+  "name": "Bhupendra Narayan Mandal University",
+  "group": "State universities",
+  "website": "http://bnmu.bih.nic.in",
+  "utc": "2026-12-23T20:20:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0048": {
+  "id": "in0048",
+  "name": "Sindhu Central University",
+  "group": "Central universities",
+  "website": "https://sindhucu.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0014": {
+  "id": "in0014",
+  "name": "Central University of Kashmir",
+  "group": "Central universities",
+  "website": "http://www.cukashmir.ac.in",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0109": {
+  "id": "in0109",
+  "name": "Bidhan Chandra Krishi Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://www.bckv.edu.in",
+  "utc": "2026-12-23T20:20:08Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0061": {
+  "id": "in0061",
+  "name": "Acharya Narendra Deva Krishi Evam Prodyogik Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://www.nduat.org",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 1,
+    "url": "http://216.48.178.228:81/",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0090": {
+  "id": "in0090",
+  "name": "Baba Ghulam Shah Badshah University",
+  "group": "State universities",
+  "website": "https://bgsbu.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 3,
+    "url": "https://bgsbu.ac.in/amenities/Library",
+    "text": "CAMPUS FACILITY Central access. ### Central Library Digital & print learning res"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://bgsbu.ac.in/amenities/Library",
+  "method": "linked from homepage as \"CAMPUS FACILITY Central access. ### Central Library Digital & print learning res\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "BGSBU Achieves Historic Milestone: Ranked #1 in J&K for Academic Excellence 2026",
+  "chars": 6065
+ },
+ "in0091": {
+  "id": "in0091",
+  "name": "Babasaheb Bhimrao Ambedkar Bihar University",
+  "group": "State universities",
+  "website": "http://www.brabu.net/",
+  "utc": "2026-12-23T20:20:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0069": {
+  "id": "in0069",
+  "name": "Andhra Kesari University",
+  "group": "State universities",
+  "website": "http://andhrakesariuniversity.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0128": {
+  "id": "in0128",
+  "name": "Captain Williamson Sangma State University",
+  "group": "State universities",
+  "website": "http://Null",
+  "utc": "2026-12-23T20:20:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0078": {
+  "id": "in0078",
+  "name": "Assam Science & Technology University",
+  "group": "State universities",
+  "website": "http://www.astu.org.in",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0045": {
+  "id": "in0045",
+  "name": "Sammakka Sarakka Central Tribal University",
+  "group": "Central universities",
+  "website": "https://ssctu.ac.in/",
+  "utc": "2026-12-23T20:20:12Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0058": {
+  "id": "in0058",
+  "name": "A.P.J. Abdul Kalam Technological University",
+  "group": "State universities",
+  "website": "https://ktu.edu.in/",
+  "utc": "2026-12-23T20:20:12Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0056": {
+  "id": "in0056",
+  "name": "Visva Bharati",
+  "group": "Central universities",
+  "website": "https://visvabharati.ac.in/",
+  "utc": "2026-12-23T20:20:18Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0138": {
+  "id": "in0138",
+  "name": "Chhattisgarh Kamdhenu Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://cgkv.ac.in/",
+  "utc": "2026-12-23T20:20:21Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0016": {
+  "id": "in0016",
+  "name": "Central University of Odisha",
+  "group": "Central universities",
+  "website": "http://cuo.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "http://library.cuo.ac.in/",
+    "text": "Central Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "http://library.cuo.ac.in/",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Central University of Odisha",
+  "chars": 55228
+ },
+ "in0027": {
+  "id": "in0027",
+  "name": "Indian Maritime University",
+  "group": "Central universities",
+  "website": "https://www.imu.edu.in/",
+  "utc": "2026-12-23T20:20:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0126": {
+  "id": "in0126",
+  "name": "Calcutta University",
+  "group": "State universities",
+  "website": "http://www.caluniv.ac.in",
+  "utc": "2026-12-23T20:20:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.caluniv.ac.in/academic/edu-jmc-lis.html",
+    "text": "Faculty Council for PG Studies in Education, Journalism & Library Science"
+   },
+   {
+    "score": 1,
+    "url": "https://www.culibrary.ac.in/",
+    "text": "Library"
+   },
+   {
+    "score": -2,
+    "url": "https://www.caluniv-ucsta.net/librarySc/",
+    "text": "P.G. Admission 2025 --- Admission to Integrated B.Lib.I.Sc. – M.Lib.I.Sc. Course"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.caluniv.ac.in/academic/edu-jmc-lis.html",
+  "method": "linked from homepage as \"Faculty Council for PG Studies in Education, Journalism & Library Science\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Academic Department - CU",
+  "chars": 3700
+ },
+ "in0113": {
+  "id": "in0113",
+  "name": "Bihar Sports University",
+  "group": "State universities",
+  "website": "https://biharsports.org/",
+  "utc": "2026-12-23T20:20:19Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0121": {
+  "id": "in0121",
+  "name": "Biswa Bangla Biswabidyalay",
+  "group": "State universities",
+  "website": "https://www.biswabanglabiswabidyalay.org/",
+  "utc": "2026-12-23T20:20:28Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0154": {
+  "id": "in0154",
+  "name": "Deen Bandhu Chhotu Ram University of Sciences & Technology",
+  "group": "State universities",
+  "website": "http://www.dcrusm.ac.in",
+  "utc": "2026-12-23T20:20:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0155": {
+  "id": "in0155",
+  "name": "Deen Dayal Upadhyay Gorakhpur University",
+  "group": "State universities",
+  "website": "http://www.ddugu.edu.in",
+  "utc": "2026-12-23T20:20:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0142": {
+  "id": "in0142",
+  "name": "Cluster University",
+  "group": "State universities",
+  "website": "https://www.cuklap.ac.in/",
+  "utc": "2026-12-23T20:20:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0082": {
+  "id": "in0082",
+  "name": "Atal Bihari Bajpayee Vishwavidyalaya (Formerly Bilaspur Vishwavidyalaya)",
+  "group": "State universities",
+  "website": "https://www.bilaspuruniversity.ac.in/",
+  "utc": "2026-12-23T20:20:12Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 1,
+    "url": "https://abvv.ac.in/#",
+    "text": "MRS Central Library"
+   },
+   {
+    "score": 1,
+    "url": "https://abvv.ac.in/",
+    "text": "Madhavrao Sapre Central Library"
+   },
+   {
+    "score": 1,
+    "url": "https://abvv.ac.in/central-library",
+    "text": "Show More"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://abvv.ac.in/",
+  "method": "linked from homepage as \"Madhavrao Sapre Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "ABVV | Home",
+  "chars": 98890
+ },
+ "in0075": {
+  "id": "in0075",
+  "name": "Aryabhatta Knowledge University",
+  "group": "State universities",
+  "website": "http://akubihar.ac.in/",
+  "utc": "2026-12-23T20:20:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://akubihar.ac.in/Academics/Library.aspx",
+    "text": "University Library"
+   },
+   {
+    "score": -1,
+    "url": "https://akubihar.ac.in/Academics/eLearningNotices.aspx",
+    "text": "e-Learning Resources"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0116": {
+  "id": "in0116",
+  "name": "Bikaner Technical University",
+  "group": "State universities",
+  "website": "https://btu.ac.in/",
+  "utc": "2026-12-23T20:20:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0080": {
+  "id": "in0080",
+  "name": "Assam Veterinary and Fishery University",
+  "group": "State universities",
+  "website": "http://www.vetbifg.ac.in/",
+  "utc": "2026-12-23T20:20:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0168": {
+  "id": "in0168",
+  "name": "Doon University",
+  "group": "State universities",
+  "website": "http://www.gov.ua.nic.in/doonuniversity",
+  "utc": "2026-12-23T20:20:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0087": {
+  "id": "in0087",
+  "name": "Ayush and Health Sciences University of Chhattisgarh",
+  "group": "State universities",
+  "website": "http://www.cghealthuniv.com/",
+  "utc": "2026-12-23T20:20:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0119": {
+  "id": "in0119",
+  "name": "Birsa Agricultural University",
+  "group": "State universities",
+  "website": "http://www.baujharkhand.org",
+  "utc": "2026-12-23T20:20:34Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0179": {
+  "id": "in0179",
+  "name": "Dr. Babasaheb Ambedkar Marathwada University",
+  "group": "State universities",
+  "website": "http://www.bamu.net",
+  "utc": "2026-12-23T20:20:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0052": {
+  "id": "in0052",
+  "name": "Tripura University",
+  "group": "Central universities",
+  "website": "https://tripurauniv.ac.in/",
+  "utc": "2026-12-23T20:20:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0112": {
+  "id": "in0112",
+  "name": "Bihar Engineering University",
+  "group": "State universities",
+  "website": "http://beu-bih.ac.in/BEUP/Default.aspx",
+  "utc": "2026-12-23T20:20:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0185": {
+  "id": "in0185",
+  "name": "Dr. Punjabrao Deshmukh Krishi Vidyapeeth",
+  "group": "State universities",
+  "website": "http://www.pdkv.mah.nic.in",
+  "utc": "2026-12-23T20:20:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0171": {
+  "id": "in0171",
+  "name": "Dr. Abdul Haq Urdu University",
+  "group": "State universities",
+  "website": "https://ahuuk.ac.in/",
+  "utc": "2026-12-23T20:20:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0184": {
+  "id": "in0184",
+  "name": "Dr. N.T.R. University of Health Sciences",
+  "group": "State universities",
+  "website": "https://drntruhs.in/",
+  "utc": "2026-12-23T20:20:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0156": {
+  "id": "in0156",
+  "name": "Delhi Pharmaceutical Sciences & Research University",
+  "group": "State universities",
+  "website": "https://dpsru.edu.in/",
+  "utc": "2026-12-23T20:20:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0201": {
+  "id": "in0201",
+  "name": "Gondwana University",
+  "group": "State universities",
+  "website": "http://www.gondwana.digitaluniversity.org,",
+  "utc": "2026-12-23T20:20:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0160": {
+  "id": "in0160",
+  "name": "Delhi Technological University",
+  "group": "State universities",
+  "website": "http://www.dtu.ac.in/",
+  "utc": "2026-12-23T20:20:37Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0025": {
+  "id": "in0025",
+  "name": "Guru Ghasidas Vishwavidyalaya",
+  "group": "Central universities",
+  "website": "http://www.ggu.ac.in",
+  "utc": "2026-12-23T20:20:50Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0133": {
+  "id": "in0133",
+  "name": "Chaudhary Charan Singh University",
+  "group": "State universities",
+  "website": "https://www.ccsuniversity.ac.in/",
+  "utc": "2026-12-23T20:20:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0166": {
+  "id": "in0166",
+  "name": "Diamond Harbour Women's University",
+  "group": "State universities",
+  "website": "http://www.dhwu.ac.in",
+  "utc": "2026-12-23T20:20:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0135": {
+  "id": "in0135",
+  "name": "Chaudhary Ranbir Singh University",
+  "group": "State universities",
+  "website": "http://www.crsujind.org",
+  "utc": "2026-12-23T20:20:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0209": {
+  "id": "in0209",
+  "name": "Gujarat University of Transplantation Sciences",
+  "group": "State universities",
+  "website": "http://www.guts.education/",
+  "utc": "2026-12-23T20:20:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0174": {
+  "id": "in0174",
+  "name": "Dr. B.R Ambedkar Open University",
+  "group": "State universities",
+  "website": "https://www.drbraouap.org/",
+  "utc": "2026-12-23T20:20:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0214": {
+  "id": "in0214",
+  "name": "Guru Jambheshwar University",
+  "group": "State universities",
+  "website": "http://NULL",
+  "utc": "2026-12-23T20:20:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0114": {
+  "id": "in0114",
+  "name": "Bihar University of Health Sciences",
+  "group": "State universities",
+  "website": "http://buhs.ac.in/",
+  "utc": "2026-12-23T20:20:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0143": {
+  "id": "in0143",
+  "name": "Cluster University of Jammu",
+  "group": "State universities",
+  "website": "https://clujammu.ac.in/",
+  "utc": "2026-12-23T20:20:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": -1,
+    "url": "https://eg4.nic.in/UNIVERSITIES/OPAC/Default.aspx",
+    "text": "OPAC-Central Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0202": {
+  "id": "in0202",
+  "name": "Govind Guru Tribal University",
+  "group": "State universities",
+  "website": "https://www.ggtu.ac.in/",
+  "utc": "2026-12-23T20:20:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.ggtu.ac.in/#",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.ggtu.ac.in/#",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Govind Guru Tribal University, Banswara",
+  "chars": 47558
+ },
+ "in0029": {
+  "id": "in0029",
+  "name": "Jamia Millia Islamia",
+  "group": "Central universities",
+  "website": "http://www.jmi.nic.in",
+  "utc": "2026-12-23T20:20:53Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0019": {
+  "id": "in0019",
+  "name": "Central University of South Bihar",
+  "group": "Central universities",
+  "website": "https://www.cusb.ac.in/",
+  "utc": "2026-12-23T20:20:54Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0017": {
+  "id": "in0017",
+  "name": "Central University of Punjab",
+  "group": "Central universities",
+  "website": "http://www.cup.ac.in",
+  "utc": "2026-12-23T20:20:54Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0177": {
+  "id": "in0177",
+  "name": "Dr. B.R. Ambedkar University",
+  "group": "State universities",
+  "website": "http://www.aud.ac.in",
+  "utc": "2026-12-23T20:20:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0144": {
+  "id": "in0144",
+  "name": "Cluster University of Srinagar",
+  "group": "State universities",
+  "website": "https://www.cusrinagar.edu.in/",
+  "utc": "2026-12-23T20:20:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0072": {
+  "id": "in0072",
+  "name": "Anna University",
+  "group": "State universities",
+  "website": "http://www.annauniv.edu",
+  "utc": "2026-12-23T20:20:44Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.annauniv.edu/",
+    "text": "Library"
+   },
+   {
+    "score": 9,
+    "url": "http://library.annauniv.edu/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://library.annauniv.edu/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Anna University Library",
+  "chars": 10966
+ },
+ "in0092": {
+  "id": "in0092",
+  "name": "Bagalkot University",
+  "group": "State universities",
+  "website": "https://www.bgku.ac.in/",
+  "utc": "2026-12-23T20:20:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0647": {
+  "id": "in0647",
+  "name": "Indian Institute of Information Technology, Tiruchirappalli",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitsrirangam.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0630": {
+  "id": "in0630",
+  "name": "Indian Institute of Information Technology, Design and Manufacturing, Jabalpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitdmj.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "http://web.iiitdmj.ac.in/library.html",
+    "text": "Library"
+   },
+   {
+    "score": 1,
+    "url": "https://community.worldlibrary.in/?Affiliatikey=NDL-ZY1239",
+    "text": "World e-book library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0638": {
+  "id": "in0638",
+  "name": "Indian Institute of Information Technology, Lucknow",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitl.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0659": {
+  "id": "in0659",
+  "name": "All India Institute of Medical Sciences, Bhubaneswar",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://www.aiimsbhubaneswar.edu.in",
+  "utc": "2026-12-23T20:22:20Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0612": {
+  "id": "in0612",
+  "name": "Indian Institute of Management, Lucknow",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iiml.ac.in",
+  "utc": "2026-12-23T20:22:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0663": {
+  "id": "in0663",
+  "name": "All India Institute of Medical Sciences, Gorakhpur",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://www.aiimsjodhpur.edu.in/aiimsgorakhpur/",
+  "utc": "2026-12-23T20:22:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0594": {
+  "id": "in0594",
+  "name": "Indian Institute of Technology, Bombay",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "https://www.iitb.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://www.library.iitb.ac.in/",
+    "text": "Central Library"
+   },
+   {
+    "score": 0,
+    "url": "https://archive.library.iitb.ac.in/",
+    "text": "Digital Photo Archive"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.library.iitb.ac.in/",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Home - Central Library",
+  "chars": 27194
+ },
+ "in0046": {
+  "id": "in0046",
+  "name": "Shri Lal Bahadur Shastri National Sanskrit University",
+  "group": "Central universities",
+  "website": "http://www.slbsrsv.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0595": {
+  "id": "in0595",
+  "name": "Indian Institute of Technology, Bhubaneswar",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitbbs.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0584": {
+  "id": "in0584",
+  "name": "Indian Institute of Technology, Bhilai",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitbhilai.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0648": {
+  "id": "in0648",
+  "name": "Indian Institute of Information Technology, Una",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitu.ac.in",
+  "utc": "2026-12-23T20:22:24Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0640": {
+  "id": "in0640",
+  "name": "Indian Institute of Information Technology, Nagpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://iiitn.ac.in",
+  "utc": "2026-12-23T20:22:24Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0602": {
+  "id": "in0602",
+  "name": "Indian Institute of Technology, Kharagpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "https://www.iitkgp.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.iitkgp.ac.in/academics-library",
+    "text": "Central Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.iitkgp.ac.in/academics-library",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Indian Institute of Technology Kharagpur | Central Library",
+  "chars": 9563
+ },
+ "in0619": {
+  "id": "in0619",
+  "name": "Indian Institute of Management, Sirmaur",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimsirmaur.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0677": {
+  "id": "in0677",
+  "name": "National Institute of Technology, Rourkela",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://nitrkl.ac.in/websiteNew/",
+  "utc": "2026-12-23T20:22:29Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0587": {
+  "id": "in0587",
+  "name": "Indian Institute of Technology, Gandhinagar",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "https://iitgn.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.iitgn.ac.in/",
+    "text": "Library"
+   },
+   {
+    "score": 6,
+    "url": "https://library.iitgn.ac.in/research_publications.php",
+    "text": "Publications"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://library.iitgn.ac.in/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Library | IIT Gandhinagar",
+  "chars": 28862
+ },
+ "in0690": {
+  "id": "in0690",
+  "name": "National Institute of Technology, Arunachal Pradesh",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitap.in",
+  "utc": "2026-12-23T20:22:36Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0613": {
+  "id": "in0613",
+  "name": "Indian Institute of Management, Nagpur",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimnagpur.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.iimnagpur.ac.in/library/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.iimnagpur.ac.in/library/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "About Library and E-Resource Centre",
+  "chars": 51830
+ },
+ "in0618": {
+  "id": "in0618",
+  "name": "Indian Institute of Management, Shilliong",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimshillong.in",
+  "utc": "2026-12-23T20:22:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0698": {
+  "id": "in0698",
+  "name": "National Institute of Technology, Kurukshetra",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitkkr.nic.in",
+  "utc": "2026-12-23T20:22:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0675": {
+  "id": "in0675",
+  "name": "All India Institute of Medical Sciences, Vijaypur",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://www.aiimsjammu.edu.in",
+  "utc": "2026-12-23T20:22:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0581": {
+  "id": "in0581",
+  "name": "Indian Institute of Technology, Tirupati",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "https://www.iittp.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.iittp.ac.in/",
+    "text": "Central Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0055": {
+  "id": "in0055",
+  "name": "University of Hyderabad",
+  "group": "Central universities",
+  "website": "http://www.uohyd.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://igmlnet.uohyd.ac.in/",
+    "text": "IGM Library (opens in a new tab)"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0709": {
+  "id": "in0709",
+  "name": "National Institute of Design, Assam",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.nidj.ac.in",
+  "utc": "2026-12-23T20:22:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0639": {
+  "id": "in0639",
+  "name": "Indian Institute of Information Technology, Manipur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitmanipur.ac.in",
+  "utc": "2026-12-23T20:22:20Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0699": {
+  "id": "in0699",
+  "name": "National Institute of Technology, Manipur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitmanipur.ac.in",
+  "utc": "2026-12-23T20:22:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0597": {
+  "id": "in0597",
+  "name": "Indian Institute of Technology, Ropar",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitrpr.ac.in",
+  "utc": "2026-12-23T20:22:19Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.iitrpr.ac.in/library/",
+    "text": "Nalanda Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0725": {
+  "id": "in0725",
+  "name": "Postgraduate Institute of Medical Education and Research",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://pgimer.nic.in",
+  "utc": "2026-12-23T20:22:44Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0670": {
+  "id": "in0670",
+  "name": "All India Institute of Medical Sciences, Patna",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://aiimspatna.org",
+  "utc": "2026-12-23T20:22:31Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 4,
+    "url": "https://aiimspatna.edu.in/central-library",
+    "text": "Central Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://aiimspatna.edu.in/central-library",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "AIIMS Patna",
+  "chars": 28221
+ },
+ "in0728": {
+  "id": "in0728",
+  "name": "The Asiatic Society",
+  "group": "Institutes of National Importance: specialised",
+  "website": "https://www.asiaticsocietykolkata.org/",
+  "utc": "2026-12-23T20:22:44Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0629": {
+  "id": "in0629",
+  "name": "Indian Institute of Information Technology, Bhopal",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://iiitbhopal.co.in",
+  "utc": "2026-12-23T20:22:29Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0633": {
+  "id": "in0633",
+  "name": "Indian Institute of Information Technology, Dharwad",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iiitdwd.ac.in",
+  "utc": "2026-12-23T20:22:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0682": {
+  "id": "in0682",
+  "name": "National Institute of Technology, Uttarakhand",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nituk.ac.in",
+  "utc": "2026-12-23T20:22:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0624": {
+  "id": "in0624",
+  "name": "Indian Institute of Management, Guwahati",
+  "group": "Institutes of National Importance: management",
+  "website": "https://www.iimg.ac.in/",
+  "utc": "2026-12-23T20:22:37Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0003": {
+  "id": "in0003",
+  "name": "Banaras Hindu University",
+  "group": "Central universities",
+  "website": "http://www.bhu.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.bhu.ac.in/Site/UnitHomeTemplate/1_3240_4531_Main-Site-Central-Library",
+    "text": "Central Library"
+   },
+   {
+    "score": 2,
+    "url": "https://www.bhu.ac.in/Site/Page/1_3259_4733_Main-Site-University-Librarian",
+    "text": "University Librarian"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.bhu.ac.in/Site/Page/1_3259_4733_Main-Site-University-Librarian",
+  "method": "linked from homepage as \"University Librarian\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Banaras Hindu University, [BHU], Varanasi-221005, U.P., India.",
+  "chars": 2779
+ },
+ "in0620": {
+  "id": "in0620",
+  "name": "Indian Institute of Management, Tiruchirappalli",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimtrichy.ac.in",
+  "utc": "2026-12-23T20:22:35Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0585": {
+  "id": "in0585",
+  "name": "Indian Institute of Technology, Delhi",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitd.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.iitd.ac.in/",
+    "text": "Central Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0710": {
+  "id": "in0710",
+  "name": "National Institute of Design, Haryana",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.nidh.ac.in",
+  "utc": "2026-12-23T20:22:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0646": {
+  "id": "in0646",
+  "name": "Indian Institute of Information Technology, Surat",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://iiitsurat.ac.in",
+  "utc": "2026-12-23T20:22:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0665": {
+  "id": "in0665",
+  "name": "All India Institute of Medical Sciences, Kalyani",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://aiimskalyani.edu.in",
+  "utc": "2026-12-23T20:22:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0635": {
+  "id": "in0635",
+  "name": "Indian Institute of Information Technology, Kalyani",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "https://iiitkalyani.ac.in",
+  "utc": "2026-12-23T20:22:33Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0700": {
+  "id": "in0700",
+  "name": "National Institute of Technology, Meghalaya",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://nitmeghalaya.in",
+  "utc": "2026-12-23T20:22:45Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0622": {
+  "id": "in0622",
+  "name": "Indian Institute of Management, Visakhapatnam",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimv.ac.in",
+  "utc": "2026-12-23T20:22:46Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0586": {
+  "id": "in0586",
+  "name": "Indian Institute of Technology, Goa",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitgoa.ac.in",
+  "utc": "2026-12-23T20:22:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://iitgoa.ac.in/about-central-library/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://iitgoa.ac.in/about-central-library/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "About Central Library – Indian Institute Of Technology Goa",
+  "chars": 20291
+ },
+ "in0674": {
+  "id": "in0674",
+  "name": "All India Institute of Medical Sciences, Rishikesh",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://aiimsrishikesh.edu.in",
+  "utc": "2026-12-23T20:22:50Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 1,
+    "url": "http://14.139.54.114/",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0696": {
+  "id": "in0696",
+  "name": "National Institute of Technology, Jamshedpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitjsr.ac.in",
+  "utc": "2026-12-23T20:22:49Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0730": {
+  "id": "in0730",
+  "name": "Dakshina Bharat Hindi Prachar Sabha",
+  "group": "Institutes of National Importance: specialised",
+  "website": "https://www.dbhpscentral.org/index.html",
+  "utc": "2026-12-23T20:22:46Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0712": {
+  "id": "in0712",
+  "name": "National Institute of Food Technology Entrepreneurship and Management, Sonepat",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.niftem.ac.in",
+  "utc": "2026-12-23T20:22:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0733": {
+  "id": "in0733",
+  "name": "Academy of Scientific and Innovative Research",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://acsir.res.in",
+  "utc": "2026-12-23T20:23:01Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0719": {
+  "id": "in0719",
+  "name": "National Institute of Pharmaceutical Education and Research, Mohali",
+  "group": "Institutes of National Importance: specialised",
+  "website": "https://www.niper.gov.in",
+  "utc": "2026-12-23T20:23:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0617": {
+  "id": "in0617",
+  "name": "Indian Institute of Management, Sambalpur",
+  "group": "Institutes of National Importance: management",
+  "website": "http://iimsambalpur.ac.in/",
+  "utc": "2026-12-23T20:23:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0605": {
+  "id": "in0605",
+  "name": "Indian Institute of Management, Bangalore",
+  "group": "Institutes of National Importance: management",
+  "website": "http://www.iimb.ac.in",
+  "utc": "2026-12-23T20:23:02Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 12,
+    "url": "https://library.iimb.ac.in/library",
+    "text": "Library"
+   },
+   {
+    "score": 2,
+    "url": "https://www.iimb.ac.in/sites/default/files/inline-files/Library-5.mp4",
+    "text": "Video 7"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://library.iimb.ac.in/library",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "LibGuides: Indian Institute of Management Bangalore: IIMB Library",
+  "chars": 38306
+ },
+ "in0599": {
+  "id": "in0599",
+  "name": "Indian Institute of Technology, Kanpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iitk.ac.in/",
+  "utc": "2026-12-23T20:23:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://pkklib.iitk.ac.in/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://pkklib.iitk.ac.in/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "P K Kelkar Library",
+  "chars": 25772
+ },
+ "in0657": {
+  "id": "in0657",
+  "name": "All India Institute of Medical Sciences, Bathinda",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://aiimsbathinda.edu.in",
+  "utc": "2026-12-23T20:23:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0644": {
+  "id": "in0644",
+  "name": "Indian Institute of Information Technology, Sonepat",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://iiitsonepat.ac.in",
+  "utc": "2026-12-23T20:22:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0707": {
+  "id": "in0707",
+  "name": "National Institute of Design, Ahmedabad",
+  "group": "Institutes of National Importance: specialised",
+  "website": "https://www.nid.edu",
+  "utc": "2026-12-23T20:22:49Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0734": {
+  "id": "in0734",
+  "name": "Footwear Design and Development Institute",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.fddiindia.com",
+  "utc": "2026-12-23T20:22:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0596": {
+  "id": "in0596",
+  "name": "Indian Institute of Technology, Hyderabad",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iith.ac.in/",
+  "utc": "2026-12-23T20:22:44Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.iith.ac.in/",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0704": {
+  "id": "in0704",
+  "name": "National Institute of Technology, Puducherry",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitpy.ac.in",
+  "utc": "2026-12-23T20:22:48Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.nitpy.ac.in/library",
+    "text": "Central Library"
+   },
+   {
+    "score": 2,
+    "url": "https://www.nitpy.ac.in/assets/pdf/tenders/2026/Expression%20of%20Interest%20(EOI",
+    "text": "Expression of Interest (EOI) for Supply of Books to NIT Puducherry Central Libra"
+   },
+   {
+    "score": -4,
+    "url": "https://aces.onlinelibrary.wiley.com/doi/full/10.1002/ajoc.202400568",
+    "text": "A Green One-Pot Strategy for the Direct Synthesis of Benzil ...Dr. Dhayalan. VCh"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.nitpy.ac.in/library",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "NIT Puducherry",
+  "chars": 24590
+ },
+ "in0715": {
+  "id": "in0715",
+  "name": "National Institute of Pharmaceutical Education and Research, Guwahati",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://niperguwahati.ac.in",
+  "utc": "2026-12-23T20:22:58Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 2,
+    "url": "https://niperguwahati.ac.in/krc.html",
+    "text": "Knowledge Resource Centre"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://niperguwahati.ac.in/krc.html",
+  "method": "linked from homepage as \"Knowledge Resource Centre\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "NIPER Guwahati",
+  "chars": 14480
+ },
+ "in0671": {
+  "id": "in0671",
+  "name": "All India Institute of Medical Sciences, Raebareli",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://www.aiimsrbl.edu.in",
+  "utc": "2026-12-23T20:22:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": -1,
+    "url": "https://aiimsrbl-opac.kohacloud.in/",
+    "text": "Central Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0711": {
+  "id": "in0711",
+  "name": "National Institute of Design, Madhya Pradesh",
+  "group": "Institutes of National Importance: specialised",
+  "website": "https://nidmp.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": -1,
+    "url": "https://nidmp.ac.in/wp-content/uploads/2023/08/new-img-1.gif",
+    "text": "Recruitment for the Post of Head Librarian/Resource Center in NID MP![Image 28"
+   },
+   {
+    "score": -1,
+    "url": "https://nidmp.ac.in/career/recruitment-for-the-post-of-head-librarian-resource-center-in-nidmp-2/",
+    "text": "Recruitment for the Post of Head Librarian/Resource Center in NID MP"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0713": {
+  "id": "in0713",
+  "name": "National Institute of Food Technology, Entrepreneurship and Management, Thanjavur",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.iifpt.edu.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0680": {
+  "id": "in0680",
+  "name": "National Institute of Technology, Srinagar",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitsri.net",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0739": {
+  "id": "in0739",
+  "name": "Tribhuvan Sahkari University[N 7]",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.irma.ac.in/",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0720": {
+  "id": "in0720",
+  "name": "National Institute of Pharmaceutical Education and Research, Raebareli",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://niperraebareli.edu.in/",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0660": {
+  "id": "in0660",
+  "name": "All India Institute of Medical Sciences, Bibinagar",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://www.aiimsbibinagar.edu.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0716": {
+  "id": "in0716",
+  "name": "National Institute of Pharmaceutical Education and Research, Hajipur",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://niperhajipur.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0718": {
+  "id": "in0718",
+  "name": "National Institute of Pharmaceutical Education and Research, Kolkata",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://niperkolkata.edu.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0695": {
+  "id": "in0695",
+  "name": "National Institute of Technology, Hamirpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nith.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0217": {
+  "id": "in0217",
+  "name": "Gurucharan University",
+  "group": "State universities",
+  "website": "https://gurucharancollege.ac.in/",
+  "utc": "2026-12-23T20:24:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0658": {
+  "id": "in0658",
+  "name": "All India Institute of Medical Sciences, Bhopal",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://www.aiimsbhopal.edu.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0705": {
+  "id": "in0705",
+  "name": "Visvesvaraya National Institute of Technology, Nagpur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.vnit.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0673": {
+  "id": "in0673",
+  "name": "All India Institute of Medical Sciences, Rajkot",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://aiimsrajkot.edu.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0726": {
+  "id": "in0726",
+  "name": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://www.sctimst.ac.in/",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "https://library.sctimst.ac.in/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://library.sctimst.ac.in/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "SCTIMST - Library",
+  "chars": 21624
+ },
+ "in0210": {
+  "id": "in0210",
+  "name": "Gulbarga University",
+  "group": "State universities",
+  "website": "https://gug.ac.in/",
+  "utc": "2026-12-23T20:24:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0207": {
+  "id": "in0207",
+  "name": "Gujarat Technological University",
+  "group": "State universities",
+  "website": "http://www.gtu.ac.in",
+  "utc": "2026-12-23T20:24:34Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0246": {
+  "id": "in0246",
+  "name": "Jadavpur University",
+  "group": "State universities",
+  "website": "https://www.jadavpuruniversity.in",
+  "utc": "2026-12-23T20:24:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0248": {
+  "id": "in0248",
+  "name": "Jagadguru Rambhadracharya Divyang State University",
+  "group": "State universities",
+  "website": "http://www.jrdu.ac.in",
+  "utc": "2026-12-23T20:24:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0683": {
+  "id": "in0683",
+  "name": "National Institute of Technology, Warangal",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.nitw.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.nitw.ac.in/library",
+    "text": "Central Library"
+   },
+   {
+    "score": 2,
+    "url": "https://www.nitw.ac.in/media/media_library/files/ins_profile_2025.mp4",
+    "text": "Video 2"
+   },
+   {
+    "score": 2,
+    "url": "https://www.nitw.ac.in/media/media_library/files/Deliveroo(1",
+    "text": "Image 107: Deliveroo(1)"
+   },
+   {
+    "score": -4,
+    "url": "http://ir.library.nitw.ac.in:8080/jspui/",
+    "text": "Dspace@NITW"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.nitw.ac.in/library",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "NIT Warangal",
+  "chars": 11119
+ },
+ "in0664": {
+  "id": "in0664",
+  "name": "All India Institute of Medical Sciences, Guwahati",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://aiimsguwahati.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0234": {
+  "id": "in0234",
+  "name": "Indian Institute of Teacher Education",
+  "group": "State universities",
+  "website": "https://www.iite.ac.in/",
+  "utc": "2026-12-23T20:24:31Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0224": {
+  "id": "in0224",
+  "name": "Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya)",
+  "group": "State universities",
+  "website": "http://www.durguniversity.ac.in",
+  "utc": "2026-12-23T20:24:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0247": {
+  "id": "in0247",
+  "name": "Jagadguru Ramanandacharya Sanskrit University",
+  "group": "State universities",
+  "website": "http://www.jrrsanskrituniversity.ac.in",
+  "utc": "2026-12-23T20:24:42Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0257": {
+  "id": "in0257",
+  "name": "Jawaharlal Nehru Krishi Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://www.jnkvv.nic.in",
+  "utc": "2026-12-23T20:24:42Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0685": {
+  "id": "in0685",
+  "name": "Malaviya National Institute of Technology, Jaipur",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.mnit.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 4,
+    "url": "https://library.mnit.ac.in/",
+    "text": "E-Resources"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0230": {
+  "id": "in0230",
+  "name": "Himachal Pradesh University",
+  "group": "State universities",
+  "website": "https://hpuniv.ac.in/",
+  "utc": "2026-12-23T20:24:27Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0189": {
+  "id": "in0189",
+  "name": "Dr. Ram Manohar Lohiya National Law University",
+  "group": "State universities",
+  "website": "http://www.rmlau.ac.in/",
+  "utc": "2026-12-23T20:24:42Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0273": {
+  "id": "in0273",
+  "name": "Kannur University",
+  "group": "State universities",
+  "website": "http://www.kannuruiversity.ac.in",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0263": {
+  "id": "in0263",
+  "name": "Jharkhand State Open University",
+  "group": "State universities",
+  "website": "https://jharkhanduniversities.nic.in/jsou/home",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0157": {
+  "id": "in0157",
+  "name": "Delhi Skill and Entrepreneurship University",
+  "group": "State universities",
+  "website": "https://dseu.ac.in/",
+  "utc": "2026-12-23T20:24:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://dseu.ac.in/amenities/Library",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://dseu.ac.in/amenities/Library",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "DSEU",
+  "chars": 2000
+ },
+ "in0286": {
+  "id": "in0286",
+  "name": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
+  "group": "State universities",
+  "website": "http://www.nmu.ac.in",
+  "utc": "2026-12-23T20:24:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0287": {
+  "id": "in0287",
+  "name": "Kavi Kulguru Kalidas Sanskrit Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://www.sanskrituni.digitaluniversity.ac,",
+  "utc": "2026-12-23T20:24:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0271": {
+  "id": "in0271",
+  "name": "Kameshwar Singh Darbhanga Sanskrit Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://www.ksdsu.edu.in",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0291": {
+  "id": "in0291",
+  "name": "Kerala University",
+  "group": "State universities",
+  "website": "http://www.keralauniversity.edu",
+  "utc": "2026-12-23T20:24:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0662": {
+  "id": "in0662",
+  "name": "All India Institute of Medical Sciences, Deoghar",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "https://www.aiimsdeoghar.edu.in",
+  "utc": "2026-12-23T20:24:24Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0653": {
+  "id": "in0653",
+  "name": "Indian Institute of Science Education and Research, Mohali",
+  "group": "Institutes of National Importance: technology and science",
+  "website": "http://www.iisermohali.ac.in",
+  "utc": "2026-12-23T20:24:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 9,
+    "url": "http://library.iisermohali.ac.in/",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0068": {
+  "id": "in0068",
+  "name": "Anand Agricultural University",
+  "group": "State universities",
+  "website": "http://www.aau.in",
+  "utc": "2026-12-23T20:24:36Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0059": {
+  "id": "in0059",
+  "name": "Acharaya N.G.Ranga Agricultural University",
+  "group": "State universities",
+  "website": "https://angrau.ac.in/",
+  "utc": "2026-12-23T20:24:28Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0070": {
+  "id": "in0070",
+  "name": "Andhra Pradesh Fisheries University",
+  "group": "State universities",
+  "website": "https://apfu.ap.gov.in/",
+  "utc": "2026-12-23T20:24:36Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0260": {
+  "id": "in0260",
+  "name": "Jawaharlal Nehru Technological University (Anantapur)",
+  "group": "State universities",
+  "website": "http://www.jntua.ac.in",
+  "utc": "2026-12-23T20:24:49Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0724": {
+  "id": "in0724",
+  "name": "National Institute of Mental Health and Neurosciences",
+  "group": "Institutes of National Importance: medicine and health",
+  "website": "http://nimhans.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.nimhans.ac.in/library",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0278": {
+  "id": "in0278",
+  "name": "Karnataka  State Open University",
+  "group": "State universities",
+  "website": "https://ksoumysuru.ac.in/",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0134": {
+  "id": "in0134",
+  "name": "Chaudhary Devi Lal University",
+  "group": "State universities",
+  "website": "http://cdlu.digitaluniversity.ac",
+  "utc": "2026-12-23T20:24:52Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0216": {
+  "id": "in0216",
+  "name": "Guru Ravidas Ayurved University",
+  "group": "State universities",
+  "website": "https://graupunjab.org/",
+  "utc": "2026-12-23T20:24:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0251": {
+  "id": "in0251",
+  "name": "Jai Narain Vyas University",
+  "group": "State universities",
+  "website": "http://www.jnvu.co.in/",
+  "utc": "2026-12-23T20:24:42Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0100": {
+  "id": "in0100",
+  "name": "Berhampur University",
+  "group": "State universities",
+  "website": "https://www.buodisha.edu.in/",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0101": {
+  "id": "in0101",
+  "name": "Bhagat Phool Singh Mahila Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://bpsmv.digitaluniversity.ac/",
+  "utc": "2026-12-23T20:24:43Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0259": {
+  "id": "in0259",
+  "name": "Jawaharlal Nehru Technological University",
+  "group": "State universities",
+  "website": "https://jntukucev.ac.in/",
+  "utc": "2026-12-23T20:24:44Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0071": {
+  "id": "in0071",
+  "name": "Andhra University",
+  "group": "State universities",
+  "website": "https://www.andhrauniversity.edu.in/",
+  "utc": "2026-12-23T20:24:37Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0187": {
+  "id": "in0187",
+  "name": "Dr. Ram Manohar Lohia Awadh University",
+  "group": "State universities",
+  "website": "http://www.rmlau.ac.in",
+  "utc": "2026-12-23T20:24:36Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.rmlau.ac.in/New/CentralLibrary.aspx",
+    "text": "Central Library"
+   },
+   {
+    "score": 5,
+    "url": "https://library.rmlauexams.co.in/",
+    "text": "Library Book Search"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.rmlau.ac.in/New/CentralLibrary.aspx",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Dr. Rammanohar Lohia Avadh University",
+  "chars": 40144
+ },
+ "in0313": {
+  "id": "in0313",
+  "name": "Kurukshetra University",
+  "group": "State universities",
+  "website": "http://www.kuk.ac.in",
+  "utc": "2026-12-23T20:24:58Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0285": {
+  "id": "in0285",
+  "name": "Kaushal Vidya Entrepreneurship , Digital and Skill University",
+  "group": "State universities",
+  "website": "https://jhkaushalvedskill.university/",
+  "utc": "2026-12-23T20:24:53Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0196": {
+  "id": "in0196",
+  "name": "G.B.Pant University of Agriculture & Technology",
+  "group": "State universities",
+  "website": "http://www.gbpuat.ac.in",
+  "utc": "2026-12-23T20:24:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0299": {
+  "id": "in0299",
+  "name": "King Georges Medical University",
+  "group": "State universities",
+  "website": "http://www.kgmcindia.edu",
+  "utc": "2026-12-23T20:24:50Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0717": {
+  "id": "in0717",
+  "name": "National Institute of Pharmaceutical Education and Research, Hyderabad",
+  "group": "Institutes of National Importance: specialised",
+  "website": "http://www.niperhyd.ac.in",
+  "utc": "2026-12-23T20:24:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0302": {
+  "id": "in0302",
+  "name": "Kolhan University",
+  "group": "State universities",
+  "website": "http://www.kalhanuniversity.in",
+  "utc": "2026-12-23T20:24:50Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0272": {
+  "id": "in0272",
+  "name": "Kannada University",
+  "group": "State universities",
+  "website": "http://www.kannadauniversity.org",
+  "utc": "2026-12-23T20:24:47Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "http://kannadauniversity.org/english/library-2/",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0244": {
+  "id": "in0244",
+  "name": "Islamic University of Sciences & Technology University",
+  "group": "State universities",
+  "website": "http://www.islamicuniversity.edu.in",
+  "utc": "2026-12-23T20:24:58Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0279": {
+  "id": "in0279",
+  "name": "Karnataka Janapada University",
+  "group": "State universities",
+  "website": "https://www.janapadauniversity.ac.in/",
+  "utc": "2026-12-23T20:25:02Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": -2,
+    "url": "https://sites.google.com/view/kjvvreflibrary/home",
+    "text": "ಡಿಜಿಟಲ್ ರೆಫರೆನ್ಸ್ ಗ್ರಂಥಾಲಯ"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0235": {
+  "id": "in0235",
+  "name": "Indira Gandhi Delhi Technical University for Women",
+  "group": "State universities",
+  "website": "http://www.igdtuw.ac.in",
+  "utc": "2026-12-23T20:24:38Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 1,
+    "url": "https://dpl.gov.in/",
+    "text": "Delhi Public Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0282": {
+  "id": "in0282",
+  "name": "Karnataka Veterinary, Animal & Fisheries Science University",
+  "group": "State universities",
+  "website": "https://www.kvafsu.edu.in/",
+  "utc": "2026-12-23T20:24:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0136": {
+  "id": "in0136",
+  "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+  "group": "State universities",
+  "website": "http://hillagric.ac.in:1003/cskhpau/",
+  "utc": "2026-12-23T20:24:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0308": {
+  "id": "in0308",
+  "name": "Krishna Kanta Handiqui State Open University",
+  "group": "State universities",
+  "website": "http://www.kkhsou.in",
+  "utc": "2026-12-23T20:24:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0317": {
+  "id": "in0317",
+  "name": "Lalit Narayan Mithila University",
+  "group": "State universities",
+  "website": "https://lnmu.ac.in/",
+  "utc": "2026-12-23T20:24:59Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0312": {
+  "id": "in0312",
+  "name": "Kumaun University",
+  "group": "State universities",
+  "website": "http://www.kunainital.ac.in",
+  "utc": "2026-12-23T20:25:00Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0145": {
+  "id": "in0145",
+  "name": "Cochin Unviersity of Science & Technology",
+  "group": "State universities",
+  "website": "https://www.cusat.ac.in",
+  "utc": "2026-12-23T20:24:59Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0318": {
+  "id": "in0318",
+  "name": "Laxminarayan Innovation Technological (LIT) University",
+  "group": "State universities",
+  "website": "https://litu.edu.in/",
+  "utc": "2026-12-23T20:25:02Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0295": {
+  "id": "in0295",
+  "name": "Kerala Veterinary & Animal Sciences University",
+  "group": "State universities",
+  "website": "https://www.kvasu.ac.in/",
+  "utc": "2026-12-23T20:25:03Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0261": {
+  "id": "in0261",
+  "name": "Jawaharlal Nehru Technological University (Kainada)",
+  "group": "State universities",
+  "website": "http://www.jntuk.edu.in",
+  "utc": "2026-12-23T20:24:53Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://jntuk.edu.in/#",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0303": {
+  "id": "in0303",
+  "name": "Konkan Krishi Vidyapeeth",
+  "group": "State universities",
+  "website": "http://www.dbskkv.org",
+  "utc": "2026-12-23T20:25:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.dbskkv.org/student/university-library",
+    "text": "University Library"
+   },
+   {
+    "score": 3,
+    "url": "https://www.dbskkv.org/student/college-library",
+    "text": "College Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.dbskkv.org/student/university-library",
+  "method": "linked from homepage as \"University Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Dr. Balasaheb Sawant Konkan Krishi Vidyapeeth, Dapoli (Agricultural University)",
+  "chars": 8390
+ },
+ "in0163": {
+  "id": "in0163",
+  "name": "Dharanidhar University",
+  "group": "State universities",
+  "website": "https://dduniversity.ac.in/",
+  "utc": "2026-12-23T20:25:01Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0356": {
+  "id": "in0356",
+  "name": "Mahatma Gandhi Divyang University",
+  "group": "State universities",
+  "website": "http://Null",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0353": {
+  "id": "in0353",
+  "name": "Maharshi Panini Sanskrit Evam Vedic Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://http://mpsvvujjain.org",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0372": {
+  "id": "in0372",
+  "name": "Marathi Bhasha Vidyapeeth, Riddhapur, Amravati",
+  "group": "State universities",
+  "website": "http://Null",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0374": {
+  "id": "in0374",
+  "name": "Marwar Medical University",
+  "group": "State universities",
+  "website": "http://Null",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0359": {
+  "id": "in0359",
+  "name": "Mahatma Gandhi University",
+  "group": "State universities",
+  "website": "https://www.mguwb.org.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0384": {
+  "id": "in0384",
+  "name": "Nalanda Open University",
+  "group": "State universities",
+  "website": "http://www.nalandaopenuniversity.com,",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0376": {
+  "id": "in0376",
+  "name": "Maulana Mazharul Haque Arabic & Persian University",
+  "group": "State universities",
+  "website": "http://mmhapu.bih.nic.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0363": {
+  "id": "in0363",
+  "name": "Mahatma Phule Krishi Vidyapeeth",
+  "group": "State universities",
+  "website": "http://www.mpkv.mah.nic.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0343": {
+  "id": "in0343",
+  "name": "Maharana Pratap University of Agriculture & Technology",
+  "group": "State universities",
+  "website": "http://www.mpuat.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0345": {
+  "id": "in0345",
+  "name": "Maharashtra Animal & Fishery Sciences University",
+  "group": "State universities",
+  "website": "http://www.mafsu.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0368": {
+  "id": "in0368",
+  "name": "Mangalore University",
+  "group": "State universities",
+  "website": "http://www.mangaloreuniversity.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0352": {
+  "id": "in0352",
+  "name": "Maharshi Dayanand University",
+  "group": "State universities",
+  "website": "https://www.mdurohtak.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0396": {
+  "id": "in0396",
+  "name": "Navsari Agriculture University",
+  "group": "State universities",
+  "website": "https://nau.in/",
+  "utc": "2026-12-23T20:25:42Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0332": {
+  "id": "in0332",
+  "name": "Maharahtra University of Health Sciences",
+  "group": "State universities",
+  "website": "http://www.muhsnashik.com",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0341": {
+  "id": "in0341",
+  "name": "Maharaja Surajmal Brij University",
+  "group": "State universities",
+  "website": "https://msbrijuniversity.ac.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0370": {
+  "id": "in0370",
+  "name": "Manipur University of Culture",
+  "group": "State universities",
+  "website": "http://www.muc.ac.in",
+  "utc": "2026-12-23T20:25:46Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0378": {
+  "id": "in0378",
+  "name": "Mother Teresa Women's University",
+  "group": "State universities",
+  "website": "https://www.motherteresawomenuniv.ac.in/",
+  "utc": "2026-12-23T20:25:48Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0367": {
+  "id": "in0367",
+  "name": "Mandya University",
+  "group": "State universities",
+  "website": "https://www.mandyauniversity.ac.in/",
+  "utc": "2026-12-23T20:25:54Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0319": {
+  "id": "in0319",
+  "name": "M.B.M. University",
+  "group": "State universities",
+  "website": "https://www.mbm.ac.in/",
+  "utc": "2026-12-23T20:25:45Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0320": {
+  "id": "in0320",
+  "name": "M.P.Bhoj (open) University",
+  "group": "State universities",
+  "website": "http://www.bhojvirtualuniversity.com",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0377": {
+  "id": "in0377",
+  "name": "Mohanlal Sukhadia University",
+  "group": "State universities",
+  "website": "http://www.mlsu.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0290": {
+  "id": "in0290",
+  "name": "Kerala Agricultural Unviersity",
+  "group": "State universities",
+  "website": "http://www.kau.edu",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0350": {
+  "id": "in0350",
+  "name": "Maharishi Balmiki Sanskrit University",
+  "group": "State universities",
+  "website": "https://www.mvsu.ac.in/#/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0193": {
+  "id": "in0193",
+  "name": "Dr. Y.S.R. Horticultural University",
+  "group": "State universities",
+  "website": "https://drysrhu.ap.gov.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0422": {
+  "id": "in0422",
+  "name": "Pt. Bhagwat Dayal Sharma University of Health Sciences",
+  "group": "State universities",
+  "website": "http://'http://www.uhsr.ac.in",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0387": {
+  "id": "in0387",
+  "name": "National Law Institute University",
+  "group": "State universities",
+  "website": "http://www.nliu.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0297": {
+  "id": "in0297",
+  "name": "Khangchendzonga State University (Formerly Sikkim State University)",
+  "group": "State universities",
+  "website": "https://www.ksus.ac.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0314": {
+  "id": "in0314",
+  "name": "Kushabhau Thakre Patrakarita Avam Jansanchar Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://www.ktujm.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0394": {
+  "id": "in0394",
+  "name": "National University of Advanced Legal Studies (NUALS)",
+  "group": "State universities",
+  "website": "http://www.nuals.ac.in",
+  "utc": "2026-12-23T20:25:41Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0203": {
+  "id": "in0203",
+  "name": "Gujarat Ayurveda University",
+  "group": "State universities",
+  "website": "http://www.ayurveduniversity.edu.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0192": {
+  "id": "in0192",
+  "name": "Dr. Y.S.Parmar University of Horticulture & Forestry",
+  "group": "State universities",
+  "website": "http://www.yspuniversity.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0413": {
+  "id": "in0413",
+  "name": "Pandit Sundarlal Sharma (Open) University",
+  "group": "State universities",
+  "website": "http://www.pssou.ac.in",
+  "utc": "2026-12-23T20:25:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0397": {
+  "id": "in0397",
+  "name": "Netaji Subhas Open University",
+  "group": "State universities",
+  "website": "https://www.wbnsou.ac.in/",
+  "utc": "2026-12-23T20:25:58Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0331": {
+  "id": "in0331",
+  "name": "Magadh University",
+  "group": "State universities",
+  "website": "http://www.magadhuniversity.ac.in/",
+  "utc": "2026-12-23T20:25:45Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0170": {
+  "id": "in0170",
+  "name": "Dr. A.P.J. Abdul Kalam Technical University",
+  "group": "State universities",
+  "website": "https://aktu.ac.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0173": {
+  "id": "in0173",
+  "name": "Dr. B. R. Ambedkar University of Social Sciences",
+  "group": "State universities",
+  "website": "https://brauss.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0334": {
+  "id": "in0334",
+  "name": "Maharaja Chhatrasal Bundelkhand Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://mcbu.ac.in/",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://mcbu.ac.in/#",
+    "text": "Central Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0380": {
+  "id": "in0380",
+  "name": "Munger University",
+  "group": "State universities",
+  "website": "https://www.mungeruniversity.ac.in/",
+  "utc": "2026-12-23T20:25:49Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0402": {
+  "id": "in0402",
+  "name": "Nrupathunga University",
+  "group": "State universities",
+  "website": "http://www.nrupathungauniversityblr.ac.in/index.php",
+  "utc": "2026-12-23T20:25:50Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0437": {
+  "id": "in0437",
+  "name": "Rajasthan Technical University",
+  "group": "State universities",
+  "website": "http://www.rtu.ac.in",
+  "utc": "2026-12-23T20:26:03Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0342": {
+  "id": "in0342",
+  "name": "Maharana Partap Horticultural University",
+  "group": "State universities",
+  "website": "https://www.mhu.ac.in/",
+  "utc": "2026-12-23T20:25:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0412": {
+  "id": "in0412",
+  "name": "Pandit S N Shukla University",
+  "group": "State universities",
+  "website": "https://ptsnsuniversity.ac.in/",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0423": {
+  "id": "in0423",
+  "name": "Pt. Ravishankar Shukla University",
+  "group": "State universities",
+  "website": "http://www.prsu.ac.in",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0425": {
+  "id": "in0425",
+  "name": "Punjab Agriculture University",
+  "group": "State universities",
+  "website": "https://www.pau.edu/",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0236": {
+  "id": "in0236",
+  "name": "Indira Gandhi Krishi Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://igkv.ac.in/",
+  "utc": "2026-12-23T20:25:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0416": {
+  "id": "in0416",
+  "name": "Patna University",
+  "group": "State universities",
+  "website": "http://www.patnauniversity.ac.in",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0415": {
+  "id": "in0415",
+  "name": "Patliputra University",
+  "group": "State universities",
+  "website": "http://www.ppup.ac.in/",
+  "utc": "2026-12-23T20:25:57Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0265": {
+  "id": "in0265",
+  "name": "Jiwaji University",
+  "group": "State universities",
+  "website": "http://www.jiwaji.edu",
+  "utc": "2026-12-23T20:25:58Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0242": {
+  "id": "in0242",
+  "name": "International Institute of Information Technology (IIIT)",
+  "group": "State universities",
+  "website": "https://www.iiit-bh.ac.in",
+  "utc": "2026-12-23T20:25:56Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0420": {
+  "id": "in0420",
+  "name": "Prof. Rajendra Singh (Rajju Bhaiya) University (Formerly Allahabad State University)",
+  "group": "State universities",
+  "website": "https://prsuniv.ac.in/",
+  "utc": "2026-12-23T20:26:03Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://prsuniv.ac.in/#",
+    "text": "Central Library"
+   },
+   {
+    "score": -1,
+    "url": "http://heecontent.upsdc.gov.in/Home.aspx",
+    "text": "UP Higher Education Digital Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://prsuniv.ac.in/#",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Prof. Rajendra Singh (Rajju Bhaiya) University, Prayagraj",
+  "chars": 48750
+ },
+ "in0433": {
+  "id": "in0433",
+  "name": "Raj Rishi Bhartrihari Matsya University",
+  "group": "State universities",
+  "website": "https://www.rrbmuniv.ac.in/",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0467": {
+  "id": "in0467",
+  "name": "Sardar Vallabh Bhai Patel University of Agriculture & Technology",
+  "group": "State universities",
+  "website": "http://www.svbpmeerut.ac.in",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0469": {
+  "id": "in0469",
+  "name": "Saurashtra University",
+  "group": "State universities",
+  "website": "http://www.saurashtrauniversity.edu",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0472": {
+  "id": "in0472",
+  "name": "Shaheed Mahendra Karma Vishvidyalaya",
+  "group": "State universities",
+  "website": "http://www.bvvjdp.ac.in",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0270": {
+  "id": "in0270",
+  "name": "Kamdhenu University",
+  "group": "State universities",
+  "website": "https://www.kamdhenuuni.edu.in/",
+  "utc": "2026-12-23T20:26:00Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0267": {
+  "id": "in0267",
+  "name": "Kakatiya University",
+  "group": "State universities",
+  "website": "http://www.kakatiya.ac.in",
+  "utc": "2026-12-23T20:25:59Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0294": {
+  "id": "in0294",
+  "name": "Kerala University of Health Sciences",
+  "group": "State universities",
+  "website": "http://www.kuhs.ac.in",
+  "utc": "2026-12-23T20:26:06Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0436": {
+  "id": "in0436",
+  "name": "Raja Shankar Shah University, Chhindwara",
+  "group": "State universities",
+  "website": "http://cuc.ac.in/",
+  "utc": "2026-12-23T20:26:04Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0424": {
+  "id": "in0424",
+  "name": "Puducherry Technological University",
+  "group": "State universities",
+  "website": "https://www.ptuniv.edu.in/",
+  "utc": "2026-12-23T20:26:06Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0399": {
+  "id": "in0399",
+  "name": "Nilamber-Pitamber University",
+  "group": "State universities",
+  "website": "http://www.npu.ac.in",
+  "utc": "2026-12-23T20:26:03Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://npu.ac.in/#",
+    "text": "Library"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0277": {
+  "id": "in0277",
+  "name": "Karnataka  State Law University",
+  "group": "State universities",
+  "website": "https://kslu.karnataka.gov.in/",
+  "utc": "2026-12-23T20:26:03Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0305": {
+  "id": "in0305",
+  "name": "Krantiguru Shyamji Krishna Verma Kachchh University",
+  "group": "State universities",
+  "website": "http://kskvku.digitaluniversity.ac",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0411": {
+  "id": "in0411",
+  "name": "Pandit Deendayal Upadhyaya Shekhawati University",
+  "group": "State universities",
+  "website": "https://shekhauni.ac.in/",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0458": {
+  "id": "in0458",
+  "name": "Sampurnanand Sanskrit Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://www.ssvv.ac.in/",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0300": {
+  "id": "in0300",
+  "name": "Kodagu University",
+  "group": "State universities",
+  "website": "https://kuk.karnataka.gov.in/en",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0407": {
+  "id": "in0407",
+  "name": "Odisha University of Technology and Research",
+  "group": "State universities",
+  "website": "https://www.cet.edu.in/",
+  "utc": "2026-12-23T20:26:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0306": {
+  "id": "in0306",
+  "name": "Krantisurya Tantya Bhil Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://ktbuniv.ac.in/",
+  "utc": "2026-12-23T20:26:14Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0462": {
+  "id": "in0462",
+  "name": "Sardar Beant Singh State University",
+  "group": "State universities",
+  "website": "http://www.sbssugsp.ac.in/",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0445": {
+  "id": "in0445",
+  "name": "Rajiv Gandhi University of Knowledge Technology",
+  "group": "State universities",
+  "website": "http://www.rgukt.in/",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0391": {
+  "id": "in0391",
+  "name": "National Law University",
+  "group": "State universities",
+  "website": "http://nludelhi.ac.in",
+  "utc": "2026-12-23T20:25:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://nludelhi.ac.in/faculty-type/library-officials/",
+    "text": "Library"
+   },
+   {
+    "score": 5,
+    "url": "https://nludelhi.ac.in/library-justice-t-p-s-chawla-library/",
+    "text": "Library"
+   },
+   {
+    "score": 5,
+    "url": "https://nludelhi.ac.in/#",
+    "text": "Library"
+   },
+   {
+    "score": 5,
+    "url": "https://nludelhi.ac.in/library/library-regulations/",
+    "text": "Library Regulations"
+   },
+   {
+    "score": 5,
+    "url": "https://nludelhi.ac.in/library/library-services-facilities/",
+    "text": "Library Services & Facilities"
+   },
+   {
+    "score": 2,
+    "url": "https://nludelhi.ac.in/nlud-committees/library-committee/",
+    "text": "Library Committee"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0444": {
+  "id": "in0444",
+  "name": "Rajiv Gandhi University of Knowledge Technologies",
+  "group": "State universities",
+  "website": "https://www.rgukt.in/",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0304": {
+  "id": "in0304",
+  "name": "Koppal University",
+  "group": "State universities",
+  "website": "https://universitysolutions.in/kop/index.php",
+  "utc": "2026-12-23T20:26:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0510": {
+  "id": "in0510",
+  "name": "Tamil Nadu Fisheries University",
+  "group": "State universities",
+  "website": "http://www.tnfu.org.in/university/wp/",
+  "utc": "2026-12-23T20:26:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0466": {
+  "id": "in0466",
+  "name": "Sardar Patel University of Police, Security & Criminal Justice",
+  "group": "State universities",
+  "website": "http://www.policeuniversity.ac.in",
+  "utc": "2026-12-23T20:26:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0482": {
+  "id": "in0482",
+  "name": "Shri Mata Vaishno Devi University",
+  "group": "State universities",
+  "website": "http://www.smvdu.net.in",
+  "utc": "2026-12-23T20:26:20Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0364": {
+  "id": "in0364",
+  "name": "Major Dhyanchand Sports University",
+  "group": "State universities",
+  "website": "https://www.sportsuniup.com/",
+  "utc": "2026-12-23T20:26:08Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0452": {
+  "id": "in0452",
+  "name": "Rani Rashmoni Green University(formerly West Bengal Green University.)",
+  "group": "State universities",
+  "website": "http://rrgu.org/",
+  "utc": "2026-12-23T20:26:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0479": {
+  "id": "in0479",
+  "name": "Shri Govind Guru University",
+  "group": "State universities",
+  "website": "https://sggu.ac.in",
+  "utc": "2026-12-23T20:26:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://sggu.ac.in/central-library.php",
+    "text": "Central Library"
+   },
+   {
+    "score": 5,
+    "url": "https://sggu.ac.in/dynamic.php?department_id=19",
+    "text": "Department of Library Science"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://sggu.ac.in/central-library.php",
+  "method": "linked from homepage as \"Central Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Central Library",
+  "chars": 40470
+ },
+ "in0426": {
+  "id": "in0426",
+  "name": "Punjabi University",
+  "group": "State universities",
+  "website": "http://www.punjabiuniversity.ac.in/",
+  "utc": "2026-12-23T20:26:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0410": {
+  "id": "in0410",
+  "name": "Palamuru University",
+  "group": "State universities",
+  "website": "http://www.palamuruuniversity.ac.in",
+  "utc": "2026-12-23T20:25:55Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 5,
+    "url": "https://www.palamuruuniversity.ac.in/p/library",
+    "text": "Student Support"
+   },
+   {
+    "score": 5,
+    "url": "https://www.palamuruuniversity.ac.in/p/university-library",
+    "text": "University Library"
+   },
+   {
+    "score": 5,
+    "url": "https://www.palamuruuniversity.ac.in/p/library-enrichment",
+    "text": "Library Enrichment"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0339": {
+  "id": "in0339",
+  "name": "Maharaja Sriram Chandra Bhanja Deo University(Earlier North Orissa University)",
+  "group": "State universities",
+  "website": "http://www.nou.nic.in",
+  "utc": "2026-12-23T20:26:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0486": {
+  "id": "in0486",
+  "name": "Sidho-Kanho-Birsha University",
+  "group": "State universities",
+  "website": "http://www.skbu.ac.in",
+  "utc": "2026-12-23T20:26:28Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0333": {
+  "id": "in0333",
+  "name": "Maharaja Bir Bikram University",
+  "group": "State universities",
+  "website": "https://mbbuniversity.ac.in/",
+  "utc": "2026-12-23T20:26:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0496": {
+  "id": "in0496",
+  "name": "Sri Konda Laxman Telangana State Horticultural University",
+  "group": "State universities",
+  "website": "http://skltshu.ac.in/",
+  "utc": "2026-12-23T20:26:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0379": {
+  "id": "in0379",
+  "name": "Mumbai University",
+  "group": "State universities",
+  "website": "http://www.mu.ac.in",
+  "utc": "2026-12-23T20:26:33Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0328": {
+  "id": "in0328",
+  "name": "Madhya Pradesh Medical Science University",
+  "group": "State universities",
+  "website": "https://mpmsu.edu.in/",
+  "utc": "2026-12-23T20:26:20Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0487": {
+  "id": "in0487",
+  "name": "Sido Kanhu Murmu University",
+  "group": "State universities",
+  "website": "http://skmu.ac.in/",
+  "utc": "2026-12-23T20:26:35Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 3,
+    "url": "https://skmu.ac.in/#",
+    "text": "Library Catalogue"
+   },
+   {
+    "score": -1,
+    "url": "http://skmu.ac.in/news&announcements",
+    "text": "Programme for Bachelor of Library & Information Science Sem.-II Exam. 2022"
+   },
+   {
+    "score": -1,
+    "url": "https://skmu.ac.in/news&announcements",
+    "text": "Bachelor of Library & Information Science Sem II Examination Routine 2026"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://skmu.ac.in/#",
+  "method": "linked from homepage as \"Library Catalogue\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Sido Kanhu Murmu University, Dumka",
+  "chars": 232606
+ },
+ "in0440": {
+  "id": "in0440",
+  "name": "Rajasthan University of Veterinary & Animal Sciences",
+  "group": "State universities",
+  "website": "https://rajuvas.org/",
+  "utc": "2026-12-23T20:26:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0344": {
+  "id": "in0344",
+  "name": "Maharani Cluster University",
+  "group": "State universities",
+  "website": "https://mcu.karnataka.gov.in/english",
+  "utc": "2026-12-23T20:26:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0493": {
+  "id": "in0493",
+  "name": "Sri Dev Suman Uttarakhand Vishwavidyalaya",
+  "group": "State universities",
+  "website": "http://sdsuv.ac.in/",
+  "utc": "2026-12-23T20:26:31Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0459": {
+  "id": "in0459",
+  "name": "Sanchi University of Buddhist-Indic Studies",
+  "group": "State universities",
+  "website": "http://www.sanchiuniv.edu.in",
+  "utc": "2026-12-23T20:26:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0512": {
+  "id": "in0512",
+  "name": "Tamil Nadu Physical Education and Sports University",
+  "group": "State universities",
+  "website": "https://www.tnpesu.org",
+  "utc": "2026-12-23T20:26:33Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0449": {
+  "id": "in0449",
+  "name": "Rani Awantibai Lodhi Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://ralvv.mponline.gov.in/",
+  "utc": "2026-12-23T20:26:31Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0371": {
+  "id": "in0371",
+  "name": "Manonmaniam Sundarnar University",
+  "group": "State universities",
+  "website": "https://www.msuniv.ac.in/",
+  "utc": "2026-12-23T20:26:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0354": {
+  "id": "in0354",
+  "name": "Mahatam Gandhi Kashi Vidyapeeth",
+  "group": "State universities",
+  "website": "http://www.mgkvp.ac.in",
+  "utc": "2026-12-23T20:26:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0358": {
+  "id": "in0358",
+  "name": "Mahatma Gandhi Udyanikee and Vanikee Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://mguvv.ac.in/",
+  "utc": "2026-12-23T20:26:31Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0531": {
+  "id": "in0531",
+  "name": "Thiruvalluvar University",
+  "group": "State universities",
+  "website": "https://www.tvu.edu.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0536": {
+  "id": "in0536",
+  "name": "U.P.King George's University of Dental Sciences",
+  "group": "State universities",
+  "website": "http://www.kgmcindia.edu/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0521": {
+  "id": "in0521",
+  "name": "The Bengal Engineering & Science University",
+  "group": "State universities",
+  "website": "http://www.becs.ac.in",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0555": {
+  "id": "in0555",
+  "name": "Uttarakhand State Sports University",
+  "group": "State universities",
+  "website": "http://NA",
+  "utc": "2026-12-23T20:27:06Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0504": {
+  "id": "in0504",
+  "name": "Srimanta Sankaradeva University of Health Sciences",
+  "group": "State universities",
+  "website": "http://ssuhs.in",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0514": {
+  "id": "in0514",
+  "name": "Tamil University",
+  "group": "State universities",
+  "website": "https://www.tamiluniversity.ac.in",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0509": {
+  "id": "in0509",
+  "name": "T.M. Bhagalpur University",
+  "group": "State universities",
+  "website": "http://www.tmbu.org",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0528": {
+  "id": "in0528",
+  "name": "The Tamil Nadu Dr.J Jayalalithaa Music and Fine Arts University",
+  "group": "State universities",
+  "website": "https://tnjjmfau.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0548": {
+  "id": "in0548",
+  "name": "Utkal University",
+  "group": "State universities",
+  "website": "http://www.utkaluniversity.ac.in",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0571": {
+  "id": "in0571",
+  "name": "Vinoba Bhave University",
+  "group": "State universities",
+  "website": "http://www.vbu.co.in",
+  "utc": "2026-12-23T20:27:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0522": {
+  "id": "in0522",
+  "name": "THe Dr. Sarvepalli Radhakrishnan Rajasthan Ayurved University",
+  "group": "State universities",
+  "website": "https://dsrrauexam.org/",
+  "utc": "2026-12-23T20:27:11Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0357": {
+  "id": "in0357",
+  "name": "Mahatma Gandhi Rural Development and Panchayat Raj University",
+  "group": "State universities",
+  "website": "https://ksrdpru.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": -2,
+    "url": "https://sites.google.com/view/ksrdpru-library/home",
+    "text": "ಕೇಂದ್ರ ಗ್ರಂಥಾಲಯ"
+   },
+   {
+    "score": -5,
+    "url": "https://mgrdpru.ac.in/wp-content/uploads/2026/06/Library-Information-Science-Application-Form-2025-26.docx",
+    "text": "ಅರ್ಜಿ ನಮೂನೆ"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0576": {
+  "id": "in0576",
+  "name": "West Bengal University of Teachers, Training, Education Planning and Administration",
+  "group": "State universities",
+  "website": "https://www.wbuttepa.ac.in/",
+  "utc": "2026-12-23T20:27:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0491": {
+  "id": "in0491",
+  "name": "Sports University of Haryana",
+  "group": "State universities",
+  "website": "https://www.suoh.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0550": {
+  "id": "in0550",
+  "name": "Uttar Banga Krishi Vishwavidyalaya",
+  "group": "State universities",
+  "website": "https://www.ubkv.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "candidates": [
+   {
+    "score": 8,
+    "url": "https://www.ubkv.ac.in/library/",
+    "text": "Library"
+   }
+  ],
+  "status": "captured",
+  "library_url": "https://www.ubkv.ac.in/library/",
+  "method": "linked from homepage as \"Library\" (read through the reader)",
+  "library_status": 200,
+  "library_title": "Library – Uttar Banga Krishi Viswavidyalaya",
+  "chars": 23824
+ },
+ "in0499": {
+  "id": "in0499",
+  "name": "Sri Sri Aniruddhdeva Sports University",
+  "group": "State universities",
+  "website": "http://www.sasu.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0527": {
+  "id": "in0527",
+  "name": "The Sanskrit College and University",
+  "group": "State universities",
+  "website": "https://www.sanskritcollegeanduniversity.org.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0532": {
+  "id": "in0532",
+  "name": "Thunchath Ezhuthachan Malayalam University",
+  "group": "State universities",
+  "website": "http://malayalamuniversity.edu.in/en/",
+  "utc": "2026-12-23T20:27:16Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0502": {
+  "id": "in0502",
+  "name": "Sri Venkateswara Vedic University",
+  "group": "State universities",
+  "website": "http://www.svvedicuniversity.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0400": {
+  "id": "in0400",
+  "name": "Nizam's Institute of Medical Sciences",
+  "group": "State universities",
+  "website": "http://www.nims.edu.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0564": {
+  "id": "in0564",
+  "name": "Veeranari Chakali Ilamma Women's University",
+  "group": "State universities",
+  "website": "https://www.oucwkoti.ac.in/",
+  "utc": "2026-12-23T20:27:21Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 403"
+ },
+ "in0403": {
+  "id": "in0403",
+  "name": "Odia University",
+  "group": "State universities",
+  "website": "https://odiauniversity.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0542": {
+  "id": "in0542",
+  "name": "University of Horticultural Sciences",
+  "group": "State universities",
+  "website": "https://www.uhsbagalkot.edu.in",
+  "utc": "2026-12-23T20:27:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0461": {
+  "id": "in0461",
+  "name": "Sant Gahira Guru Vishwavidyalaya (formerly Sarguja University)",
+  "group": "State universities",
+  "website": "https://www.sggcg.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0409": {
+  "id": "in0409",
+  "name": "P. V. Narsimha Rao Telangana Veterinary University",
+  "group": "State universities",
+  "website": "https://www.tsvu.nic.in",
+  "utc": "2026-12-23T20:27:06Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0497": {
+  "id": "in0497",
+  "name": "Sri krishnadevaraya University",
+  "group": "State universities",
+  "website": "http://skuniversity.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0455": {
+  "id": "in0455",
+  "name": "Rayalaseema University",
+  "group": "State universities",
+  "website": "https://www.rayalaseemauniversity.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0507": {
+  "id": "in0507",
+  "name": "Swami Shukdevanand University, Shahjahanpur",
+  "group": "State universities",
+  "website": "https://www.ssuniversity.ac.in/",
+  "utc": "2026-12-23T20:27:07Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0552": {
+  "id": "in0552",
+  "name": "Uttarakhand Ayurved University",
+  "group": "State universities",
+  "website": "http://www.uau.ac.in",
+  "utc": "2026-12-23T20:27:09Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0405": {
+  "id": "in0405",
+  "name": "Odisha University Of Agriculture & Technology",
+  "group": "State universities",
+  "website": "https://ouat.ac.in/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0549": {
+  "id": "in0549",
+  "name": "Utkal University of Culture",
+  "group": "State universities",
+  "website": "http://www.uuc.ac.in",
+  "utc": "2026-12-23T20:27:10Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0457": {
+  "id": "in0457",
+  "name": "Sambalpur University",
+  "group": "State universities",
+  "website": "https://www.suniv.ac.in/",
+  "utc": "2026-12-23T20:27:13Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0523": {
+  "id": "in0523",
+  "name": "The Maharaja Bhupinder Singh Punjab Sports University",
+  "group": "State universities",
+  "website": "https://mbspsu.ac.in/en/",
+  "utc": "2026-12-23T20:27:05Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 200"
+ },
+ "in0406": {
+  "id": "in0406",
+  "name": "Odisha University of Health Sciences",
+  "group": "State universities",
+  "website": "https://www.ouhs.ac.in/",
+  "utc": "2026-12-23T20:27:06Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0577": {
+  "id": "in0577",
+  "name": "Yashwant Rao Chavan Maharashtra Open University",
+  "group": "State universities",
+  "website": "https://www.ycmou.ac.in/",
+  "utc": "2026-12-23T20:27:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0421": {
+  "id": "in0421",
+  "name": "Professor Jayashankar Telangana State Agricultural University",
+  "group": "State universities",
+  "website": "http://www.pjtsau.edu.in",
+  "utc": "2026-12-23T20:27:15Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0579": {
+  "id": "in0579",
+  "name": "Young India Skills University",
+  "group": "State universities",
+  "website": "https://yisu.in/",
+  "utc": "2026-12-23T20:27:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0525": {
+  "id": "in0525",
+  "name": "The Rajasthan University of Veterinary and Animal Sciences (Jobner) Jaipur",
+  "group": "State universities",
+  "website": "https://rajuvas.ac.in/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0435": {
+  "id": "in0435",
+  "name": "Raja Mansingh Tomar Music & Arts University",
+  "group": "State universities",
+  "website": "http://rmtmusicandartsuniversity.com/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0432": {
+  "id": "in0432",
+  "name": "Raiganj University",
+  "group": "State universities",
+  "website": "http://raiganjuniversity.ac.in/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0530": {
+  "id": "in0530",
+  "name": "The West Bengal University of Health Sciences",
+  "group": "State universities",
+  "website": "https://wbuhs.ac.in/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0439": {
+  "id": "in0439",
+  "name": "Rajasthan University of Health Sciences",
+  "group": "State universities",
+  "website": "http://www.ruhsraj.org",
+  "utc": "2026-12-23T20:27:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0573": {
+  "id": "in0573",
+  "name": "Warana University",
+  "group": "State universities",
+  "website": "https://waranauniversity.org/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0559": {
+  "id": "in0559",
+  "name": "Veer Chandra Singh Garhwali Uttarakhand University of Horticulture & Forestry",
+  "group": "State universities",
+  "website": "https://www.uuhf.ac.in/",
+  "utc": "2026-12-23T20:27:23Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0572": {
+  "id": "in0572",
+  "name": "Vishvakarma Skills University",
+  "group": "State universities",
+  "website": "https://vsuraj.ac.in/",
+  "utc": "2026-12-23T20:27:25Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [],
+  "status": "library_page_not_found"
+ },
+ "in0438": {
+  "id": "in0438",
+  "name": "Rajasthan University",
+  "group": "State universities",
+  "website": "https://www.uniraj.ac.in/",
+  "utc": "2026-12-23T20:27:21Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0539": {
+  "id": "in0539",
+  "name": "University of Agricultural Sciences Dharwad",
+  "group": "State universities",
+  "website": "http://www.uasd.edu",
+  "utc": "2026-12-23T20:27:26Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0562": {
+  "id": "in0562",
+  "name": "Veer Surendra Sai Institute of Medical Science and Research",
+  "group": "State universities",
+  "website": "http://www.vimsar.ac.in/",
+  "utc": "2026-12-23T20:27:25Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0540": {
+  "id": "in0540",
+  "name": "University of Agricultural Sciences, Mandya",
+  "group": "State universities",
+  "website": "https://uasmandya.co.in/",
+  "utc": "2026-12-23T20:27:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0574": {
+  "id": "in0574",
+  "name": "West Bengal State University",
+  "group": "State universities",
+  "website": "http://www.wbsubregistration.org",
+  "utc": "2026-12-23T20:27:21Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "candidates": [
+   {
+    "score": 4,
+    "url": "https://wbsu.ac.in/web/library/",
+    "text": "Library"
+   },
+   {
+    "score": -2,
+    "url": "https://wbsu.ac.in/web/librarian/",
+    "text": "Librarian"
+   },
+   {
+    "score": -2,
+    "url": "https://wbsu.ac.in/web/events/brochure-of-national-seminar/",
+    "text": "National Seminar organized by Central Library & Department of Library and Inform"
+   }
+  ],
+  "status": "library_page_not_found"
+ },
+ "in0503": {
+  "id": "in0503",
+  "name": "Sri Venkateswara Veterinary University",
+  "group": "State universities",
+  "website": "https://www.svvu.edu.in/",
+  "utc": "2026-12-23T20:27:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0515": {
+  "id": "in0515",
+  "name": "Tamilnadu Agricultural University",
+  "group": "State universities",
+  "website": "http://www.tnau.ac.in",
+  "utc": "2026-12-23T20:27:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0441": {
+  "id": "in0441",
+  "name": "Rajendra University",
+  "group": "State universities",
+  "website": "https://rajendrauniversity.ac.in/",
+  "utc": "2026-12-23T20:27:33Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0544": {
+  "id": "in0544",
+  "name": "University of Ladakh",
+  "group": "State universities",
+  "website": "https://uol.ac.in/",
+  "utc": "2026-12-23T20:27:34Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0556": {
+  "id": "in0556",
+  "name": "Uttarakhand Technical University",
+  "group": "State universities",
+  "website": "http://www.uktech.ac.in",
+  "utc": "2026-12-23T20:27:34Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0500": {
+  "id": "in0500",
+  "name": "Sri Venkateswara Institute of Medical Sciences",
+  "group": "State universities",
+  "website": "https://svimstpt.ap.nic.in/",
+  "utc": "2026-12-23T20:27:28Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0508": {
+  "id": "in0508",
+  "name": "Swarnim Gujarat Sports University",
+  "group": "State universities",
+  "website": "https://sgsu.gujarat.gov.in/",
+  "utc": "2026-12-23T20:27:22Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0131": {
+  "id": "in0131",
+  "name": "Chandra Shekhar Azad University of Agriculture & Technology",
+  "group": "State universities",
+  "website": "http://www.csauk.ac.in",
+  "utc": "2026-12-23T20:27:40Z",
+  "reader": "r.jina.ai",
+  "prev_status": "library_page_not_found",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0565": {
+  "id": "in0565",
+  "name": "Vesveswaraiah Technological University",
+  "group": "State universities",
+  "website": "http://www.vtu.ac.in",
+  "utc": "2026-12-23T20:27:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader None"
+ },
+ "in0558": {
+  "id": "in0558",
+  "name": "Veer Bahadur Singh Purvanchal University",
+  "group": "State universities",
+  "website": "http://www.vbspu.ac.in/index",
+  "utc": "2026-12-23T20:27:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0568": {
+  "id": "in0568",
+  "name": "Vikram Dev University, Jeypore",
+  "group": "State universities",
+  "website": "https://www.vikramdevuniversity.ac.in/",
+  "utc": "2026-12-23T20:27:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0570": {
+  "id": "in0570",
+  "name": "Vikrama Simhapuri University",
+  "group": "State universities",
+  "website": "https://vsu.ac.in/",
+  "utc": "2026-12-23T20:27:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0560": {
+  "id": "in0560",
+  "name": "Veer Kunwar Singh University",
+  "group": "State universities",
+  "website": "https://vksu.ac.in/",
+  "utc": "2026-12-23T20:27:39Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0506": {
+  "id": "in0506",
+  "name": "Swami Ramanand Teerth Marathwada University",
+  "group": "State universities",
+  "website": "http://www.srtmun.org",
+  "utc": "2026-12-23T20:27:30Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0747": {
+  "id": "in0747",
+  "name": "Prime Ministers' Museum and Library",
+  "group": "National and state library bodies",
+  "website": "http://www.nehrumemorial.nic.in/en/",
+  "utc": "2026-12-23T20:29:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0748": {
+  "id": "in0748",
+  "name": "The Asiatic Society",
+  "group": "National and state library bodies",
+  "website": "https://www.asiaticsocietykolkata.org/",
+  "utc": "2026-12-23T20:29:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0750": {
+  "id": "in0750",
+  "name": "Harekrushna Mahtab State Library",
+  "group": "National and state library bodies",
+  "website": "http://hkmsl.gov.in/",
+  "utc": "2026-12-23T20:29:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0745": {
+  "id": "in0745",
+  "name": "Saraswathi Mahal Library",
+  "group": "National and state library bodies",
+  "website": "https://www.tmssmlibrary.com",
+  "utc": "2026-12-23T20:29:17Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0746": {
+  "id": "in0746",
+  "name": "Khuda Bakhsh Oriental Library",
+  "group": "National and state library bodies",
+  "website": "http://kblibrary.bih.nic.in/",
+  "utc": "2026-12-23T20:29:19Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0742": {
+  "id": "in0742",
+  "name": "Delhi Public Library",
+  "group": "National and state library bodies",
+  "website": "http://www.dpl.gov.in",
+  "utc": "2026-12-23T20:29:18Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0749": {
+  "id": "in0749",
+  "name": "Raja Rammohun Roy Library Foundation",
+  "group": "National and state library bodies",
+  "website": "http://rrrlf.gov.in/",
+  "utc": "2026-12-23T20:29:19Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0751": {
+  "id": "in0751",
+  "name": "Connemara Public Library",
+  "group": "National and state library bodies",
+  "website": "http://www.connemarapubliclibrarychennai.com/",
+  "utc": "2026-12-23T20:29:21Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ },
+ "in0752": {
+  "id": "in0752",
+  "name": "State Central Library, Kerala",
+  "group": "National and state library bodies",
+  "website": "http://www.statelibrary.kerala.gov.in/",
+  "utc": "2026-12-23T20:29:32Z",
+  "reader": "r.jina.ai",
+  "prev_status": "homepage_unreachable",
+  "status": "homepage_unreachable",
+  "error": "reader 422"
+ }
+}

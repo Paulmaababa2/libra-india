@@ -1,0 +1,1742 @@
+{
+"in0278": {
+"q": "Karnataka State Open University",
+"hit": {
+"lat": 12.3158617,
+"lon": 76.6240981,
+"name": "Karnataka State Open University, Hunsur Road, Jayalakshmipuram, Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570006, India",
+"cls": "amenity/university"
+}
+},
+"in0333": {
+"q": "Maharaja Bir Bikram University",
+"hit": null
+},
+"in0363": {
+"q": "Mahatma Phule Krishi Vidyapeeth",
+"hit": {
+"lat": 19.3491448,
+"lon": 74.6461052,
+"name": "Mahatma Phule Krishi Vidyapeeth Rahuri, NH160, Rahuri, Ahilyanagar District, Maharashtra, 413705, India",
+"cls": "building/yes"
+}
+},
+"in0371": {
+"q": "Manonmaniam Sundarnar University",
+"hit": null
+},
+"in0418": {
+"q": "Potti Sreeramulu Telugu University",
+"hit": {
+"lat": 17.3952931,
+"lon": 78.469949,
+"name": "Potti Sreeramulu Telugu University, NH44;NH65;NH163, Nampally, Ward 75 Red Hills, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, 500001, India",
+"cls": "building/university"
+}
+},
+"in0443": {
+"q": "Rajiv Gandhi University of Health Science",
+"hit": null
+},
+"in0475": {
+"q": "Sher-e-Kashmir University of Agricultural Science & Technology Jammu",
+"hit": null
+},
+"in0478": {
+"q": "Shree Somnath Sanskrit University",
+"hit": null
+},
+"in0489": {
+"q": "Smt. Nathibai Damodar Thackersey Women's University",
+"hit": null
+},
+"in0521": {
+"q": "The Bengal Engineering & Science University",
+"hit": null
+},
+"in0529": {
+"q": "The West Bengal National University of Juridical Science",
+"hit": null
+},
+"in0586": {
+"q": "Indian Institute of Technology Goa",
+"hit": {
+"lat": 15.4232905,
+"lon": 73.9789313,
+"name": "Indian Institute of Technology Goa, Workshop Road, Mardol, Veling, Ponda, South Goa, Goa, 403404, India",
+"cls": "amenity/college"
+}
+},
+"in0589": {
+"q": "Indian Institute of Technology Jammu",
+"hit": {
+"lat": 32.8022368,
+"lon": 74.8913825,
+"name": "Indian Institute of Technology Jammu, Nargota Bypass, Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+"cls": "amenity/university"
+}
+},
+"in0590": {
+"q": "Indian Institute of Technology (ISM) Dhanbad",
+"hit": null
+},
+"in0594": {
+"q": "Indian Institute of Technology Bombay",
+"hit": {
+"lat": 19.1326186,
+"lon": 72.9149702,
+"name": "Indian Institute of Technology Bombay, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India",
+"cls": "amenity/university"
+}
+},
+"in0598": {
+"q": "Indian Institute of Technology Madras",
+"hit": {
+"lat": 12.9941561,
+"lon": 80.2366826,
+"name": "Indian Institute of Technology - Madras, Adayar, Ward 174, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Guindy, Chennai District, Tamil Nadu, 600036, India",
+"cls": "amenity/university"
+}
+},
+"in0600": {
+"q": "Indian Institute of Technology (BHU) Varanasi",
+"hit": {
+"lat": 25.2621544,
+"lon": 82.9925896,
+"name": "Indian Institute of Technology (BHU), Civil Engineering Road, Kashipuram, Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+"cls": "amenity/university"
+}
+},
+"in0601": {
+"q": "Indian Institute of Technology Roorkee",
+"hit": {
+"lat": 29.8661656,
+"lon": 77.8957348,
+"name": "Indian Institute of Technology Roorkee, ECE circle, Roorkee, Haridwar, Uttarakhand, 247667, India",
+"cls": "amenity/university"
+}
+},
+"in0607": {
+"q": "Indian Institute of Management Calcutta",
+"hit": {
+"lat": 22.4440967,
+"lon": 88.3017146,
+"name": "Indian Institute of Management Calcutta, Diamond Harbour Road, Sarmaster Chak, Kolkata, Greater Kolkata, Thakurpukur Maheshtala, South 24 Parganas, West Bengal, 700104, India",
+"cls": "amenity/college"
+}
+},
+"in0609": {
+"q": "Indian Institute of Management Jammu",
+"hit": {
+"lat": 32.8213934,
+"lon": 74.8874457,
+"name": "Indian Institute of Management, Jammu, Nargota Bypass, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India",
+"cls": "amenity/university"
+}
+},
+"in0618": {
+"q": "Indian Institute of Management Shilliong",
+"hit": null
+},
+"in0623": {
+"q": "Indian Institute of Management Mumbai",
+"hit": null
+},
+"in0635": {
+"q": "Indian Institute of Information Technology Kalyani",
+"hit": {
+"lat": 22.9571611,
+"lon": 88.4364066,
+"name": "IIIT Kalyani, Kalyani-Barrackpur expressway, A-5, Kalyani City, Greater Kolkata, Kalyani, Nadia, West Bengal, 741235, India",
+"cls": "amenity/university"
+}
+},
+"in0639": {
+"q": "Indian Institute of Information Technology Manipur",
+"hit": null
+},
+"in0644": {
+"q": "Indian Institute of Information Technology Sonepat",
+"hit": null
+},
+"in0645": {
+"q": "Indian Institute of Information Technology Sri City",
+"hit": {
+"lat": 13.5549362,
+"lon": 80.0272631,
+"name": "Indian Institute of Information Technology, Sri City, Palm Drive, Thondur, Matterimetta, Varadaiahpalem Mandal, Tirupati District, Andhra Pradesh, 517646, India",
+"cls": "amenity/university"
+}
+},
+"in0648": {
+"q": "Indian Institute of Information Technology Una",
+"hit": {
+"lat": 31.4813182,
+"lon": 76.190323,
+"name": "Indian Institute of Information Technology, Una, NH503A, Una, Himachal Pradesh, 177209, India",
+"cls": "amenity/university"
+}
+},
+"in0665": {
+"q": "All India Institute of Medical Sciences Kalyani",
+"hit": {
+"lat": 22.9755144,
+"lon": 88.5297408,
+"name": "All India Institute of Medical Sciences, Kalyani, Kalyani Road, Greater Kolkata, Kalyani, Nadia, West Bengal, 741245, India",
+"cls": "amenity/university"
+}
+},
+"in0675": {
+"q": "All India Institute of Medical Sciences Vijaypur",
+"hit": {
+"lat": 32.5646759,
+"lon": 75.0361262,
+"name": "All India Institute of Medical Sciences, Jammu, NH44, Vijaypur, Samba, Samba district, Jammu and Kashmir, 184120, India",
+"cls": "amenity/university"
+}
+},
+"in0678": {
+"q": "National Institute of Technology Sikkim",
+"hit": null
+},
+"in0680": {
+"q": "National Institute of Technology Srinagar",
+"hit": {
+"lat": 34.1244218,
+"lon": 74.841641,
+"name": "National Institute of Technology, Srinagar, Dargah Road, Hafiz Bagh, Mallabagh, سرينغر, Srinagar, Jammu and Kashmir, 190006, India",
+"cls": "amenity/university"
+}
+},
+"in0682": {
+"q": "National Institute of Technology Uttarakhand",
+"hit": null
+},
+"in0689": {
+"q": "National Institute of Technology Andhra Pradesh",
+"hit": {
+"lat": 16.8332103,
+"lon": 81.5300068,
+"name": "National Institute of Technology Andhra Pradesh, MDR0153, Tadepalligudem Urban, Karri Satyavathi Nagar, Tadepallegudem, Tadepalligudem Mandal, West Godavari District, Andhra Pradesh, 534101, India",
+"cls": "amenity/college"
+}
+},
+"in0690": {
+"q": "National Institute of Technology Arunachal Pradesh",
+"hit": {
+"lat": 27.0418324,
+"lon": 93.4639568,
+"name": "National Institute of Technology, Arunachal Pradesh, Jote, Sangdupota Basar Nello Circle, Papum Pare, Arunachal Pradesh, India",
+"cls": "amenity/college"
+}
+},
+"in0691": {
+"q": "National Institute of Technology Calicut",
+"hit": {
+"lat": 11.32158,
+"lon": 75.934214,
+"name": "National Institute of Technology Calicut, Kattangal-Koduvally Road, Kallanthod, Kattangal, Kozhikode, Kerala, 673601, India",
+"cls": "amenity/university"
+}
+},
+"in0694": {
+"q": "National Institute of Technology Goa",
+"hit": {
+"lat": 15.1678002,
+"lon": 74.0146192,
+"name": "National Institute of Technology Goa, NH66, Cuncolim, Salcete, South Goa, Goa, 403703, India",
+"cls": "amenity/university"
+}
+},
+"in0697": {
+"q": "National Institute of Technology Karnataka",
+"hit": {
+"lat": 13.011191,
+"lon": 74.7960578,
+"name": "National Institute of Technology, Karnataka, NH66, Surathkal, Mangaluru taluk, Dakshina Kannada, Karnataka, 575014, India",
+"cls": "amenity/college"
+}
+},
+"in0699": {
+"q": "National Institute of Technology Manipur",
+"hit": {
+"lat": 24.8314984,
+"lon": 93.9125767,
+"name": "National Institute of Technology, Manipur, Thangmeiband Watham Leirak, Lamphelpat, Imphal, Lamphelpat, Imphal West, Manipur, 795001, India",
+"cls": "amenity/university"
+}
+},
+"in0700": {
+"q": "National Institute of Technology Meghalaya",
+"hit": {
+"lat": 25.5737229,
+"lon": 91.8942209,
+"name": "National Institute Of Technology Meghalaya, Gordon Road, Laitumkhrah, Shillong, East Khasi Hills, Meghalaya, 793003, India",
+"cls": "office/educational_institution"
+}
+},
+"in0701": {
+"q": "National Institute of Technology Mizoram",
+"hit": {
+"lat": 23.7539393,
+"lon": 92.7409744,
+"name": "National Institute of Electronics & Information Technology(NIELIT), NH6, Aizawl, Tlangnuam, Aizawl, Mizoram, 796017, India",
+"cls": "building/college"
+}
+},
+"in0702": {
+"q": "National Institute of Technology Nagaland",
+"hit": null
+},
+"in0704": {
+"q": "National Institute of Technology Puducherry",
+"hit": {
+"lat": 10.9901791,
+"lon": 79.8444169,
+"name": "National Institute of Technology Puducherry , karaikal, East Coast Road, Nehru Nagar, Karaikal Taluk, Karaikal, Puducherry, 609609, India",
+"cls": "amenity/college"
+}
+},
+"in0708": {
+"q": "National Institute of Design Andhra Pradesh",
+"hit": {
+"lat": 16.498648,
+"lon": 80.4936504,
+"name": "National Institute of Design, Andhra Pradesh, N11, Ainavolu, Amaravati, Andhra Pradesh Capital Region Development Authority, Thullur Mandal, Guntur District, Andhra Pradesh, 522237, India",
+"cls": "building/university"
+}
+},
+"in0709": {
+"q": "National Institute of Design Assam",
+"hit": null
+},
+"in0710": {
+"q": "National Institute of Design Haryana",
+"hit": null
+},
+"in0711": {
+"q": "National Institute of Design Madhya Pradesh",
+"hit": null
+},
+"in0712": {
+"q": "National Institute of Food Technology Entrepreneurship and Management Sonepat",
+"hit": null
+},
+"in0721": {
+"q": "School of Planning and Architecture",
+"hit": null
+},
+"in0722": {
+"q": "School of Planning and Architecture",
+"hit": {
+"lat": 28.6288408,
+"lon": 77.2458812,
+"name": "School of Planning and Architecture, 4, Indraprastha Marg, Indraprastha Estate, Central, Delhi, South East Delhi, Delhi, 110002, India",
+"cls": "amenity/university"
+}
+},
+"in0723": {
+"q": "School of Planning and Architecture",
+"hit": null
+},
+"in0724": {
+"q": "National Institute of Mental Health and Neurosciences",
+"hit": {
+"lat": 12.9374894,
+"lon": 77.594142,
+"name": "National Institute of Mental Health and NeuroSciences, 8th Main Road, Canara Bank Colony, Jayanagar East, BHEL Ward, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+"cls": "amenity/university"
+}
+},
+"in0725": {
+"q": "Postgraduate Institute of Medical Education and Research",
+"hit": {
+"lat": 30.7643681,
+"lon": 76.7762778,
+"name": "Postgraduate Institute of Medical Education and Research (PGIMER), Madhya Marg, Ward 2, Chandigarh, 160012, India",
+"cls": "amenity/hospital"
+}
+},
+"in0726": {
+"q": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+"hit": null
+},
+"in0727": {
+"q": "Jawaharlal Institute of Postgraduate Medical Education and Research",
+"hit": null
+},
+"in0728": {
+"q": "The Asiatic Society",
+"hit": {
+"lat": 22.5549391,
+"lon": 88.3510906,
+"name": "Old Building of the Asiatic Society, Park Street, Dharmatala, Kolkata, Greater Kolkata, Kolkata, West Bengal, 700016, India",
+"cls": "building/yes"
+}
+},
+"in0729": {
+"q": "Indian Institute of Engineering Science and Technology Shibpur",
+"hit": {
+"lat": 22.555057,
+"lon": 88.3058486,
+"name": "Indian Institute of Engineering Science and Technology, Shibpur, Hamilton Avenue, Shibpur, Haora, Greater Kolkata, Howrah, West Bengal, 711103, India",
+"cls": "amenity/university"
+}
+},
+"in0730": {
+"q": "Dakshina Bharat Hindi Prachar Sabha",
+"hit": null
+},
+"in0731": {
+"q": "Kalakshetra Foundation",
+"hit": {
+"lat": 12.9885742,
+"lon": 80.2624333,
+"name": "Kalakshetra Foundation, Anna Street, Sriram Nagar, Ward 181, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Velachery, Chennai District, Tamil Nadu, 600041, India",
+"cls": "amenity/arts_centre"
+}
+},
+"in0732": {
+"q": "Indian Statistical Institute",
+"hit": {
+"lat": 22.6477969,
+"lon": 88.3766405,
+"name": "Indian Statistical Institute Kolkata, 203, Barrackpore Trunk Road, Dunlop, Kolkata, Greater Kolkata, Barrackpur - II, Kolkata, West Bengal, 700108, India",
+"cls": "amenity/college"
+}
+},
+"in0733": {
+"q": "Academy of Scientific and Innovative Research",
+"hit": null
+},
+"in0734": {
+"q": "Footwear Design and Development Institute",
+"hit": null
+},
+"in0735": {
+"q": "India International Arbitration Centre",
+"hit": null
+},
+"in0736": {
+"q": "Rajiv Gandhi National Institute of Youth Development",
+"hit": {
+"lat": 12.9805498,
+"lon": 79.9584799,
+"name": "Rajiv Gandhi National Institute of Youth Development, NH48, Sriperumbudur NH4 Toll Plaza, Pennalur, Chennai Metropolitan Area, Sriperumbudur, Kanchipuram, Tamil Nadu, 602026, India",
+"cls": "amenity/college"
+}
+},
+"in0737": {
+"q": "Regional Centre for Biotechnology",
+"hit": {
+"lat": 28.4047808,
+"lon": 77.2539088,
+"name": "Regional Centre for Biotechnology, Faridabad-Gurgaon Road, Badkhal, Faridabad, Haryana, 121001, India",
+"cls": "office/research"
+}
+},
+"in0739": {
+"q": "Tribhuvan Sahkari University",
+"hit": null
+},
+"in0740": {
+"q": "Indian Institute of Petroleum and Energy",
+"hit": {
+"lat": 17.8305734,
+"lon": 83.0855033,
+"name": "Indian Institute of Petroleum and Energy, Vangali, Sabbavaram Mandal, Anakapalli District, Andhra Pradesh, 531035, India",
+"cls": "amenity/university"
+}
+},
+"in0741": {
+"q": "Central Reference Library",
+"hit": null
+},
+"in0743": {
+"q": "National Library of India",
+"hit": null
+},
+"in0744": {
+"q": "Raza Library",
+"hit": null
+},
+"in0745": {
+"q": "Saraswathi Mahal Library",
+"hit": null
+},
+"in0746": {
+"q": "Khuda Bakhsh Oriental Library",
+"hit": {
+"lat": 25.6193468,
+"lon": 85.1625802,
+"name": "Khuda Bakhsh Oriental Public Library, Ashok Raj Path, Rajendra Nagar, Danapur, Patna, Patna Rural, Patna, Bihar, 800004, India",
+"cls": "amenity/library"
+}
+},
+"in0747": {
+"q": "Prime Ministers' Museum and Library",
+"hit": null
+},
+"in0748": {
+"q": "The Asiatic Society",
+"hit": {
+"lat": 22.5549391,
+"lon": 88.3510906,
+"name": "Old Building of the Asiatic Society, Park Street, Dharmatala, Kolkata, Greater Kolkata, Kolkata, West Bengal, 700016, India",
+"cls": "building/yes"
+}
+},
+"in0749": {
+"q": "Raja Rammohun Roy Library Foundation",
+"hit": null
+},
+"in0750": {
+"q": "Harekrushna Mahtab State Library",
+"hit": null
+},
+"in0751": {
+"q": "Connemara Public Library",
+"hit": null
+},
+"in0752": {
+"q": "State Central Library Kerala",
+"hit": {
+"lat": 8.5063907,
+"lon": 76.9522663,
+"name": "State Central Library, LMS-Palayam MAHATHMAGANDHI ROAD, Palayam, Thiruvananthapuram, Kerala, 695033, India",
+"cls": "amenity/library"
+}
+},
+"in0753": {
+"q": "Goa Central Library",
+"hit": {
+"lat": 15.4218773,
+"lon": 73.9784356,
+"name": "Central Library, Workshop Road, Mardol, Veling, Ponda, South Goa, Goa, 403404, India",
+"cls": "amenity/library"
+}
+},
+"in0754": {
+"q": "Central Secretariat Library",
+"hit": null
+},
+"in0756": {
+"q": "NASSDOC Indian Council of Social Science Research",
+"hit": null
+},
+"in0267": {
+"q": "Kakatiya University",
+"src": "photon",
+"hit": {
+"lon": 79.5530323,
+"lat": 18.0269402,
+"name": "Kakatiya University, Hanamkonda, Telangana",
+"cls": "amenity/university"
+}
+},
+"in0274": {
+"q": "Kanyashree University",
+"src": "photon",
+"hit": null
+},
+"in0291": {
+"q": "Kerala University",
+"src": "photon",
+"hit": {
+"lon": 76.948828,
+"lat": 8.5017528,
+"name": "University College of Kerala, Thiruvananthapuram, Kerala",
+"cls": "building/college"
+}
+},
+"in0327": {
+"q": "Madhusudan Law University",
+"src": "photon",
+"hit": {
+"lon": 85.8506946,
+"lat": 20.4721003,
+"name": "The Law College (Utkal University & Madhusudan Law University), CDA Sector-1, Odisha",
+"cls": "amenity/university"
+}
+},
+"in0329": {
+"q": "Madras University",
+"src": "photon",
+"hit": {
+"lon": 80.28347,
+"lat": 13.06686,
+"name": "Madras University Library, Chennai, Tamil Nadu",
+"cls": "amenity/library"
+}
+},
+"in0330": {
+"q": "Madurai Kamraj University",
+"src": "photon",
+"hit": {
+"lon": 78.0098671,
+"lat": 9.9437026,
+"name": "Madurai Kamraj University, Madurai, Tamil Nadu",
+"cls": "amenity/university"
+}
+},
+"in0354": {
+"q": "Mahatam Gandhi Kashi Vidyapeeth",
+"src": "photon",
+"hit": {
+"lon": 82.9892835,
+"lat": 25.3191908,
+"name": "Mahatma Gandhi Kashi Vidyapeeth, Varanasi, Uttar Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0361": {
+"q": "Mahatma Gandhi Unversity",
+"src": "photon",
+"hit": {
+"lon": 76.5333337,
+"lat": 9.6581399,
+"name": "Mahatma Gandhi University, Ettumanoor, Kerala",
+"cls": "amenity/university"
+}
+},
+"in0362": {
+"q": "Mahatma Jyotiba Phule Rohilkhand University",
+"src": "photon",
+"hit": {
+"lon": 79.4570036,
+"lat": 28.3677741,
+"name": "Mahatma Jyotiba Phule Rohilkhand University, Bareilly, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0399": {
+"q": "Nilamber-Pitamber University",
+"src": "photon",
+"hit": {
+"lon": 84.2169119,
+"lat": 24.0416679,
+"name": "Nilambar-Pitambarpur(Lesliganj), Jharkhand",
+"cls": "boundary/administrative"
+}
+},
+"in0402": {
+"q": "Nrupathunga University",
+"src": "photon",
+"hit": {
+"lon": 77.5856024,
+"lat": 12.9730084,
+"name": "Nrupathunga University, Bengaluru, Karnataka",
+"cls": "amenity/university"
+}
+},
+"in0422": {
+"q": "Pt. Bhagwat Dayal Sharma University of Health Sciences",
+"src": "photon",
+"hit": null
+},
+"in0437": {
+"q": "Rajasthan Technical University",
+"src": "photon",
+"hit": {
+"lon": 75.804993,
+"lat": 25.1416192,
+"name": "Rajasthan Technical University, Kota, Kota, Rajasthan",
+"cls": "amenity/university"
+}
+},
+"in0448": {
+"q": "Ranchi University",
+"src": "photon",
+"hit": {
+"lon": 85.3242526,
+"lat": 23.3718004,
+"name": "Ranchi University, ranchi, Jharkhand",
+"cls": "amenity/university"
+}
+},
+"in0451": {
+"q": "Rani Durgavati Vishwavidyalaya",
+"src": "photon",
+"hit": {
+"lon": 79.929222,
+"lat": 23.1853282,
+"name": "Rani Durgavati Flyover, Madhya Pradesh",
+"cls": "highway/primary"
+}
+},
+"in0458": {
+"q": "Sampurnanand Sanskrit Vishwavidyalaya",
+"src": "photon",
+"hit": {
+"lon": 82.9980324,
+"lat": 25.3301568,
+"name": "Sampurnanand Sanskrit University, Varanasi, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0460": {
+"q": "Sant Gadge Baba Amravati University",
+"src": "photon",
+"hit": {
+"lon": 77.7995518,
+"lat": 20.9388924,
+"name": "Sant Gadge Baba Amravti University Canteen, Amravati, Maharashtra",
+"cls": "amenity/fast_food"
+}
+},
+"in0467": {
+"q": "Sardar Vallabh Bhai Patel University of Agriculture & Technology",
+"src": "photon",
+"hit": null
+},
+"in0477": {
+"q": "Shree Sankaracharaya University of Sanskrit",
+"src": "photon",
+"hit": {
+"lon": 76.439089,
+"lat": 10.1707459,
+"name": "Sree Sankaracharya University of Sanskrit, Kalady, Kerala",
+"cls": "amenity/university"
+}
+},
+"in0481": {
+"q": "Shri Krishna AYUSH University",
+"src": "photon",
+"hit": null
+},
+"in0490": {
+"q": "Soban Singh Jeena University",
+"src": "photon",
+"hit": {
+"lon": 79.5296168,
+"lat": 29.216046,
+"name": "Soban Singh Jeena Base Hospital, Haldwani, Haldwani, Uttarakhand",
+"cls": "amenity/hospital"
+}
+},
+"in0509": {
+"q": "T.M. Bhagalpur University",
+"src": "photon",
+"hit": {
+"lon": 86.9593479,
+"lat": 25.2490122,
+"name": "university BGP TMBU mainbuilding, Bhagalpur, Bihar",
+"cls": "building/yes"
+}
+},
+"in0514": {
+"q": "Tamil University",
+"src": "photon",
+"hit": {
+"lon": 80.2327816,
+"lat": 13.0098474,
+"name": "tamil Nadu Open university, Tamil Nadu",
+"cls": "building/yes"
+}
+},
+"in0516": {
+"q": "Tamilnadu Dr. Ambedkar Law University",
+"src": "photon",
+"hit": {
+"lon": 80.2411686,
+"lat": 12.9772145,
+"name": "Dr. Ambedkar Tamilnadu Law University, Tamil Nadu",
+"cls": "amenity/university"
+}
+},
+"in0536": {
+"q": "U.P.King George's University of Dental Sciences",
+"src": "photon",
+"hit": null
+},
+"in0557": {
+"q": "Vardhman Mahaveer Open University",
+"src": "photon",
+"hit": {
+"lon": 75.8111925,
+"lat": 26.8760984,
+"name": "Vardhman Mahaveer Open University, Jaipur Municipal Corporation, Rajasthan",
+"cls": "amenity/university"
+}
+},
+"in0558": {
+"q": "Veer Bahadur Singh Purvanchal University",
+"src": "photon",
+"hit": {
+"lon": 82.6800657,
+"lat": 25.8316832,
+"name": "Veer Bahadur Singh Purvanchal University, Jaunpur, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0566": {
+"q": "Vidya Sagar University",
+"src": "photon",
+"hit": null
+},
+"in0571": {
+"q": "Vinoba Bhave University",
+"src": "photon",
+"hit": {
+"lon": 85.3715412,
+"lat": 24.0216739,
+"name": "Vinoba Bhave University, Hazaribagh, Jharkhand",
+"cls": "amenity/university"
+}
+},
+"in0580": {
+"q": "Indian Institute of Technology Jodhpur",
+"src": "photon",
+"hit": {
+"lon": 73.1189392,
+"lat": 26.4653205,
+"name": "Indian Institute of Technology Jodhpur, Jheepasani, Rajasthan",
+"cls": "amenity/university"
+}
+},
+"in0581": {
+"q": "Indian Institute of Technology Tirupati",
+"src": "photon",
+"hit": {
+"lon": 79.5899932,
+"lat": 13.712786,
+"name": "Indian Institute of Technology, Tirupati, Tirupati, Andhra Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0582": {
+"q": "Indian Institute of Technology Guwahati",
+"src": "photon",
+"hit": {
+"lon": 91.6946357,
+"lat": 26.1924788,
+"name": "Indian Institute of Technology Guwahati, Assam",
+"cls": "amenity/university"
+}
+},
+"in0583": {
+"q": "Indian Institute of Technology Patna",
+"src": "photon",
+"hit": {
+"lon": 84.8516072,
+"lat": 25.5424381,
+"name": "Indian Institute of Technology Patna, Dayalpur Daulatpur, Bihar",
+"cls": "amenity/university"
+}
+},
+"in0584": {
+"q": "Indian Institute of Technology Bhilai",
+"src": "photon",
+"hit": {
+"lon": 81.3183069,
+"lat": 21.2446287,
+"name": "Indian Institute of Technology, Bhilai, Khapri, Chhattisgarh",
+"cls": "amenity/university"
+}
+},
+"in0585": {
+"q": "Indian Institute of Technology Delhi",
+"src": "photon",
+"hit": {
+"lon": 77.1891506,
+"lat": 28.5449971,
+"name": "Indian Institute of Technology Delhi, National Capital Territory of Delhi, Delhi",
+"cls": "amenity/university"
+}
+},
+"in0587": {
+"q": "Indian Institute of Technology Gandhinagar",
+"src": "photon",
+"hit": null
+},
+"in0588": {
+"q": "Indian Institute of Technology Mandi",
+"src": "photon",
+"hit": {
+"lon": 76.9385693,
+"lat": 31.7063321,
+"name": "IIT Mandi - Transit Campus, Mandi, Himachal Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0591": {
+"q": "Indian Institute of Technology Dharwad",
+"src": "photon",
+"hit": {
+"lon": 74.9262138,
+"lat": 15.5221317,
+"name": "Indian Institute of Technology Dharwad, Dharwad, Karnataka",
+"cls": "amenity/university"
+}
+},
+"in0592": {
+"q": "Indian Institute of Technology Palakkad",
+"src": "photon",
+"hit": {
+"lon": 77.0336875,
+"lat": 8.6266888,
+"name": "Indian Institute of Space Science and Technology, Trivandrum, Chullimanoor, Kerala",
+"cls": "amenity/university"
+}
+},
+"in0593": {
+"q": "Indian Institute of Technology Indore",
+"src": "photon",
+"hit": {
+"lon": 75.9262066,
+"lat": 22.5269276,
+"name": "Indian Institute Of Technology Indore, Madhya Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0595": {
+"q": "Indian Institute of Technology Bhubaneswar",
+"src": "photon",
+"hit": {
+"lon": 85.6759728,
+"lat": 20.1478932,
+"name": "Indian Institute of Technology, Bhubaneswar, Khordha, Odisha",
+"cls": "amenity/university"
+}
+},
+"in0596": {
+"q": "Indian Institute of Technology Hyderabad",
+"src": "photon",
+"hit": {
+"lon": 78.1221891,
+"lat": 17.5922751,
+"name": "Indian Institute of Technology Hyderabad, Kandi, Telangana",
+"cls": "amenity/university"
+}
+},
+"in0597": {
+"q": "Indian Institute of Technology Ropar",
+"src": "photon",
+"hit": {
+"lon": 76.4729772,
+"lat": 30.9659501,
+"name": "Indian Institute of Technology Ropar, Bari Haveli, Punjab",
+"cls": "amenity/university"
+}
+},
+"in0599": {
+"q": "Indian Institute of Technology Kanpur",
+"src": "photon",
+"hit": {
+"lon": 80.2364843,
+"lat": 26.513188,
+"name": "Indian Institute of Technology Kanpur, Kanpur, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0602": {
+"q": "Indian Institute of Technology Kharagpur",
+"src": "photon",
+"hit": {
+"lon": 87.3099912,
+"lat": 22.3146519,
+"name": "Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, West Bengal",
+"cls": "amenity/university"
+}
+},
+"in0603": {
+"q": "Indian Institute of Management Ahmedabad",
+"src": "photon",
+"hit": {
+"lon": 72.5362748,
+"lat": 23.0308597,
+"name": "Indian Institute of Management Ahmedabad, Gujarat",
+"cls": "amenity/college"
+}
+},
+"in0604": {
+"q": "Indian Institute of Management Amritsar",
+"src": "photon",
+"hit": null
+},
+"in0605": {
+"q": "Indian Institute of Management Bangalore",
+"src": "photon",
+"hit": {
+"lon": 77.6026219,
+"lat": 12.8955829,
+"name": "Indian Institute of Management Bangalore, Bengaluru, Karnataka",
+"cls": "amenity/university"
+}
+},
+"in0606": {
+"q": "Indian Institute of Management Bodh Gaya",
+"src": "photon",
+"hit": {
+"lon": 84.968231,
+"lat": 24.6817365,
+"name": "Indian Institute of Management Bodh Gaya, Bihar",
+"cls": "amenity/university"
+}
+},
+"in0608": {
+"q": "Indian Institute of Management Indore",
+"src": "photon",
+"hit": {
+"lon": 75.7905337,
+"lat": 22.6272741,
+"name": "Indian Institute of Management Indore, Pigdamber, Madhya Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0610": {
+"q": "Indian Institute of Management Kashipur",
+"src": "photon",
+"hit": {
+"lon": 79.0000462,
+"lat": 29.1847115,
+"name": "Indian Institute of Management Kashipur, Uttarakhand",
+"cls": "amenity/university"
+}
+},
+"in0611": {
+"q": "Indian Institute of Management Kozhikode",
+"src": "photon",
+"hit": {
+"lon": 75.873629,
+"lat": 11.2929703,
+"name": "Indian Institute of Management, Kozhikode, Kunnamangalam, Kerala",
+"cls": "amenity/university"
+}
+},
+"in0612": {
+"q": "Indian Institute of Management Lucknow",
+"src": "photon",
+"hit": {
+"lon": 80.8980289,
+"lat": 26.9363415,
+"name": "Indian Institute of Management Lucknow, Lucknow, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0613": {
+"q": "Indian Institute of Management Nagpur",
+"src": "photon",
+"hit": {
+"lon": 79.0193947,
+"lat": 21.0446801,
+"name": "FR9, Faculty Residences, Indian Institute of Management (IIM), Dahegaon, Maharashtra",
+"cls": "building/residential"
+}
+},
+"in0614": {
+"q": "Indian Institute of Management Raipur",
+"src": "photon",
+"hit": {
+"lon": 81.658436,
+"lat": 21.1635084,
+"name": "Indian Institute of Management, Raipur, Raipur, Chhattisgarh",
+"cls": "building/college"
+}
+},
+"in0615": {
+"q": "Indian Institute of Management Ranchi",
+"src": "photon",
+"hit": {
+"lon": 85.252185,
+"lat": 23.3412393,
+"name": "Indian Institute Of Management Ranchi, Road, Jharkhand",
+"cls": "highway/service"
+}
+},
+"in0616": {
+"q": "Indian Institute of Management Rohtak",
+"src": "photon",
+"hit": null
+},
+"in0617": {
+"q": "Indian Institute of Management Sambalpur",
+"src": "photon",
+"hit": {
+"lon": 83.9139401,
+"lat": 21.4148767,
+"name": "Indian Institute of Management, Sambalpur, Sambalpur, Odisha",
+"cls": "amenity/university"
+}
+},
+"in0619": {
+"q": "Indian Institute of Management Sirmaur",
+"src": "photon",
+"hit": {
+"lon": 77.4694906,
+"lat": 30.4915276,
+"name": "Indian Institute of Management, Sirmaur (New Campus), Dhaula Kuan, Himachal Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0620": {
+"q": "Indian Institute of Management Tiruchirappalli",
+"src": "photon",
+"hit": {
+"lon": 78.7463924,
+"lat": 10.6677666,
+"name": "Indian Institute of Management Tiruchirappalli, Kolikkaranchattram, Tamil Nadu",
+"cls": "amenity/university"
+}
+},
+"in0621": {
+"q": "Indian Institute of Management Udaipur",
+"src": "photon",
+"hit": {
+"lon": 73.6598478,
+"lat": 24.5031428,
+"name": "Bhartiya Prabhandan Sansthan, Udaipur, Rajasthan",
+"cls": "amenity/school"
+}
+},
+"in0622": {
+"q": "Indian Institute of Management Visakhapatnam",
+"src": "photon",
+"hit": {
+"lon": 83.3628605,
+"lat": 17.8805655,
+"name": "Indian Institute of Management Visakhapatnam, Itlavanipalem, Andhra Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0624": {
+"q": "Indian Institute of Management Guwahati",
+"src": "photon",
+"hit": {
+"lon": 91.6946357,
+"lat": 26.1924788,
+"name": "Indian Institute of Technology Guwahati, Assam",
+"cls": "amenity/university"
+}
+},
+"in0625": {
+"q": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management Gwalior",
+"src": "photon",
+"hit": null
+},
+"in0626": {
+"q": "Indian Institute of Information Technology Agartala",
+"src": "photon",
+"hit": null
+},
+"in0627": {
+"q": "Indian Institute of Information Technology Allahabad",
+"src": "photon",
+"hit": {
+"lon": 81.7728296,
+"lat": 25.4297089,
+"name": "Indian Institute of Information Technology Allahabad, Prayagraj, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0628": {
+"q": "Indian Institute of Information Technology Bhagalpur",
+"src": "photon",
+"hit": null
+},
+"in0629": {
+"q": "Indian Institute of Information Technology Bhopal",
+"src": "photon",
+"hit": null
+},
+"in0630": {
+"q": "Indian Institute of Information Technology Design and Manufacturing Jabalpur",
+"src": "photon",
+"hit": {
+"lon": 80.0224215,
+"lat": 23.1758268,
+"name": "Indian Institute of Information Technology Design and Manufacturing Jabalpur, Madhya Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0631": {
+"q": "Indian Institute of Information Technology Design and Manufacturing Kancheepuram",
+"src": "photon",
+"hit": {
+"lon": 80.1369635,
+"lat": 12.8373375,
+"name": "Indian Institute of Information Technology Design and Manufacturing Kancheepuram, Tamil Nadu",
+"cls": "amenity/college"
+}
+},
+"in0632": {
+"q": "Indian Institute of Information Technology Design and Manufacturing Kurnool",
+"src": "photon",
+"hit": {
+"lon": 78.03808,
+"lat": 15.7584116,
+"name": "Indian Institute of Information Technology Design and Manufacturing, Kurnool, Dinnedevarapadu, Andhra Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0633": {
+"q": "Indian Institute of Information Technology Dharwad",
+"src": "photon",
+"hit": {
+"lon": 75.0247764,
+"lat": 15.3919083,
+"name": "Indian Institute of Information Technology Dharwad, Itigatti, Karnataka",
+"cls": "amenity/college"
+}
+},
+"in0634": {
+"q": "Indian Institute of Information Technology Guwahati",
+"src": "photon",
+"hit": {
+"lon": 91.5605235,
+"lat": 26.0804088,
+"name": "Indian Institute of Information Technology, Guwahati, Assam",
+"cls": "amenity/university"
+}
+},
+"in0636": {
+"q": "Indian Institute of Information Technology Kota",
+"src": "photon",
+"hit": null
+},
+"in0637": {
+"q": "Indian Institute of Information Technology Kottayam",
+"src": "photon",
+"hit": null
+},
+"in0638": {
+"q": "Indian Institute of Information Technology Lucknow",
+"src": "photon",
+"hit": {
+"lon": 81.7728296,
+"lat": 25.4297089,
+"name": "Indian Institute of Information Technology Allahabad, Prayagraj, Uttar Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0640": {
+"q": "Indian Institute of Information Technology Nagpur",
+"src": "photon",
+"hit": {
+"lon": 79.0518565,
+"lat": 21.1649329,
+"name": "Indian Institute of Information Technology, Nagpur, Maharashtra",
+"cls": "building/college"
+}
+},
+"in0641": {
+"q": "Indian Institute of Information Technology Pune",
+"src": "photon",
+"hit": {
+"lon": 73.6970498,
+"lat": 18.7652188,
+"name": "Indian Institute of Information Technology, Pune, Induri, Maharashtra",
+"cls": "building/university"
+}
+},
+"in0642": {
+"q": "Indian Institute of Information Technology Raichur",
+"src": "photon",
+"hit": null
+},
+"in0643": {
+"q": "Indian Institute of Information Technology Ranchi",
+"src": "photon",
+"hit": null
+},
+"in0646": {
+"q": "Indian Institute of Information Technology Surat",
+"src": "photon",
+"hit": null
+},
+"in0647": {
+"q": "Indian Institute of Information Technology Tiruchirappalli",
+"src": "photon",
+"hit": {
+"lon": 80.1369635,
+"lat": 12.8373375,
+"name": "Indian Institute of Information Technology Design and Manufacturing Kancheepuram, Tamil Nadu",
+"cls": "amenity/college"
+}
+},
+"in0649": {
+"q": "Indian Institute of Information Technology Vadodara",
+"src": "photon",
+"hit": null
+},
+"in0650": {
+"q": "Indian Institute of Science Education and Research Berhampur",
+"src": "photon",
+"hit": {
+"lon": 84.8380864,
+"lat": 19.1993742,
+"name": "Indian Institute of Science Education and Research Berhampur, Garampeta, Odisha",
+"cls": "amenity/college"
+}
+},
+"in0651": {
+"q": "Indian Institute of Science Education and Research Bhopal",
+"src": "photon",
+"hit": {
+"lon": 77.275686,
+"lat": 23.2885613,
+"name": "Indian Institute of Science Education and Research, Bhopal, Bhopal, Madhya Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0652": {
+"q": "Indian Institute of Science Education and Research Kolkata",
+"src": "photon",
+"hit": {
+"lon": 88.5258759,
+"lat": 22.9636334,
+"name": "Indian Institute of Science Education and Research Kolkata, Haringhata Municipality, West Bengal",
+"cls": "amenity/university"
+}
+},
+"in0653": {
+"q": "Indian Institute of Science Education and Research Mohali",
+"src": "photon",
+"hit": {
+"lon": 76.7276402,
+"lat": 30.6628687,
+"name": "IISER Mohali, Chilla, Punjab",
+"cls": "amenity/university"
+}
+},
+"in0654": {
+"q": "Indian Institute of Science Education and Research Pune",
+"src": "photon",
+"hit": {
+"lon": 73.807205,
+"lat": 18.5456168,
+"name": "Indian Institute of Science Education and Research, Pune, Maharashtra",
+"cls": "amenity/university"
+}
+},
+"in0655": {
+"q": "Indian Institute of Science Education and Research Thiruvananthapuram",
+"src": "photon",
+"hit": {
+"lon": 77.1351266,
+"lat": 8.6826234,
+"name": "Indian Institute of Science Education and Research, Thiruvananthapuram, Thiruvananthapuram, Kerala",
+"cls": "amenity/university"
+}
+},
+"in0656": {
+"q": "Indian Institute of Science Education and Research Tirupati",
+"src": "photon",
+"hit": {
+"lon": 79.6013566,
+"lat": 13.7467908,
+"name": "Indian Institute of Science Education and Research Tirupati, Srinivasapuram, Andhra Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0657": {
+"q": "All India Institute of Medical Sciences Bathinda",
+"src": "photon",
+"hit": {
+"lon": 74.931603,
+"lat": 30.1573129,
+"name": "All India Institute of Medical Sciences, Bathinda, Bathinda, Punjab",
+"cls": "amenity/university"
+}
+},
+"in0658": {
+"q": "All India Institute of Medical Sciences Bhopal",
+"src": "photon",
+"hit": {
+"lon": 77.4584547,
+"lat": 23.2093426,
+"name": "All India Institute of Medical Sciences (AIIMS), Bhopal, Bhopal, Madhya Pradesh",
+"cls": "amenity/hospital"
+}
+},
+"in0659": {
+"q": "All India Institute of Medical Sciences Bhubaneswar",
+"src": "photon",
+"hit": null
+},
+"in0660": {
+"q": "All India Institute of Medical Sciences Bibinagar",
+"src": "photon",
+"hit": null
+},
+"in0661": {
+"q": "All India Institute of Medical Sciences Bilaspur",
+"src": "photon",
+"hit": {
+"lon": 76.7829197,
+"lat": 31.2849567,
+"name": "All India Institute of Medical Sciences, Bilaspur, Bilaspur, Himachal Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0662": {
+"q": "All India Institute of Medical Sciences Deoghar",
+"src": "photon",
+"hit": null
+},
+"in0663": {
+"q": "All India Institute of Medical Sciences Gorakhpur",
+"src": "photon",
+"hit": {
+"lon": 83.4224942,
+"lat": 26.7434045,
+"name": "All India Institute of Medical Sciences, Gorakhpur, Gorakhpur, Uttar Pradesh",
+"cls": "amenity/hospital"
+}
+},
+"in0664": {
+"q": "All India Institute of Medical Sciences Guwahati",
+"src": "photon",
+"hit": null
+},
+"in0666": {
+"q": "All India Institute of Medical Sciences Madurai",
+"src": "photon",
+"hit": null
+},
+"in0667": {
+"q": "All India Institute of Medical Sciences Mangalagiri",
+"src": "photon",
+"hit": {
+"lon": 80.5801318,
+"lat": 16.4462453,
+"name": "All India Institute of Medical Sciences, Mangalagiri, Andhra Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0668": {
+"q": "All India Institute of Medical Sciences Nagpur",
+"src": "photon",
+"hit": {
+"lon": 79.0264124,
+"lat": 21.0356706,
+"name": "All India Institute of Medical Sciences , Nagpur, Maharashtra",
+"cls": "amenity/hospital"
+}
+},
+"in0669": {
+"q": "All India Institute of Medical Sciences New Delhi",
+"src": "photon",
+"hit": {
+"lon": 77.2099653,
+"lat": 28.5645425,
+"name": "All India Institute of Medical Sciences, New Delhi, Delhi",
+"cls": "landuse/education"
+}
+},
+"in0670": {
+"q": "All India Institute of Medical Sciences Patna",
+"src": "photon",
+"hit": {
+"lon": 85.042438,
+"lat": 25.5607351,
+"name": "All India Institute of Medical Sciences, Patna, Bihar",
+"cls": "amenity/hospital"
+}
+},
+"in0671": {
+"q": "All India Institute of Medical Sciences Raebareli",
+"src": "photon",
+"hit": null
+},
+"in0672": {
+"q": "All India Institute of Medical Sciences Raipur",
+"src": "photon",
+"hit": {
+"lon": 81.5788694,
+"lat": 21.256146,
+"name": "All India Institute of Medical Sciences (AIIMS), Raipur, raipur, Chhattisgarh",
+"cls": "amenity/hospital"
+}
+},
+"in0673": {
+"q": "All India Institute of Medical Sciences Rajkot",
+"src": "photon",
+"hit": {
+"lon": 70.7456167,
+"lat": 22.3727248,
+"name": "All India Institute of Medical Sciences, Rajkot, Gauridad, Gujarat",
+"cls": "amenity/university"
+}
+},
+"in0674": {
+"q": "All India Institute of Medical Sciences Rishikesh",
+"src": "photon",
+"hit": {
+"lon": 78.2843579,
+"lat": 30.0779956,
+"name": "All India Institute of Medical Sciences, Rishikesh, Barrage, Uttarakhand",
+"cls": "amenity/hospital"
+}
+},
+"in0676": {
+"q": "National Institute of Technology Raipur",
+"src": "photon",
+"hit": {
+"lon": 81.8012299,
+"lat": 21.226047,
+"name": "Raipur Institute of Technology (RITEE), Nawagaon, Chhattisgarh",
+"cls": "amenity/college"
+}
+},
+"in0677": {
+"q": "National Institute of Technology Rourkela",
+"src": "photon",
+"hit": {
+"lon": 84.9066856,
+"lat": 22.2501589,
+"name": "National Institute of Technology, Odisha",
+"cls": "amenity/university"
+}
+},
+"in0679": {
+"q": "National Institute of Technology Silchar",
+"src": "photon",
+"hit": {
+"lon": 92.7874485,
+"lat": 24.755222,
+"name": "National Institute of technology - NIT Silchar, Masimpur, Assam",
+"cls": "amenity/university"
+}
+},
+"in0681": {
+"q": "National Institute of Technology Tiruchirappalli",
+"src": "photon",
+"hit": {
+"lon": 78.8150292,
+"lat": 10.7633854,
+"name": "National Institute of Technology Trichy, Tiruchirapalli, Tamil Nadu",
+"cls": "amenity/university"
+}
+},
+"in0683": {
+"q": "National Institute of Technology Warangal",
+"src": "photon",
+"hit": {
+"lon": 79.5335163,
+"lat": 17.9833537,
+"name": "National Institute of Technology, Warangal, Warangal, Telangana",
+"cls": "amenity/university"
+}
+},
+"in0684": {
+"q": "Dr. B. R. Ambedkar National Institute of Technology Jalandhar",
+"src": "photon",
+"hit": {
+"lon": 75.5357675,
+"lat": 31.3957108,
+"name": "Dr. B. R. Ambedkar National Institute of Technology, Jalandhar, Jalandhar, Punjab",
+"cls": "amenity/university"
+}
+},
+"in0685": {
+"q": "Malaviya National Institute of Technology Jaipur",
+"src": "photon",
+"hit": {
+"lon": 75.8099449,
+"lat": 26.8618432,
+"name": "Malviya National Institute of Technology, Jaipur, Rajasthan",
+"cls": "building/college"
+}
+},
+"in0686": {
+"q": "Maulana Azad National Institute of Technology Bhopal",
+"src": "photon",
+"hit": {
+"lon": 77.4045416,
+"lat": 23.2134131,
+"name": "Maulana Azad National Institute of Technology, Bhopal, Madhya Pradesh",
+"cls": "amenity/university"
+}
+},
+"in0687": {
+"q": "Motilal Nehru National Institute of Technology Allahabad",
+"src": "photon",
+"hit": {
+"lon": 81.8638651,
+"lat": 25.4924552,
+"name": "Motilal Nehru National Institute of Technology, Prayagraj, Uttar Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0688": {
+"q": "National Institute of Technology Agartala",
+"src": "photon",
+"hit": {
+"lon": 91.4247249,
+"lat": 23.842073,
+"name": "National Institute of Technology, Agartala, Jirania, Tripura",
+"cls": "amenity/university"
+}
+},
+"in0692": {
+"q": "National Institute of Technology Delhi",
+"src": "photon",
+"hit": {
+"lon": 77.1891506,
+"lat": 28.5449971,
+"name": "Indian Institute of Technology Delhi, National Capital Territory of Delhi, Delhi",
+"cls": "amenity/university"
+}
+},
+"in0693": {
+"q": "National Institute of Technology Durgapur",
+"src": "photon",
+"hit": {
+"lon": 87.2910571,
+"lat": 23.5486963,
+"name": "National Institute Of Technology, Durgapur, durgapur, West Bengal",
+"cls": "amenity/university"
+}
+},
+"in0695": {
+"q": "National Institute of Technology Hamirpur",
+"src": "photon",
+"hit": {
+"lon": 76.5263285,
+"lat": 31.7074608,
+"name": "National Institute of Technology (NIT), Hamirpur, Hamirpur, Himachal Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0696": {
+"q": "National Institute of Technology Jamshedpur",
+"src": "photon",
+"hit": {
+"lon": 86.1478023,
+"lat": 22.7758993,
+"name": "National Institute of Technology Jamshedpur, Jharkhand",
+"cls": "amenity/college"
+}
+},
+"in0698": {
+"q": "National Institute of Technology Kurukshetra",
+"src": "photon",
+"hit": null
+},
+"in0703": {
+"q": "National Institute of Technology Patna",
+"src": "photon",
+"hit": {
+"lon": 84.8332444,
+"lat": 25.5809156,
+"name": "National Institute Of Technology Patna(Bihta Campus) (Patna, Bihar), Patna, Bihar",
+"cls": "building/yes"
+}
+},
+"in0705": {
+"q": "Visvesvaraya National Institute of Technology Nagpur",
+"src": "photon",
+"hit": {
+"lon": 79.0497523,
+"lat": 21.1260842,
+"name": "Visvesvaraya National Institute of Technology, Nagpur, Maharashtra",
+"cls": "amenity/university"
+}
+},
+"in0706": {
+"q": "Sardar Vallabhbhai National Institute of Technology Surat",
+"src": "photon",
+"hit": {
+"lon": 72.7861213,
+"lat": 21.1634495,
+"name": "Sardar Vallabhbhai National Institute of Technology, Gujarat",
+"cls": "amenity/university"
+}
+},
+"in0707": {
+"q": "National Institute of Design Ahmedabad",
+"src": "photon",
+"hit": {
+"lon": 72.5704466,
+"lat": 23.0090237,
+"name": "National Institute of Design (NID), Gujarat",
+"cls": "amenity/college"
+}
+},
+"in0713": {
+"q": "National Institute of Food Technology Entrepreneurship and Management Thanjavur",
+"src": "photon",
+"hit": null
+},
+"in0714": {
+"q": "National Institute of Pharmaceutical Education and Research Ahmedabad",
+"src": "photon",
+"hit": null
+},
+"in0715": {
+"q": "National Institute of Pharmaceutical Education and Research Guwahati",
+"src": "photon",
+"hit": null
+},
+"in0716": {
+"q": "National Institute of Pharmaceutical Education and Research Hajipur",
+"src": "photon",
+"hit": {
+"lon": 85.2435869,
+"lat": 25.6933584,
+"name": "NIPER(National Institute of pharmaceutical education and research), Hajipur, Bihar",
+"cls": "amenity/research_institute"
+}
+},
+"in0717": {
+"q": "National Institute of Pharmaceutical Education and Research Hyderabad",
+"src": "photon",
+"hit": null
+},
+"in0718": {
+"q": "National Institute of Pharmaceutical Education and Research Kolkata",
+"src": "photon",
+"hit": {
+"lon": 88.5258759,
+"lat": 22.9636334,
+"name": "Indian Institute of Science Education and Research Kolkata, Haringhata Municipality, West Bengal",
+"cls": "amenity/university"
+}
+},
+"in0719": {
+"q": "National Institute of Pharmaceutical Education and Research Mohali",
+"src": "photon",
+"hit": null
+},
+"in0720": {
+"q": "National Institute of Pharmaceutical Education and Research Raebareli",
+"src": "photon",
+"hit": null
+},
+"in0738": {
+"q": "Rajiv Gandhi Institute of Petroleum Technology",
+"src": "photon",
+"hit": {
+"lon": 81.5090999,
+"lat": 26.2645707,
+"name": "Rajiv Gandhi Institute of Petroleum Technology (), Amethi, Uttar Pradesh",
+"cls": "amenity/college"
+}
+},
+"in0742": {
+"q": "Delhi Public Library",
+"src": "photon",
+"hit": {
+"lon": 77.2248024,
+"lat": 28.5844558,
+"name": "Delhi Public Library, Delhi",
+"cls": "amenity/library"
+}
+},
+"in0755": {
+"q": "Asiatic Society of Mumbai (State Central Library Maharashtra)",
+"src": "photon",
+"hit": null
+},
+"in0757": {
+"q": "Indian Institute of Science Bengaluru",
+"src": "photon",
+"hit": {
+"lon": 77.5671832,
+"lat": 13.0222347,
+"name": "Indian Institute of Science, Bengaluru, Karnataka",
+"cls": "amenity/university"
+}
+}
+}

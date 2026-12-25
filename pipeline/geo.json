@@ -1,0 +1,4980 @@
+{
+"in0000": {
+"lat": 27.9169,
+"lon": 78.0637,
+"geo_src": "PIN 202001 (GeoNames postal codes)",
+"pin": "202001",
+"address": "Zainul Abidin Road,Aligarh"
+},
+"in0001": {
+"lat": 25.0165,
+"lon": 92.549,
+"geo_src": "PIN 788001 (GeoNames postal codes)",
+"pin": "788001",
+"address": "Silchar, Dargakona, Cachar"
+},
+"in0002": {
+"lat": 26.8717,
+"lon": 81.0729,
+"geo_src": "PIN 226025 (GeoNames postal codes)",
+"pin": "226025",
+"address": "Vidya Vihar,Rae Bareily Road,Lucknow"
+},
+"in0003": {
+"lat": 25.3887,
+"lon": 82.9177,
+"geo_src": "PIN 221005 (GeoNames postal codes)",
+"pin": "221005",
+"address": "Varanasi"
+},
+"in0004": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795004 (GeoNames postal codes)",
+"pin": "795004",
+"address": "Lamphelpat,Imphal West,"
+},
+"in0005": {
+"lat": 28.6553,
+"lon": 77.0657,
+"geo_src": "PIN 110058 (GeoNames postal codes)",
+"pin": "110058",
+"address": "56-57 Institutional Area,Janakpuri"
+},
+"in0006": {
+"lat": 18.1763,
+"lon": 83.3862,
+"geo_src": "PIN 535003 (GeoNames postal codes)",
+"pin": "535003",
+"address": "Kondakarakam (PO), Cantonment (SPO), Vizianagaram"
+},
+"in0007": {
+"lat": 14.4811,
+"lon": 77.5768,
+"geo_src": "PIN 515002 (GeoNames postal codes)",
+"pin": "515002",
+"address": "Transit Campus, JNTU IT Incubation Centre, Chinmaya Nagar Anantapur"
+},
+"in0008": {
+"lat": 23.0976,
+"lon": 72.8913,
+"geo_src": "PIN 382030 (GeoNames postal codes)",
+"pin": "382030",
+"address": "Near Jalaram Temple,Sector – 29,Gandhinagar,"
+},
+"in0009": {
+"lat": 28.1729,
+"lon": 76.1432,
+"geo_src": "PIN 123029 (GeoNames postal codes)",
+"pin": "123029",
+"address": "Jant-Pali,Mahendergarh"
+},
+"in0010": {
+"lat": 32.1259,
+"lon": 76.2119,
+"geo_src": "PIN 176215 (GeoNames postal codes)",
+"pin": "176215",
+"address": "PO Box No. 21,Distt - Kangra,Dharamashala"
+},
+"in0011": {
+"lat": 32.6242,
+"lon": 74.8637,
+"geo_src": "PIN 181143 (GeoNames postal codes)",
+"pin": "181143",
+"address": "Rahya-Suchani (Bagla),District Samba,Jammu"
+},
+"in0012": {
+"lat": 23.4288,
+"lon": 85.2373,
+"geo_src": "PIN 835222 (GeoNames postal codes)",
+"pin": "835222",
+"address": "Vill- Cheri Manatu, P.O- Kamre,P.S- Kanke, Brambe, Ranchi"
+},
+"in0013": {
+"lat": 17.4247,
+"lon": 76.6465,
+"geo_src": "PIN 585311 (GeoNames postal codes)",
+"pin": "585311",
+"address": "Kadaganchi, Aland Road,Aland Taluk,Gulbarga"
+},
+"in0014": {
+"lat": 34.1758,
+"lon": 74.8417,
+"geo_src": "PIN 191201 (GeoNames postal codes)",
+"pin": "191201",
+"address": "Green Campus,Duderhama Ganderbal,Kashmir"
+},
+"in0015": {
+"lat": 12.39,
+"lon": 75.0714,
+"geo_src": "PIN 671316 (GeoNames postal codes)",
+"pin": "671316",
+"address": "Tejaswini Hills,Periye (PO),Kasaragod (DT)"
+},
+"in0016": {
+"lat": 18.8166,
+"lon": 82.7213,
+"geo_src": "PIN 763004 (GeoNames postal codes)",
+"pin": "763004",
+"address": "Sunabeda, Post: NAD, Dist. Koraput"
+},
+"in0017": {
+"lat": 30.0603,
+"lon": 74.7822,
+"geo_src": "PIN 151401 (GeoNames postal codes)",
+"pin": "151401",
+"address": "VPO-Ghudda,Distt. Bathinda"
+},
+"in0018": {
+"lat": 26.6293,
+"lon": 74.8975,
+"geo_src": "PIN 305801 (GeoNames postal codes)",
+"pin": "305801",
+"address": "NH-8, Bandar Sindri, Kishangarh Dist-Ajmer"
+},
+"in0019": {
+"lat": 24.9718,
+"lon": 84.8742,
+"geo_src": "PIN 824236 (GeoNames postal codes)",
+"pin": "824236",
+"address": "SH-7, Gaya-Panchanpur Road,Village–Karhara, Post- Fatehpur, P.S. –Tekari,District-Gaya"
+},
+"in0020": {
+"lat": 10.6797,
+"lon": 79.536,
+"geo_src": "PIN 610005 (GeoNames postal codes)",
+"pin": "610005",
+"address": "Neelakudi,Tiruvarur"
+},
+"in0021": {
+"lat": 23.8414,
+"lon": 78.6908,
+"geo_src": "PIN 470003 (GeoNames postal codes)",
+"pin": "470003",
+"address": "Sagar,Gour Nagar,Patharia Hills"
+},
+"in0022": {
+"lat": 25.8916,
+"lon": 85.6643,
+"geo_src": "PIN 848125 (GeoNames postal codes)",
+"pin": "848125",
+"address": "Pusa, Samastipur"
+},
+"in0023": {
+"lat": 17.427,
+"lon": 78.5353,
+"geo_src": "PIN 500007 (GeoNames postal codes)",
+"pin": "500007",
+"address": "Near Tarnaka,Hyderabad"
+},
+"in0024": {
+"lat": 22.3218,
+"lon": 73.1663,
+"geo_src": "PIN 390004 (GeoNames postal codes)",
+"pin": "390004",
+"address": "Gati Shakti Vishwavidyalaya,Lalbaug,Vadodara"
+},
+"in0025": {
+"lat": 22.3781,
+"lon": 82.0563,
+"geo_src": "PIN 495009 (GeoNames postal codes)",
+"pin": "495009",
+"address": "Main Campus,Koni,Bilaspur"
+},
+"in0026": {
+"lat": 30.2139,
+"lon": 78.8041,
+"geo_src": "PIN 246174 (GeoNames postal codes)",
+"pin": "246174",
+"address": "Madhi Chauras,Srinagar,Garhwal"
+},
+"in0027": {
+"lat": 12.89,
+"lon": 80.2313,
+"geo_src": "PIN 600119 (GeoNames postal codes)",
+"pin": "600119",
+"address": "East Coast Road,Semmencherry,Chennai"
+},
+"in0028": {
+"lat": 28.5724,
+"lon": 77.0274,
+"geo_src": "PIN 110068 (GeoNames postal codes)",
+"pin": "110068",
+"address": "Maidan Garhi,New Delhi"
+},
+"in0029": {
+"lat": 28.5672,
+"lon": 77.2725,
+"geo_src": "PIN 110025 (GeoNames postal codes)",
+"pin": "110025",
+"address": "Maulana Mohammad Ali Jauhar Marg,Jamia Nagar"
+},
+"in0030": {
+"lat": 28.5553,
+"lon": 77.1743,
+"geo_src": "PIN 110067 (GeoNames postal codes)",
+"pin": "110067",
+"address": "New Mehrauli Road,New Delhi"
+},
+"in0031": {
+"lat": 20.7664,
+"lon": 78.7001,
+"geo_src": "PIN 442001 (GeoNames postal codes)",
+"pin": "442001",
+"address": "Gandhi Hills, Post- Hindi Vishwavidyalaya,Wardha"
+},
+"in0032": {
+"lat": 26.6703,
+"lon": 84.8962,
+"geo_src": "PIN 845401 (GeoNames postal codes)",
+"pin": "845401",
+"address": "Camp Office : Opposite Circuit House,Motihari,Distt: East Champaran"
+},
+"in0033": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795003 (GeoNames postal codes)",
+"pin": "795003",
+"address": "Canchipur, Imphal, Manipur"
+},
+"in0034": {
+"lat": 17.1316,
+"lon": 78.4112,
+"geo_src": "PIN 500032 (GeoNames postal codes)",
+"pin": "500032",
+"address": "Gachibowli,Hyderabad"
+},
+"in0035": {
+"lat": 23.498,
+"lon": 92.7292,
+"geo_src": "PIN 796009 (GeoNames postal codes)",
+"pin": "796009",
+"address": "Post Box No. 190,Aizwal"
+},
+"in0036": {
+"lat": 26.1661,
+"lon": 94.4871,
+"geo_src": "PIN 798627 (GeoNames postal codes)",
+"pin": "798627",
+"address": "HQ Campus: Lumami, Zunheboto,Kohima Campus: Meriema"
+},
+"in0037": {
+"lat": 25.2208,
+"lon": 85.4559,
+"geo_src": "PIN 803116 (GeoNames postal codes)",
+"pin": "803116",
+"address": "chabila road,Rajgir,Nalanda"
+},
+"in0038": {
+"lat": 13.2774,
+"lon": 79.6975,
+"geo_src": "PIN 517507 (GeoNames postal codes)",
+"pin": "517507",
+"address": "Near Balaji Colony, Tirupati"
+},
+"in0039": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795001 (GeoNames postal codes)",
+"pin": "795001",
+"address": "2nd floor, Olympic Bhawan,Khuman Lampak Sports Complex,Imphal"
+},
+"in0040": {
+"lat": 25.556,
+"lon": 92.0616,
+"geo_src": "PIN 793022 (GeoNames postal codes)",
+"pin": "793022",
+"address": "NEHU Campus,Shillong,Mawlai"
+},
+"in0041": {
+"lat": 11.9251,
+"lon": 79.5514,
+"geo_src": "PIN 605014 (GeoNames postal codes)",
+"pin": "605014",
+"address": "R Venkat Raman Nagar, Kalapet,Puducherry"
+},
+"in0042": {
+"lat": 26.2031,
+"lon": 81.3902,
+"geo_src": "PIN 229302 (GeoNames postal codes)",
+"pin": "229302",
+"address": "Near Fursatganj Airfield,Fursatganj,Dstt. Raebareli"
+},
+"in0043": {
+"lat": 27.1763,
+"lon": 93.7551,
+"geo_src": "PIN 791112 (GeoNames postal codes)",
+"pin": "791112",
+"address": "Rono Hills, P.O. Doimukh, Itanagar"
+},
+"in0044": {
+"lat": 25.4701,
+"lon": 78.5378,
+"geo_src": "PIN 284003 (GeoNames postal codes)",
+"pin": "284003",
+"address": "NH-75, Near Pahuj,Dam, Gwalier Road,Jhansi"
+},
+"in0045": {
+"lat": 17.4171,
+"lon": 78.4772,
+"geo_src": "PIN 500046 (GeoNames postal codes)",
+"pin": "500046",
+"address": "Jakaram Village, Mulugu District, Hyderabad"
+},
+"in0046": {
+"lat": 28.5531,
+"lon": 77.1916,
+"geo_src": "PIN 110016 (GeoNames postal codes)",
+"pin": "110016",
+"address": "Katwaria Sarai,New Mehrauli Road,New Delhi"
+},
+"in0047": {
+"lat": 27.3417,
+"lon": 88.7553,
+"geo_src": "PIN 737102 (GeoNames postal codes)",
+"pin": "737102",
+"address": "6th Mile, SamdurP.O. Tadong,Gangtok"
+},
+"in0048": {
+"lat": 34.3669,
+"lon": 75.5907,
+"geo_src": "PIN 194101 (GeoNames postal codes)",
+"pin": "194101",
+"address": "Melongthang Leh-Ladakh,Near FRL"
+},
+"in0049": {
+"lat": 28.5724,
+"lon": 77.0274,
+"geo_src": "PIN 110068 (GeoNames postal codes)",
+"pin": "110068",
+"address": "Rajpur Road, Maidan Garhi, New Delhi"
+},
+"in0050": {
+"lat": 26.7824,
+"lon": 92.9393,
+"geo_src": "PIN 784028 (GeoNames postal codes)",
+"pin": "784028",
+"address": "P.O. -Napaam, Tezpur, Dist. Sonitpur"
+},
+"in0051": {
+"lat": 23.0223,
+"lon": 81.5375,
+"geo_src": "PIN 484887 (GeoNames postal codes)",
+"pin": "484887",
+"address": "Makal Sadan,Amarkantak, Village-Lalpur,Dist-Anuppur"
+},
+"in0052": {
+"lat": 23.8903,
+"lon": 91.4025,
+"geo_src": "PIN 799130 (GeoNames postal codes)",
+"pin": "799130",
+"address": "NH8, University RdSuryamani Nagar,Agartala"
+},
+"in0053": {
+"lat": 25.4932,
+"lon": 81.8796,
+"geo_src": "PIN 211002 (GeoNames postal codes)",
+"pin": "211002",
+"address": "Senate House,University Road,Old Katra, Prayagraj"
+},
+"in0054": {
+"lat": 28.6764,
+"lon": 77.2074,
+"geo_src": "PIN 110007 (GeoNames postal codes)",
+"pin": "110007",
+"address": "North Delhi Campus,Near Mall Road"
+},
+"in0055": {
+"lat": 17.4171,
+"lon": 78.4772,
+"geo_src": "PIN 500046 (GeoNames postal codes)",
+"pin": "500046",
+"address": "P.O. Central University Campus, PROFESSOR C.R. RAO RAOD, GACHIBOWLI,Hyderabad"
+},
+"in0056": {
+"lat": 23.6823,
+"lon": 87.6864,
+"geo_src": "PIN 731235 (GeoNames postal codes)",
+"pin": "731235",
+"address": "PO : Santiniketan,Birbhum"
+},
+"in0057": {
+"lat": 23.0522,
+"lon": 72.5338,
+"geo_src": "PIN 380052 (GeoNames postal codes)",
+"pin": "380052",
+"address": "Mahatma Gandhi Labour Institute (MGLI), Drive-in Road, Memnagar, Ahmedabad"
+},
+"in0058": {
+"lat": 8.6085,
+"lon": 77.015,
+"geo_src": "PIN 695016 (GeoNames postal codes)",
+"pin": "695016",
+"address": "CET Campus, Alathara RdAmbady Nagar,Thiruvananthapuram"
+},
+"in0059": {
+"lat": 16.2988,
+"lon": 80.0915,
+"geo_src": "PIN 522034 (GeoNames postal codes)",
+"pin": "522034",
+"address": "Amaravathi Road,Lam, Guntur"
+},
+"in0060": {
+"lat": 16.3666,
+"lon": 80.3629,
+"geo_src": "PIN 522510 (GeoNames postal codes)",
+"pin": "522510",
+"address": "NH16,Nagarjuna Nagar,Guntur"
+},
+"in0061": {
+"lat": 26.6537,
+"lon": 81.999,
+"geo_src": "PIN 224229 (GeoNames postal codes)",
+"pin": "224229",
+"address": "Kumarganj, FaizabadAyodhya"
+},
+"in0062": {
+"lat": 17.1885,
+"lon": 82.0118,
+"geo_src": "PIN 533296 (GeoNames postal codes)",
+"pin": "533296",
+"address": "Raja Raja Nagar, Rajamahendravaram,"
+},
+"in0063": {
+"lat": 24.9796,
+"lon": 76.0327,
+"geo_src": "PIN 324001 (GeoNames postal codes)",
+"pin": "324001",
+"address": "Borkhera, Post Box No. 20, GPO Nayapura, Kota"
+},
+"in0064": {
+"lat": 24.9796,
+"lon": 76.0327,
+"geo_src": "PIN 324001 (GeoNames postal codes)",
+"pin": "324001",
+"address": "Borkhera, Post Box No. 20, GPO Nayapura, Kota"
+},
+"in0065": {
+"lat": 9.9151,
+"lon": 78.5987,
+"geo_src": "PIN 630003 (GeoNames postal codes)",
+"pin": "630003",
+"address": "Vallal Alagappar Valagam, KaraikudiKaraikudiSivaganga District"
+},
+"in0066": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 700160 (GeoNames postal codes)",
+"pin": "700160",
+"address": "IIA/27, New Town, KolkataNew Town, Kolkata"
+},
+"in0067": {
+"lat": 26.7042,
+"lon": 89.1455,
+"geo_src": "PIN 736122 (GeoNames postal codes)",
+"pin": "736122",
+"address": "P. O. - Alipurduar Court,Dist. - Alipurduar"
+},
+"in0068": {
+"lat": 22.4572,
+"lon": 72.7924,
+"geo_src": "PIN 388001 (GeoNames postal codes)",
+"pin": "388001",
+"address": "University Bhavan, Anand"
+},
+"in0069": {
+"lat": 15.5812,
+"lon": 79.8884,
+"geo_src": "PIN 523225 (GeoNames postal codes)",
+"pin": "523225",
+"address": "Pernamitta, Ongole, Prakasam District"
+},
+"in0070": {
+"lat": 16.4654,
+"lon": 80.6907,
+"geo_src": "PIN 521134 (GeoNames postal codes)",
+"pin": "521134",
+"address": "Vihsal Residency, Padmaja Nagar, Tadigadapa, Vijawada"
+},
+"in0071": {
+"lat": 17.7133,
+"lon": 83.2808,
+"geo_src": "PIN 530003 (GeoNames postal codes)",
+"pin": "530003",
+"address": "Waltair Junction,Visakhapatnam,"
+},
+"in0072": {
+"lat": 13.0484,
+"lon": 80.2473,
+"geo_src": "PIN 600025 (GeoNames postal codes)",
+"pin": "600025",
+"address": "Sardar Patel Road, Guindy, ChennaiGuindyChennai"
+},
+"in0073": {
+"lat": 11.6327,
+"lon": 79.4467,
+"geo_src": "PIN 608002 (GeoNames postal codes)",
+"pin": "608002",
+"address": "Annamalainagar,Cuddalore"
+},
+"in0074": {
+"lat": 27.9463,
+"lon": 95.1843,
+"geo_src": "PIN 791102 (GeoNames postal codes)",
+"pin": "791102",
+"address": "Pasighat"
+},
+"in0075": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "Chanakya National Law University Campus, Mithapur, Patna"
+},
+"in0076": {
+"lat": 26.794,
+"lon": 94.2565,
+"geo_src": "PIN 785013 (GeoNames postal codes)",
+"pin": "785013",
+"address": "Nowchaliah Gaon,Jorhat"
+},
+"in0077": {
+"lat": 27.1513,
+"lon": 94.7565,
+"geo_src": "PIN 785665 (GeoNames postal codes)",
+"pin": "785665",
+"address": "Basic tiniali, gadaghar nagar,Joysagar, Dicial Dhulia Gaon,Sivasagar, Guwahati"
+},
+"in0078": {
+"lat": 26.118,
+"lon": 91.4061,
+"geo_src": "PIN 781013 (GeoNames postal codes)",
+"pin": "781013",
+"address": "Tetelia Road, jalukbari, Guwahati"
+},
+"in0079": {
+"lat": 26.4493,
+"lon": 92.0374,
+"geo_src": "PIN 784125 (GeoNames postal codes)",
+"pin": "784125",
+"address": "Mangaldoi, Dist. Darrang"
+},
+"in0080": {
+"lat": 26.118,
+"lon": 91.4061,
+"geo_src": "PIN 781022 (GeoNames postal codes)",
+"pin": "781022",
+"address": "Khanapara, Guwahati,"
+},
+"in0081": {
+"lat": 26.7167,
+"lon": 94.2333,
+"geo_src": "PIN 785004 (GeoNames postal codes)",
+"pin": "785004",
+"address": "Jamuguri, Rowriah, Jorhat"
+},
+"in0082": {
+"lat": 22.3781,
+"lon": 82.0563,
+"geo_src": "PIN 495009 (GeoNames postal codes)",
+"pin": "495009",
+"address": "In front of Koni Police StationBilaspur- Ratanpur Road, Koni, Bilaspur(CG)"
+},
+"in0083": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462038 (GeoNames postal codes)",
+"pin": "462038",
+"address": "Mungalia Kot,Rajharsh Colony, Kolar MargBhopal"
+},
+"in0085": {
+"lat": 31.6383,
+"lon": 76.9929,
+"geo_src": "PIN 175008 (GeoNames postal codes)",
+"pin": "175008",
+"address": "SLBS Medical College & Hospital CampusNer Chowk, Distt- Mandi,Mandi"
+},
+"in0086": {
+"lat": 24.557,
+"lon": 81.3459,
+"geo_src": "PIN 486003 (GeoNames postal codes)",
+"pin": "486003",
+"address": "Sirmour Road,Ananthpur,Rewa"
+},
+"in0087": {
+"lat": 21.1183,
+"lon": 81.7987,
+"geo_src": "PIN 493661 (GeoNames postal codes)",
+"pin": "493661",
+"address": "Uparwara, Atal Nagar, Sector 40, Nava Raipur C.G.Raipur,"
+},
+"in0088": {
+"lat": 26.9298,
+"lon": 75.8994,
+"geo_src": "PIN area 30301x (GeoNames postal codes)",
+"pin": "303017",
+"address": "3rd Floor, Rajiv Gandhi Bhawan, Shiksha Sankul, J.L.N. Marg, Jaipur"
+},
+"in0089": {
+"lat": 30.4846,
+"lon": 74.8746,
+"geo_src": "PIN 151203 (GeoNames postal codes)",
+"pin": "151203",
+"address": "Sadiq Road, Faridkot"
+},
+"in0090": {
+"lat": 33.3102,
+"lon": 74.3988,
+"geo_src": "PIN 185234 (GeoNames postal codes)",
+"pin": "185234",
+"address": "Baba Ghulam Shah Badshah University, Rajouri, J&K - 185234Road,Chinnai Himmat, Jammu"
+},
+"in0091": {
+"lat": 26.1511,
+"lon": 85.3308,
+"geo_src": "PIN 842001 (GeoNames postal codes)",
+"pin": "842001",
+"address": "Kalambagh Rd, Musahri, Muzaffarpur"
+},
+"in0092": {
+"lat": 15.9978,
+"lon": 75.5946,
+"geo_src": "PIN 587301 (GeoNames postal codes)",
+"pin": "587301",
+"address": "Mudhol Road, Jamkhandi"
+},
+"in0093": {
+"lat": 25.5228,
+"lon": 80.5372,
+"geo_src": "PIN 210001 (GeoNames postal codes)",
+"pin": "210001",
+"address": "Near New Circuit House,Banda"
+},
+"in0094": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560056 (GeoNames postal codes)",
+"pin": "560056",
+"address": "Jnana Bharathi, Bangalore"
+},
+"in0095": {
+"lat": 23.141,
+"lon": 87.135,
+"geo_src": "PIN 722155 (GeoNames postal codes)",
+"pin": "722155",
+"address": "Main Campus, Bankura Block-II, P.O.-PurandarpurPO Bhagabandh,Dist. Bankura"
+},
+"in0096": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462026 (GeoNames postal codes)",
+"pin": "462026",
+"address": "Hoshangabad Road, Bhopal"
+},
+"in0097": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560064 (GeoNames postal codes)",
+"pin": "560064",
+"address": "Rukmini Knowledge Park, kattigenahalli, Bengaluru"
+},
+"in0098": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560072 (GeoNames postal codes)",
+"pin": "560072",
+"address": "JNANABHARTI MAIN ROAD, NAGARABHAVI BENGALURUNagarabhavi P.O, Bengaluru"
+},
+"in0099": {
+"lat": 13.1206,
+"lon": 78.193,
+"geo_src": "PIN 563103 (GeoNames postal codes)",
+"pin": "563103",
+"address": "Devaraj Urs Extension, Tamaka Kolar, Karnataka"
+},
+"in0100": {
+"lat": 19.3355,
+"lon": 84.8685,
+"geo_src": "PIN 760007 (GeoNames postal codes)",
+"pin": "760007",
+"address": "Berhampur, Bhanja Bihar, Dt. Ganjam"
+},
+"in0101": {
+"lat": 29.1398,
+"lon": 76.8139,
+"geo_src": "PIN 131305 (GeoNames postal codes)",
+"pin": "131305",
+"address": "B.P.S. Mahila Vishwavidyalaya, Khanpur Kalan, Sonipat SonipatSonipat, Haryana"
+},
+"in0102": {
+"lat": 21.5846,
+"lon": 70.1405,
+"geo_src": "PIN 362640 (GeoNames postal codes)",
+"pin": "362640",
+"address": "Govt. Polytechnic College, Bilkha Road, Khadiya, Junagadh"
+},
+"in0103": {
+"lat": 10.9111,
+"lon": 77.0415,
+"geo_src": "PIN 641046 (GeoNames postal codes)",
+"pin": "641046",
+"address": "Bharathiar University, Marudhamalai Main Road, Coimbatore-641046PIN - 641 046.Tamil Nadu"
+},
+"in0104": {
+"lat": 10.6605,
+"lon": 78.7889,
+"geo_src": "PIN 620024 (GeoNames postal codes)",
+"pin": "620024",
+"address": "Palkalaiperur,Tiruchirappalli"
+},
+"in0105": {
+"lat": 26.7686,
+"lon": 81.0295,
+"geo_src": "PIN 226001 (GeoNames postal codes)",
+"pin": "226001",
+"address": "Near, 1, Parivartan Chowk, Qaisar Bagh, Lucknow"
+},
+"in0106": {
+"lat": 26.3402,
+"lon": 91.0108,
+"geo_src": "PIN 781325 (GeoNames postal codes)",
+"pin": "781325",
+"address": "Pathsala,Barpeta"
+},
+"in0107": {
+"lat": 25.8967,
+"lon": 86.7916,
+"geo_src": "PIN 852113 (GeoNames postal codes)",
+"pin": "852113",
+"address": "Singheshwar Road, NH 106, Madhepura"
+},
+"in0108": {
+"lat": 17.9528,
+"lon": 77.2265,
+"geo_src": "PIN 585415 (GeoNames postal codes)",
+"pin": "585415",
+"address": "Gnyana Karanji, Halhalli"
+},
+"in0109": {
+"lat": 22.9394,
+"lon": 88.6378,
+"geo_src": "PIN 741252 (GeoNames postal codes)",
+"pin": "741252",
+"address": "Mohanpur, Nadia, West BengalDistt. Nadia 741 252 (WB)"
+},
+"in0110": {
+"lat": 25.266,
+"lon": 87.1139,
+"geo_src": "PIN 813210 (GeoNames postal codes)",
+"pin": "813210",
+"address": "Sabour (BhagalPur)"
+},
+"in0111": {
+"lat": 25.6716,
+"lon": 85.0646,
+"geo_src": "PIN 800014 (GeoNames postal codes)",
+"pin": "800014",
+"address": "Bihar Veterinary College Campus, Patna"
+},
+"in0112": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "6th Floor, Examination Block, AKU Campus, Mithapur, Patna"
+},
+"in0113": {
+"lat": 25.2208,
+"lon": 85.4559,
+"geo_src": "PIN 803116 (GeoNames postal codes)",
+"pin": "803116",
+"address": "Rajgir, Nalanda,"
+},
+"in0114": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "Mithapur, Patna"
+},
+"in0115": {
+"lat": 21.9673,
+"lon": 84.6737,
+"geo_src": "PIN 769015 (GeoNames postal codes)",
+"pin": "769015",
+"address": "Chhend Colony, Rourkela"
+},
+"in0116": {
+"lat": 28.146,
+"lon": 73.2033,
+"geo_src": "PIN 334004 (GeoNames postal codes)",
+"pin": "334004",
+"address": "RIICO Karni Industrial Area, Pugal Road, Bikaner"
+},
+"in0117": {
+"lat": 23.8293,
+"lon": 86.4719,
+"geo_src": "PIN 828130 (GeoNames postal codes)",
+"pin": "828130",
+"address": "Govt. Polytechnic RoadDhanbad"
+},
+"in0118": {
+"lat": 26.4573,
+"lon": 93.8334,
+"geo_src": "PIN 785621 (GeoNames postal codes)",
+"pin": "785621",
+"address": "Golghat"
+},
+"in0119": {
+"lat": 23.4581,
+"lon": 85.2857,
+"geo_src": "PIN 834006 (GeoNames postal codes)",
+"pin": "834006",
+"address": "Kanke Patratu Rd,Ranchi"
+},
+"in0120": {
+"lat": 21.7352,
+"lon": 73.6483,
+"geo_src": "PIN 393145 (GeoNames postal codes)",
+"pin": "393145",
+"address": "Vocational Training Centre (VTC), Vavdi Road,  Distt.- Narmada"
+},
+"in0121": {
+"lat": 23.9536,
+"lon": 87.6665,
+"geo_src": "PIN 731204 (GeoNames postal codes)",
+"pin": "731204",
+"address": "Shibpur, P.O. - Bolpur, Dist. - Birbhum,"
+},
+"in0122": {
+"lat": 26.4567,
+"lon": 90.2525,
+"geo_src": "PIN 783370 (GeoNames postal codes)",
+"pin": "783370",
+"address": "Debargaon, P.O. Rangalikhata,Kokrajhar"
+},
+"in0123": {
+"lat": 26.4213,
+"lon": 90.5965,
+"geo_src": "PIN 783380 (GeoNames postal codes)",
+"pin": "783380",
+"address": "Bongaigaon,"
+},
+"in0124": {
+"lat": 25.5043,
+"lon": 78.952,
+"geo_src": "PIN 284128 (GeoNames postal codes)",
+"pin": "284128",
+"address": "Kanpur Road, Jhansi"
+},
+"in0125": {
+"lat": 23.4278,
+"lon": 87.7677,
+"geo_src": "PIN 713104 (GeoNames postal codes)",
+"pin": "713104",
+"address": "Burdwan Rajbati, Raiganj,Bardhaman"
+},
+"in0126": {
+"lat": 22.5553,
+"lon": 88.3558,
+"geo_src": "PIN 700073 (GeoNames postal codes)",
+"pin": "700073",
+"address": "Calcutta University, College Square,Kolkata"
+},
+"in0127": {
+"lat": 11.2333,
+"lon": 76.0375,
+"geo_src": "PIN 673635 (GeoNames postal codes)",
+"pin": "673635",
+"address": "Calicut University P.O.Malappuram DistrictCalicut"
+},
+"in0128": {
+"lat": 25.6292,
+"lon": 90.1911,
+"geo_src": "PIN 794105 (GeoNames postal codes)",
+"pin": "794105",
+"address": "West Garo Hills DistrictTura, Balalgre, P. O. Damalgre"
+},
+"in0129": {
+"lat": 11.9569,
+"lon": 77.0998,
+"geo_src": "PIN 571313 (GeoNames postal codes)",
+"pin": "571313",
+"address": "Chamarajanagara"
+},
+"in0130": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "Mithapur, Nyaya Nagar, Patna"
+},
+"in0131": {
+"lat": 26.5989,
+"lon": 80.2289,
+"geo_src": "PIN 208002 (GeoNames postal codes)",
+"pin": "208002",
+"address": "Agricultural College Lane,Nawabganj,Kanpur"
+},
+"in0132": {
+"lat": 28.6418,
+"lon": 75.9763,
+"geo_src": "PIN 127021 (GeoNames postal codes)",
+"pin": "127021",
+"address": "Hansi Road,  Bhiwani"
+},
+"in0134": {
+"lat": 29.6148,
+"lon": 74.9015,
+"geo_src": "PIN 125055 (GeoNames postal codes)",
+"pin": "125055",
+"address": "Barnala Road, Near Mini Sectt. SirsaHaryana -125 055"
+},
+"in0135": {
+"lat": 29.3166,
+"lon": 76.293,
+"geo_src": "PIN 126102 (GeoNames postal codes)",
+"pin": "126102",
+"address": "Chaudhary Ranbir Singh University, Rohtak Road, Jind"
+},
+"in0136": {
+"lat": 31.9605,
+"lon": 76.5313,
+"geo_src": "PIN 176062 (GeoNames postal codes)",
+"pin": "176062",
+"address": "District Kangra Himachal PradeshTehsil, Palampur,Dist.-Kangra"
+},
+"in0137": {
+"lat": 26.418,
+"lon": 80.298,
+"geo_src": "PIN 208024 (GeoNames postal codes)",
+"pin": "208024",
+"address": "Kalyanpur, Kanpur"
+},
+"in0138": {
+"lat": 21.2518,
+"lon": 81.2405,
+"geo_src": "PIN 491001 (GeoNames postal codes)",
+"pin": "491001",
+"address": "Dau Shri Vasudev Chandrakar Kamdhenu Vishwavidyala, Anjora, Durg"
+},
+"in0139": {
+"lat": 21.2818,
+"lon": 81.4306,
+"geo_src": "PIN 490009 (GeoNames postal codes)",
+"pin": "490009",
+"address": "North Park Avenue , Sector-8Bhilai, DurgChatisgarh"
+},
+"in0140": {
+"lat": 23.0976,
+"lon": 72.8913,
+"geo_src": "PIN 382021 (GeoNames postal codes)",
+"pin": "382021",
+"address": "Subhash Chandra Bose Shikshan Sankul, Sector-20, Gandhinagar"
+},
+"in0141": {
+"lat": 29.1328,
+"lon": 75.6576,
+"geo_src": "PIN 125004 (GeoNames postal codes)",
+"pin": "125004",
+"address": "Directorate of Human resource Management"
+},
+"in0142": {
+"lat": 15.6835,
+"lon": 78.1919,
+"geo_src": "PIN 518007 (GeoNames postal codes)",
+"pin": "518007",
+"address": "Silver Jubilee Government College Campus, Kurnool"
+},
+"in0143": {
+"lat": 32.7155,
+"lon": 74.951,
+"geo_src": "PIN 180016 (GeoNames postal codes)",
+"pin": "180016",
+"address": "Adjoining G.G.M. Science College,Canal Road,Jammu"
+},
+"in0144": {
+"lat": 34.0672,
+"lon": 74.8257,
+"geo_src": "PIN 190008 (GeoNames postal codes)",
+"pin": "190008",
+"address": "Gogji-Bagh,Srinagar"
+},
+"in0145": {
+"lat": 10.1975,
+"lon": 76.2147,
+"geo_src": "PIN 682022 (GeoNames postal codes)",
+"pin": "682022",
+"address": "Cochin University of Science and technology, Kochi, Ernakulam, Kerala State"
+},
+"in0146": {
+"lat": 18.5247,
+"lon": 73.8471,
+"geo_src": "PIN 411005 (GeoNames postal codes)",
+"pin": "411005",
+"address": "Wellesley Road,Shivajinagar,Pune"
+},
+"in0147": {
+"lat": 26.291,
+"lon": 89.3437,
+"geo_src": "PIN 736101 (GeoNames postal codes)",
+"pin": "736101",
+"address": "COOCH BEHAR PANCHANAN BARMA UNIVERSITY, Panchanan Nagar, Vivekananda Street, Cooch Behar - 736101, West Bengal, IndiaCooch Behar"
+},
+"in0148": {
+"lat": 26.2528,
+"lon": 91.5362,
+"geo_src": "PIN 781001 (GeoNames postal codes)",
+"pin": "781001",
+"address": "PANBAZAR,Guwahati"
+},
+"in0149": {
+"lat": 28.8917,
+"lon": 76.6118,
+"geo_src": "PIN 124001 (GeoNames postal codes)",
+"pin": "124001",
+"address": "Sector-6, Near Rajiv Gandhi Stadium, Rohtak"
+},
+"in0150": {
+"lat": 24.8616,
+"lon": 87.887,
+"geo_src": "PIN 733101 (GeoNames postal codes)",
+"pin": "733101",
+"address": "North Chakbhabani (near LIC office)Balurghat, Dakshin Dinajpur"
+},
+"in0151": {
+"lat": 17.7364,
+"lon": 82.9948,
+"geo_src": "PIN 531035 (GeoNames postal codes)",
+"pin": "531035",
+"address": "Sabbavaram, Pedawaltair, Visakhapatnam"
+},
+"in0152": {
+"lat": 27.0886,
+"lon": 88.5287,
+"geo_src": "PIN 734313 (GeoNames postal codes)",
+"pin": "734313",
+"address": "Jogighat MangpuDist.- Darjeeling,"
+},
+"in0153": {
+"lat": 14.3005,
+"lon": 75.9817,
+"geo_src": "PIN 577007 (GeoNames postal codes)",
+"pin": "577007",
+"address": "Davangere University, Shivagangotri, DavangereDavangere Karnataka-577002"
+},
+"in0154": {
+"lat": 29.098,
+"lon": 77.0684,
+"geo_src": "PIN 131039 (GeoNames postal codes)",
+"pin": "131039",
+"address": "50th K.M. Stone, N.H. 1, Murthal (Sonepat) Haryana, India"
+},
+"in0155": {
+"lat": 26.7899,
+"lon": 83.32,
+"geo_src": "PIN 273009 (GeoNames postal codes)",
+"pin": "273009",
+"address": "Civil Lines, GorakhpurPIN - 273 009. (U.P.)"
+},
+"in0156": {
+"lat": 28.5189,
+"lon": 77.2131,
+"geo_src": "PIN 110017 (GeoNames postal codes)",
+"pin": "110017",
+"address": "M.B. Road, Sector - III, Pushp Vihar"
+},
+"in0157": {
+"lat": 28.6764,
+"lon": 77.2074,
+"geo_src": "PIN 110007 (GeoNames postal codes)",
+"pin": "110007",
+"address": "Integrated Institute of Technology Complex, Sector-9, Dwarka"
+},
+"in0158": {
+"lat": 28.6921,
+"lon": 77.2245,
+"geo_src": "PIN 110054 (GeoNames postal codes)",
+"pin": "110054",
+"address": "Ludlow Castle Sports ComplexShamnath MargDelhi"
+},
+"in0159": {
+"lat": 28.7121,
+"lon": 77.206,
+"geo_src": "PIN 110009 (GeoNames postal codes)",
+"pin": "110009",
+"address": "P 625 & 745, Outram Lane, New Delhi"
+},
+"in0160": {
+"lat": 28.7581,
+"lon": 77.1309,
+"geo_src": "PIN 110042 (GeoNames postal codes)",
+"pin": "110042",
+"address": "Shahbad Daultapur, Bawana Road, Rohini"
+},
+"in0161": {
+"lat": 22.7233,
+"lon": 75.87,
+"geo_src": "PIN 452001 (GeoNames postal codes)",
+"pin": "452001",
+"address": "R.N.Tagore Marg,Indore"
+},
+"in0162": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795001 (GeoNames postal codes)",
+"pin": "795001",
+"address": "Imphal, Manipur"
+},
+"in0163": {
+"lat": 21.5371,
+"lon": 85.7051,
+"geo_src": "PIN 758001 (GeoNames postal codes)",
+"pin": "758001",
+"address": "Keonjhar"
+},
+"in0164": {
+"lat": 23.2393,
+"lon": 80.0021,
+"geo_src": "PIN 482001 (GeoNames postal codes)",
+"pin": "482001",
+"address": "BRBRAITT Campus South Civil Lines ,Ridge Road Jabalpur Ridge Road,Civil Lines, Jabalpur"
+},
+"in0165": {
+"lat": 23.0401,
+"lon": 73.0053,
+"geo_src": "PIN 387001 (GeoNames postal codes)",
+"pin": "387001",
+"address": "P.Box No. 35 College Road, Nadiad"
+},
+"in0166": {
+"lat": 22.4328,
+"lon": 88.2677,
+"geo_src": "PIN 743368 (GeoNames postal codes)",
+"pin": "743368",
+"address": "Sarisha, Diamond Harbour Road, South 24 Parganas, West BengalDiamond Harbour Road, District: South 24 paraganas,"
+},
+"in0167": {
+"lat": 27.3664,
+"lon": 95.0562,
+"geo_src": "PIN 786004 (GeoNames postal codes)",
+"pin": "786004",
+"address": "Rajabheta,Dibrugarh"
+},
+"in0168": {
+"lat": 30.3213,
+"lon": 78.04,
+"geo_src": "PIN 248001 (GeoNames postal codes)",
+"pin": "248001",
+"address": "Campus Office388/2, Indira NagarDehradun"
+},
+"in0169": {
+"lat": 14.5122,
+"lon": 78.9734,
+"geo_src": "PIN 516162 (GeoNames postal codes)",
+"pin": "516162",
+"address": "Chinnamachupalli, Chenur, Rayalapanthulapalle"
+},
+"in0170": {
+"lat": 26.8585,
+"lon": 80.9719,
+"geo_src": "PIN 226031 (GeoNames postal codes)",
+"pin": "226031",
+"address": "Jankipuram ExtensionJankipuram Extension Yojna,Lucknow"
+},
+"in0171": {
+"lat": 15.7074,
+"lon": 78.0736,
+"geo_src": "PIN 518002 (GeoNames postal codes)",
+"pin": "518002",
+"address": "Pandipadu Village, Gooty Rd, Kurnool"
+},
+"in0172": {
+"lat": 18.4879,
+"lon": 83.7825,
+"geo_src": "PIN 532410 (GeoNames postal codes)",
+"pin": "532410",
+"address": "Ambedkar University Road,Etcherla,Dist. Srikakulam"
+},
+"in0173": {
+"lat": 22.6438,
+"lon": 75.8177,
+"geo_src": "PIN 453441 (GeoNames postal codes)",
+"pin": "453441",
+"address": "Dr. Ambedkar Nagar, Mhow-453441Dist-Indore, MP"
+},
+"in0174": {
+"lat": 16.8946,
+"lon": 81.4023,
+"geo_src": "PIN 534001 (GeoNames postal codes)",
+"pin": "534001",
+"address": "Eluru, Eluru District,"
+},
+"in0175": {
+"lat": 29.0617,
+"lon": 76.9148,
+"geo_src": "PIN 131029 (GeoNames postal codes)",
+"pin": "131029",
+"address": "Dr. B.R. Ambedkar National Law University, Plot No. 5, Rajiv Gandhi Education City (RGEC), National Capital Region, P.O. Rai, Sonipat, HaryanaSonipat,"
+},
+"in0176": {
+"lat": 28.7106,
+"lon": 77.2115,
+"geo_src": "PIN 110006 (GeoNames postal codes)",
+"pin": "110006",
+"address": "Lothian Road, Kashmere Gate",
+"approx": true,
+"note": "PIN code state differs from listed state"
+},
+"in0177": {
+"lat": 28.7106,
+"lon": 77.2115,
+"geo_src": "PIN 110006 (GeoNames postal codes)",
+"pin": "110006",
+"address": "Lothian Road, Kashmere Gate"
+},
+"in0178": {
+"lat": 17.4334,
+"lon": 78.4111,
+"geo_src": "PIN 500033 (GeoNames postal codes)",
+"pin": "500033",
+"address": "Prof. G. Ram Reddy Marg, Road No. 46, Jubilee Hills, HyderabadHyderabad - 500 033."
+},
+"in0179": {
+"lat": 20.0291,
+"lon": 75.2816,
+"geo_src": "PIN 431004 (GeoNames postal codes)",
+"pin": "431004",
+"address": "University Campus, Near Soneri Mahal, Jaisingpura, Aurangabad"
+},
+"in0180": {
+"lat": 22.7611,
+"lon": 72.2477,
+"geo_src": "PIN 382481 (GeoNames postal codes)",
+"pin": "382481",
+"address": "Jyotirmay' Parisar, Dr Babasaheb Ambedkar Open University Marg,Sarkhej Gandhinagar Highway, Chharodi, Ahmedabad"
+},
+"in0181": {
+"lat": 18.9742,
+"lon": 73.7698,
+"geo_src": "PIN 402103 (GeoNames postal codes)",
+"pin": "402103",
+"address": "Dr. Babasaheb Ambedkar Technological University LonereVidyavihar, A/P Lonere, Tal. Mangaon, Dist. Raigad, Maharashtra, 402013Lonere-402103, Dt-Raigad."
+},
+"in0182": {
+"lat": 26.755,
+"lon": 75.5831,
+"geo_src": "PIN 302015 (GeoNames postal codes)",
+"pin": "302015",
+"address": "J.L.N Marg, Jaipur"
+},
+"in0183": {
+"lat": 19.0031,
+"lon": 72.8456,
+"geo_src": "PIN 400032 (GeoNames postal codes)",
+"pin": "400032",
+"address": "15, Madam Cams Road, Fort, Mumbai15 Madame Cama Road,Mumbai"
+},
+"in0184": {
+"lat": 16.5627,
+"lon": 80.8006,
+"geo_src": "PIN 520008 (GeoNames postal codes)",
+"pin": "520008",
+"address": "near Ramavarappadu,Vijayawada"
+},
+"in0185": {
+"lat": 20.696,
+"lon": 77.0981,
+"geo_src": "PIN 444104 (GeoNames postal codes)",
+"pin": "444104",
+"address": "Krishi Nagar Post Office, AKOLA, MaharashtraAkola - 444 104."
+},
+"in0186": {
+"lat": 25.3031,
+"lon": 81.9614,
+"geo_src": "PIN 211013 (GeoNames postal codes)",
+"pin": "211013",
+"address": "Gaddopur, Phaphamau, Prayagraj"
+},
+"in0187": {
+"lat": 26.6172,
+"lon": 82.2107,
+"geo_src": "PIN 224001 (GeoNames postal codes)",
+"pin": "224001",
+"address": "Allahabad Road Faizabad, Ayodhya"
+},
+"in0188": {
+"lat": 26.8288,
+"lon": 81.0147,
+"geo_src": "PIN 226010 (GeoNames postal codes)",
+"pin": "226010",
+"address": "Vibhuti Khand,Gomti Nagar,Lucknow"
+},
+"in0189": {
+"lat": 26.8416,
+"lon": 80.9069,
+"geo_src": "PIN 226012 (GeoNames postal codes)",
+"pin": "226012",
+"address": "L.D.A.,Kanpur Road scheme,LucknowLucknow, U.P."
+},
+"in0190": {
+"lat": 26.8416,
+"lon": 80.9069,
+"geo_src": "PIN 226017 (GeoNames postal codes)",
+"pin": "226017",
+"address": "5th Floor,Administrative BuildingMohaan Road, Lucknow"
+},
+"in0191": {
+"lat": 23.3853,
+"lon": 85.2923,
+"geo_src": "PIN 834008 (GeoNames postal codes)",
+"pin": "834008",
+"address": "P.O. - Ranchi University MorabadiRanchi"
+},
+"in0192": {
+"lat": 31.0429,
+"lon": 76.9095,
+"geo_src": "PIN 173230 (GeoNames postal codes)",
+"pin": "173230",
+"address": "Nauni Solan (HP)"
+},
+"in0193": {
+"lat": 16.8059,
+"lon": 81.4021,
+"geo_src": "PIN 534101 (GeoNames postal codes)",
+"pin": "534101",
+"address": "Venkataramannagudem, West Godavari District"
+},
+"in0194": {
+"lat": 13.7135,
+"lon": 79.1475,
+"geo_src": "PIN 517426 (GeoNames postal codes)",
+"pin": "517426",
+"address": "Srinivasavanam, Kuppam,Dist : Chitoor"
+},
+"in0195": {
+"lat": 21.4898,
+"lon": 86.917,
+"geo_src": "PIN 756020 (GeoNames postal codes)",
+"pin": "756020",
+"address": "Vyas Vihar, Nuapadhi, Balasore"
+},
+"in0196": {
+"lat": 28.9407,
+"lon": 79.709,
+"geo_src": "PIN 263145 (GeoNames postal codes)",
+"pin": "263145",
+"address": "PantnagarUdham Singh Nagar-263 145Uttarakhand"
+},
+"in0197": {
+"lat": 21.4925,
+"lon": 83.9853,
+"geo_src": "PIN 768004 (GeoNames postal codes)",
+"pin": "768004",
+"address": "Amruta Vihar, Sambalpur"
+},
+"in0198": {
+"lat": 26.118,
+"lon": 91.4061,
+"geo_src": "PIN 781014 (GeoNames postal codes)",
+"pin": "781014",
+"address": "Gopinath Bordoloi Nagar,Guwahati -781014  KAMRUP , AssamGuwahati"
+},
+"in0199": {
+"lat": 28.5569,
+"lon": 77.4617,
+"geo_src": "PIN area 20130x (GeoNames postal codes)",
+"pin": "201308",
+"address": "Greater Noida, Dist: Gautam Budh -Nagar,"
+},
+"in0200": {
+"lat": 15.4296,
+"lon": 73.9419,
+"geo_src": "PIN 403206 (GeoNames postal codes)",
+"pin": "403206",
+"address": "Taleigao Plateau"
+},
+"in0201": {
+"lat": 19.69,
+"lon": 74.6762,
+"geo_src": "PIN 422605 (GeoNames postal codes)",
+"pin": "422605",
+"address": "M.I.D.C. Road ComplexGodchiroli, Maharashtra"
+},
+"in0202": {
+"lat": 23.4752,
+"lon": 74.3639,
+"geo_src": "PIN 327001 (GeoNames postal codes)",
+"pin": "327001",
+"address": "Collector choraha, Subhash Nagar, Banswara"
+},
+"in0203": {
+"lat": 22.4968,
+"lon": 70.0823,
+"geo_src": "PIN 361008 (GeoNames postal codes)",
+"pin": "361008",
+"address": "Gujarat Ayurved University, Opp. B Division Police Station, Guru Dwara Road, Jamnagar-361008Jamnagar-361 008"
+},
+"in0204": {
+"lat": 23.0976,
+"lon": 72.8913,
+"geo_src": "PIN area 38201x (GeoNames postal codes)",
+"pin": "382011",
+"address": "C/o Gujarat State Biotechnology Mission,Block 11, 9th Floor, Udyog Bhawan,Gandhinagar"
+},
+"in0205": {
+"lat": 23.1505,
+"lon": 72.6399,
+"geo_src": "PIN 382426 (GeoNames postal codes)",
+"pin": "382426",
+"address": "ATTALIKA AVENUE, KNOWLEDGE CORRIDOR, KOBA, SUB P.O. KOBA, GANDHINAGAR, GUJARATKoba (Sub P.O)Gandhinagar,"
+},
+"in0206": {
+"lat": 22.4572,
+"lon": 72.7924,
+"geo_src": "PIN 388001 (GeoNames postal codes)",
+"pin": "388001",
+"address": "ATIC Building, Borsad Chokdi,Anad,"
+},
+"in0207": {
+"lat": 23.1116,
+"lon": 72.5722,
+"geo_src": "PIN 382424 (GeoNames postal codes)",
+"pin": "382424",
+"address": "Nr.Vishwakarma Government Engineering College Nr.Visat Three Roads, Visat - Gandhinagar Highway Chandkheda, Ahmedabad Nr.Visat Three Roads, Visat - Gandhinagar HighwayChandkheda, Ahmedabad"
+},
+"in0208": {
+"lat": 23.0333,
+"lon": 72.6181,
+"geo_src": "PIN 380009 (GeoNames postal codes)",
+"pin": "380009",
+"address": "P.B.No.4010, Navrangpura,Ahmedabad"
+},
+"in0209": {
+"lat": 22.9764,
+"lon": 72.836,
+"geo_src": "PIN 380016 (GeoNames postal codes)",
+"pin": "380016",
+"address": "IKDRC-ITS Premises, Civil Hospital - Medicity Campus, Asarwa, Ahmedabad – 380 016, Gujarat, India. Civil Hospital Campus,Asarwa, Ahmedabad"
+},
+"in0210": {
+"lat": 17.2967,
+"lon": 76.6671,
+"geo_src": "PIN 585106 (GeoNames postal codes)",
+"pin": "585106",
+"address": "GULBARGA UNIVERSITY, KALBURGI, KARNATKAPIN - 585 106, KARNATAKA"
+},
+"in0211": {
+"lat": 30.8047,
+"lon": 75.8361,
+"geo_src": "PIN 141004 (GeoNames postal codes)",
+"pin": "141004",
+"address": "Ferozepur Road, Ludhiana"
+},
+"in0212": {
+"lat": 28.6317,
+"lon": 77.0425,
+"geo_src": "PIN 110078 (GeoNames postal codes)",
+"pin": "110078",
+"address": "Sector-16C, Dwarka,  New Delhi"
+},
+"in0213": {
+"lat": 29.0755,
+"lon": 75.7562,
+"geo_src": "PIN 125001 (GeoNames postal codes)",
+"pin": "125001",
+"address": "Hisar-Delhi Bypass Rd, Hisar, Haryana"
+},
+"in0214": {
+"lat": 28.8501,
+"lon": 78.8297,
+"geo_src": "PIN 244001 (GeoNames postal codes)",
+"pin": "244001",
+"address": "Hardadpur, Moradabad,"
+},
+"in0215": {
+"lat": 31.6029,
+"lon": 74.8732,
+"geo_src": "PIN 143005 (GeoNames postal codes)",
+"pin": "143005",
+"address": "G.T Road Amritsar, Amritsar"
+},
+"in0216": {
+"lat": 31.5344,
+"lon": 75.8827,
+"geo_src": "PIN 146001 (GeoNames postal codes)",
+"pin": "146001",
+"address": "Una Rd, Hoshiarpur"
+},
+"in0217": {
+"lat": 25.0165,
+"lon": 92.549,
+"geo_src": "PIN 788004 (GeoNames postal codes)",
+"pin": "788004",
+"address": "College Road, Silchar, Cachar"
+},
+"in0218": {
+"lat": 28.4001,
+"lon": 76.9661,
+"geo_src": "PIN 122018 (GeoNames postal codes)",
+"pin": "122018",
+"address": "Gurugram University, Sec-51, Mayfield Garden, Gurugram Haryana Gurugram, Haryana Sector-51,Gurugram"
+},
+"in0219": {
+"lat": 26.5989,
+"lon": 80.2289,
+"geo_src": "PIN 208002 (GeoNames postal codes)",
+"pin": "208002",
+"address": "Nawabganj, Kanpur"
+},
+"in0220": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 743245 (GeoNames postal codes)",
+"pin": "743245",
+"address": "North 24 parganas"
+},
+"in0221": {
+"lat": 26.755,
+"lon": 75.5831,
+"geo_src": "PIN 302015 (GeoNames postal codes)",
+"pin": "302015",
+"address": "II Floor, Rajiv Gandhi Vidya Bhavan, Shiksha Sankul, JLN Marg, Jaipur"
+},
+"in0222": {
+"lat": 13.018,
+"lon": 76.2082,
+"geo_src": "PIN 573226 (GeoNames postal codes)",
+"pin": "573226",
+"address": "Hemagangothri, Hassan"
+},
+"in0223": {
+"lat": 14.6293,
+"lon": 75.5138,
+"geo_src": "PIN 581110 (GeoNames postal codes)",
+"pin": "581110",
+"address": "Kerimattihalli, Haveri"
+},
+"in0224": {
+"lat": 21.2518,
+"lon": 81.2405,
+"geo_src": "PIN 491001 (GeoNames postal codes)",
+"pin": "491001",
+"address": "Raipur Naka,Durg"
+},
+"in0225": {
+"lat": 23.7708,
+"lon": 71.7676,
+"geo_src": "PIN 384265 (GeoNames postal codes)",
+"pin": "384265",
+"address": "Hemchandracharya North Gujarat University, Patan Patan- 384 265. (GUJARAT)"
+},
+"in0226": {
+"lat": 30.3213,
+"lon": 78.04,
+"geo_src": "PIN 248001 (GeoNames postal codes)",
+"pin": "248001",
+"address": "124, Ganga ViharOpposite Roadways WorkshopHaridwar Road, Dehradun"
+},
+"in0227": {
+"lat": 21.2845,
+"lon": 81.8203,
+"geo_src": "PIN 492002 (GeoNames postal codes)",
+"pin": "492002",
+"address": "Nava Raipur Atal Nagar, RaipurChattisgarh-493661"
+},
+"in0228": {
+"lat": 31.1214,
+"lon": 77.1455,
+"geo_src": "PIN 171014 (GeoNames postal codes)",
+"pin": "171014",
+"address": "Himachal Pradesh National Law University, Ghandal. Sub Tehsil Dhami, Shimla, Himachal Pradesh-171014Sub-Tehsil Dhami,Shimla"
+},
+"in0229": {
+"lat": 31.6106,
+"lon": 77.0066,
+"geo_src": "PIN 177001 (GeoNames postal codes)",
+"pin": "177001",
+"address": "Government Polytechnic, Baru, Hamirpur"
+},
+"in0230": {
+"lat": 31.1152,
+"lon": 77.2781,
+"geo_src": "PIN 171005 (GeoNames postal codes)",
+"pin": "171005",
+"address": "Summer Hills, Shimla,"
+},
+"in0231": {
+"lat": 22.526,
+"lon": 88.0676,
+"geo_src": "PIN 711106 (GeoNames postal codes)",
+"pin": "711106",
+"address": "37/2 Bhairab Dutta Lane, Nandibagan, Salkia, Pilkhana More, Howrah"
+},
+"in0232": {
+"lat": 19.0167,
+"lon": 72.8167,
+"geo_src": "PIN 400018 (GeoNames postal codes)",
+"pin": "400018",
+"address": "D. M. Harish Building, 47, Dr R G Thadani Marg,  Worli"
+},
+"in0233": {
+"lat": 31.3288,
+"lon": 75.4193,
+"geo_src": "PIN 144603 (GeoNames postal codes)",
+"pin": "144603",
+"address": "Jalandhar - Kapurthala Highway, VPO - Ibban, Kapurthala"
+},
+"in0234": {
+"lat": 23.0976,
+"lon": 72.8913,
+"geo_src": "PIN 382016 (GeoNames postal codes)",
+"pin": "382016",
+"address": "Kh Road, Sector 15,   Nr. Mahatma Mandir, G-4, Sector-15, Gandhinagar"
+},
+"in0235": {
+"lat": 28.7106,
+"lon": 77.2115,
+"geo_src": "PIN 110006 (GeoNames postal codes)",
+"pin": "110006",
+"address": "Kashmere Gate"
+},
+"in0236": {
+"lat": 21.1879,
+"lon": 81.6898,
+"geo_src": "PIN 492012 (GeoNames postal codes)",
+"pin": "492012",
+"address": "Krishak Nagar, Raipur,"
+},
+"in0237": {
+"lat": 28.3681,
+"lon": 76.9408,
+"geo_src": "PIN 122502 (GeoNames postal codes)",
+"pin": "122502",
+"address": "Meerpur, Rewari,"
+},
+"in0238": {
+"lat": 21.3234,
+"lon": 80.8958,
+"geo_src": "PIN 491881 (GeoNames postal codes)",
+"pin": "491881",
+"address": "Khairagarh"
+},
+"in0239": {
+"lat": 28.5345,
+"lon": 77.2779,
+"geo_src": "PIN 110020 (GeoNames postal codes)",
+"pin": "110020",
+"address": "Near Govindpuri Metro Station, Okhala Industrial Estate Phase-III, New Delhi"
+},
+"in0240": {
+"lat": 22.9764,
+"lon": 72.836,
+"geo_src": "PIN 380026 (GeoNames postal codes)",
+"pin": "380026",
+"address": "Near Khokhra Circle, Maninagar (East), Ahmedabad-380 026, Gujarat, IndiaManinagar (East), Ahmedabad, Gujarat"
+},
+"in0241": {
+"lat": 21.1183,
+"lon": 81.7987,
+"geo_src": "PIN 493661 (GeoNames postal codes)",
+"pin": "493661",
+"address": "Plot No.-7, Sector 24,Near Purkhoti, Muktangan,Naya Raipur"
+},
+"in0242": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751029 (GeoNames postal codes)",
+"pin": "751029",
+"address": "Gothapatana, P.O-Malipada, Bhubaneswar"
+},
+"in0243": {
+"lat": 18.5586,
+"lon": 73.7794,
+"geo_src": "PIN 411045 (GeoNames postal codes)",
+"pin": "411045",
+"address": "Sports & Youth ServicesShivchhatrapati Sports ComplexMahalunge-Belawadi, Pune"
+},
+"in0244": {
+"lat": 33.8152,
+"lon": 75.3575,
+"geo_src": "PIN 192122 (GeoNames postal codes)",
+"pin": "192122",
+"address": "1, University Avenue,Awantipora,Pulwama"
+},
+"in0245": {
+"lat": 28.3327,
+"lon": 77.3548,
+"geo_src": "PIN 121006 (GeoNames postal codes)",
+"pin": "121006",
+"address": "FaridabadSector-6"
+},
+"in0246": {
+"lat": 22.5553,
+"lon": 88.3558,
+"geo_src": "PIN 700032 (GeoNames postal codes)",
+"pin": "700032",
+"address": "188, Raja S. C. Mallik Road, Jadavpur, KolkataKolkatta,PIN - 700 032."
+},
+"in0247": {
+"lat": 26.8387,
+"lon": 75.6478,
+"geo_src": "PIN 302026 (GeoNames postal codes)",
+"pin": "302026",
+"address": "Bhankrota - Muhana Link Road, Madau, JaipurJaipur-302026"
+},
+"in0248": {
+"lat": 25.2034,
+"lon": 81.0894,
+"geo_src": "PIN 210204 (GeoNames postal codes)",
+"pin": "210204",
+"address": "Chitrakoot"
+},
+"in0249": {
+"lat": 26.7167,
+"lon": 94.2333,
+"geo_src": "PIN 785001 (GeoNames postal codes)",
+"pin": "785001",
+"address": "Barpatra Ali, Jorhat,"
+},
+"in0250": {
+"lat": 30.3793,
+"lon": 76.1644,
+"geo_src": "PIN 147001 (GeoNames postal codes)",
+"pin": "147001",
+"address": "C/28 Lower Mall, Patiala"
+},
+"in0251": {
+"lat": 26.281,
+"lon": 73.0293,
+"geo_src": "PIN 342011 (GeoNames postal codes)",
+"pin": "342011",
+"address": "Residency Road, Jodhpur (Rajasthan)PIN - 342 001.(RAJASTHAN"
+},
+"in0252": {
+"lat": 25.6957,
+"lon": 84.7961,
+"geo_src": "PIN 841302 (GeoNames postal codes)",
+"pin": "841302",
+"address": "Rahul Sankrityayan Nagar, Chapra"
+},
+"in0253": {
+"lat": 32.7625,
+"lon": 74.7884,
+"geo_src": "PIN 180006 (GeoNames postal codes)",
+"pin": "180006",
+"address": "Baba Saheb Ambedkar Road Jammu Tawi (J&K)Jammu Tawi - 180 004."
+},
+"in0254": {
+"lat": 22.808,
+"lon": 86.2029,
+"geo_src": "PIN 831001 (GeoNames postal codes)",
+"pin": "831001",
+"address": "Jamshedpur,Jharkhand"
+},
+"in0255": {
+"lat": 25.7831,
+"lon": 84.2017,
+"geo_src": "PIN 277001 (GeoNames postal codes)",
+"pin": "277001",
+"address": "Ballia"
+},
+"in0256": {
+"lat": 17.3991,
+"lon": 78.4577,
+"geo_src": "PIN 500028 (GeoNames postal codes)",
+"pin": "500028",
+"address": "Masab Tank, HyderabadMasab Tank,Hyderabad"
+},
+"in0257": {
+"lat": 23.2647,
+"lon": 79.9216,
+"geo_src": "PIN 482004 (GeoNames postal codes)",
+"pin": "482004",
+"address": "Krishinagar, Jabalpur,"
+},
+"in0258": {
+"lat": 18.1763,
+"lon": 83.3862,
+"geo_src": "PIN 535003 (GeoNames postal codes)",
+"pin": "535003",
+"address": "Gurajada, Vizianagram, Dwarapudi",
+"approx": true,
+"note": "PIN code state differs from listed state"
+},
+"in0259": {
+"lat": 18.1763,
+"lon": 83.3862,
+"geo_src": "PIN 535003 (GeoNames postal codes)",
+"pin": "535003",
+"address": "Gurajada, Vizianagram, Dwarapudi"
+},
+"in0260": {
+"lat": 14.4811,
+"lon": 77.5768,
+"geo_src": "PIN 515002 (GeoNames postal codes)",
+"pin": "515002",
+"address": "JNTU Anantapur, Ananthapuramu, Andhra PradeshAndhra Pradesh -515002"
+},
+"in0261": {
+"lat": 17.1885,
+"lon": 82.0118,
+"geo_src": "PIN 533003 (GeoNames postal codes)",
+"pin": "533003",
+"address": "Pitapuram Road, JNTU Kakinada, Kainada, Dist. East Godavari"
+},
+"in0262": {
+"lat": 23.3853,
+"lon": 85.2923,
+"geo_src": "PIN 834002 (GeoNames postal codes)",
+"pin": "834002",
+"address": "Old Judicial Academy(Shri Krishna Lok Prashashan Sansthan Parisar)Mayors Road, Ranchi"
+},
+"in0263": {
+"lat": 23.4581,
+"lon": 85.2857,
+"geo_src": "PIN 834006 (GeoNames postal codes)",
+"pin": "834006",
+"address": "Kanke, Ranchi"
+},
+"in0264": {
+"lat": 23.299,
+"lon": 85.3649,
+"geo_src": "PIN 834010 (GeoNames postal codes)",
+"pin": "834010",
+"address": "Science & Technology Campus,Sirkha Toll, Namkum,Ranchi"
+},
+"in0266": {
+"lat": 21.3729,
+"lon": 70.4136,
+"geo_src": "PIN 362001 (GeoNames postal codes)",
+"pin": "362001",
+"address": "Junagarh"
+},
+"in0268": {
+"lat": 17.9218,
+"lon": 79.7582,
+"geo_src": "PIN 506007 (GeoNames postal codes)",
+"pin": "506007",
+"address": "Kakatiya Medical College Campus, Rangampet, Warangal (U)"
+},
+"in0270": {
+"lat": 22.9942,
+"lon": 72.6633,
+"geo_src": "PIN area 38241x (GeoNames postal codes)",
+"pin": "382410",
+"address": "B-1 Wing, 4th Floor, Karmayogi Bhavan, Sector 10A Gandhinagar GujaratSector 10 A, Block B,Podium Level, Gandhinagar"
+},
+"in0271": {
+"lat": 26.0192,
+"lon": 85.9621,
+"geo_src": "PIN 846008 (GeoNames postal codes)",
+"pin": "846008",
+"address": "Kameshwar Nagar, Darbhanga"
+},
+"in0272": {
+"lat": 15.1096,
+"lon": 76.5334,
+"geo_src": "PIN 583276 (GeoNames postal codes)",
+"pin": "583276",
+"address": "Vidyaranya, Hosapete Taluk, Bellary Dist., KARNATAKAHampi (Dt. Bellary) 583276"
+},
+"in0273": {
+"lat": 11.9554,
+"lon": 75.352,
+"geo_src": "PIN 670567 (GeoNames postal codes)",
+"pin": "670567",
+"address": "MangattuparambaDistt- Kannur"
+},
+"in0275": {
+"lat": 17.6661,
+"lon": 74.1735,
+"geo_src": "PIN 415001 (GeoNames postal codes)",
+"pin": "415001",
+"address": "Powai Naka, Satara"
+},
+"in0276": {
+"lat": 15.4287,
+"lon": 75.0705,
+"geo_src": "PIN 580003 (GeoNames postal codes)",
+"pin": "580003",
+"address": "Karnatak University,Pavate Nagar, Dharwad"
+},
+"in0279": {
+"lat": 14.8176,
+"lon": 75.3309,
+"geo_src": "PIN 581205 (GeoNames postal codes)",
+"pin": "581205",
+"address": "Gotagodi, Shiggavi Taluk, Haveri District,  Vijayanagar, Banglore"
+},
+"in0280": {
+"lat": 15.5445,
+"lon": 74.8713,
+"geo_src": "PIN area 58001x (GeoNames postal codes)",
+"pin": "580018",
+"address": "Sri Chamarajendra Sanskrit College campus,Pampa Mahakavi Road,ChamarajpetBangalore"
+},
+"in0281": {
+"lat": 16.5916,
+"lon": 75.7337,
+"geo_src": "PIN 586108 (GeoNames postal codes)",
+"pin": "586108",
+"address": "Jnanashakthi Campus, Athani Road, Toravi, Vijayapura,"
+},
+"in0282": {
+"lat": 17.9528,
+"lon": 77.2265,
+"geo_src": "PIN 585226 (GeoNames postal codes)",
+"pin": "585226",
+"address": "NandinagarPB No.6,Bidar-585401(Karnataka"
+},
+"in0283": {
+"lat": 25.3923,
+"lon": 82.5533,
+"geo_src": "PIN 221401 (GeoNames postal codes)",
+"pin": "221401",
+"address": "Bhadohi, Uttar  Pradesh"
+},
+"in0284": {
+"lat": 34.1621,
+"lon": 74.8647,
+"geo_src": "PIN 190006 (GeoNames postal codes)",
+"pin": "190006",
+"address": "Hazratbal, SrinagarPIN - 190 006. (J & K)"
+},
+"in0285": {
+"lat": 23.3582,
+"lon": 85.3299,
+"geo_src": "PIN 834001 (GeoNames postal codes)",
+"pin": "834001",
+"address": "Opposite Women's College Science Block, Nagratoli, Ranchi"
+},
+"in0286": {
+"lat": 21.0011,
+"lon": 75.6111,
+"geo_src": "PIN 425001 (GeoNames postal codes)",
+"pin": "425001",
+"address": "UmavinagarP.B.No.80, Jalgaon"
+},
+"in0287": {
+"lat": 21.3199,
+"lon": 79.3863,
+"geo_src": "PIN 441106 (GeoNames postal codes)",
+"pin": "441106",
+"address": "Administration Building, Mouda Road, Ramtek, Dist. Nagpur Ramtek-441106,Dist. NagpurMaharashtra"
+},
+"in0288": {
+"lat": 23.8561,
+"lon": 87.4564,
+"geo_src": "PIN 713304 (GeoNames postal codes)",
+"pin": "713304",
+"address": "Nazrul Road, Kalla Bypass MorePO – Kalla, C. H., P. s. Asansol (North)Dist. Paschim Bardhman"
+},
+"in0289": {
+"lat": 14.1772,
+"lon": 75.0088,
+"geo_src": "PIN 577412 (GeoNames postal codes)",
+"pin": "577412",
+"address": "Shivamogga, Iruvakki, Sagara Taluk, Shivamogga District"
+},
+"in0290": {
+"lat": 10.552,
+"lon": 76.3017,
+"geo_src": "PIN 680656 (GeoNames postal codes)",
+"pin": "680656",
+"address": "Kerala Agricultural University KAU Main Campus KAU P.O., Vellanikkara, Thrissur, Kerala, 680656Thrissur - 680 654."
+},
+"in0292": {
+"lat": 8.7124,
+"lon": 76.7431,
+"geo_src": "PIN 695317 (GeoNames postal codes)",
+"pin": "695317",
+"address": "Technology CampusKuracode, MangalapurammThonnakkal P.O., Thiruvananthapuram"
+},
+"in0293": {
+"lat": 9.9063,
+"lon": 76.3113,
+"geo_src": "PIN 682506 (GeoNames postal codes)",
+"pin": "682506",
+"address": "Panangad P.O, Kochi Kochi"
+},
+"in0294": {
+"lat": 10.7233,
+"lon": 76.3188,
+"geo_src": "PIN 680596 (GeoNames postal codes)",
+"pin": "680596",
+"address": "Trissur"
+},
+"in0295": {
+"lat": 11.5365,
+"lon": 76.0318,
+"geo_src": "PIN 673576 (GeoNames postal codes)",
+"pin": "673576",
+"address": "Kerala Veterinary and Animal Sciences University, Pookode, Wayanad, KeralaWayanad"
+},
+"in0296": {
+"lat": 20.1568,
+"lon": 84.559,
+"geo_src": "PIN 760001 (GeoNames postal codes)",
+"pin": "760001",
+"address": "Sundar Nagar, Ganjam, Berhampur"
+},
+"in0297": {
+"lat": 27.3417,
+"lon": 88.7553,
+"geo_src": "PIN 737102 (GeoNames postal codes)",
+"pin": "737102",
+"address": "Nar Bahadur Bhandari Government College Complex, PO Tadong, Gangtok, East Sikkim"
+},
+"in0298": {
+"lat": 26.8416,
+"lon": 80.9069,
+"geo_src": "PIN 226013 (GeoNames postal codes)",
+"pin": "226013",
+"address": "Sitapur - Hardoi Bypass Road,Near I.I.M.Lucknow"
+},
+"in0299": {
+"lat": 26.6879,
+"lon": 81.1386,
+"geo_src": "PIN 226003 (GeoNames postal codes)",
+"pin": "226003",
+"address": "King George Medical University, Shahmeena Road Chowk, Lucknow,"
+},
+"in0300": {
+"lat": 12.3244,
+"lon": 75.8033,
+"geo_src": "PIN 571232 (GeoNames postal codes)",
+"pin": "571232",
+"address": "Chikka Aluvara, Kushalnagar"
+},
+"in0301": {
+"lat": 26.4567,
+"lon": 90.2525,
+"geo_src": "PIN 783370 (GeoNames postal codes)",
+"pin": "783370",
+"address": "Kokrajhar, BTR,"
+},
+"in0302": {
+"lat": 22.4675,
+"lon": 85.824,
+"geo_src": "PIN 833202 (GeoNames postal codes)",
+"pin": "833202",
+"address": "NH-75, WEST SINGHBHUM, JHARKHANDWest Singhbhum, Jharkhand"
+},
+"in0303": {
+"lat": 17.7537,
+"lon": 73.2166,
+"geo_src": "PIN 415712 (GeoNames postal codes)",
+"pin": "415712",
+"address": "Dapoli, Tal: Dapoli, Dist. RatnagiriDistrict Ratnagiri"
+},
+"in0304": {
+"lat": 15.3455,
+"lon": 75.9425,
+"geo_src": "PIN 583231 (GeoNames postal codes)",
+"pin": "583231",
+"address": "Government Engineering College, Talakala, Dist. Koppal"
+},
+"in0305": {
+"lat": 23.3924,
+"lon": 69.8923,
+"geo_src": "PIN 370001 (GeoNames postal codes)",
+"pin": "370001",
+"address": "Mundra road bhuj kachchhBhuj-Kachchh, Gujarat"
+},
+"in0306": {
+"lat": 22.1317,
+"lon": 75.9833,
+"geo_src": "PIN 451001 (GeoNames postal codes)",
+"pin": "451001",
+"address": "Khargone, Bistant Road, Khargone"
+},
+"in0307": {
+"lat": 24.4181,
+"lon": 77.4432,
+"geo_src": "PIN 473001 (GeoNames postal codes)",
+"pin": "473001",
+"address": "Guna, Ladli Laxmi Path Jaganpura Chak, Guna"
+},
+"in0308": {
+"lat": 26.118,
+"lon": 91.4061,
+"geo_src": "PIN 781022 (GeoNames postal codes)",
+"pin": "781022",
+"address": "Resham Nagar,Khanapara, Kamrup(M),Guwahati"
+},
+"in0309": {
+"lat": 16.5627,
+"lon": 80.8006,
+"geo_src": "PIN 521001 (GeoNames postal codes)",
+"pin": "521001",
+"address": "Andhra JateeyaKalasala, Campus, RajupetaMachllipatanam"
+},
+"in0310": {
+"lat": 12.2667,
+"lon": 76.6833,
+"geo_src": "PIN 570004 (GeoNames postal codes)",
+"pin": "570004",
+"address": "Jlb road, Ashoka Circle, Lakshmipura, Mysuru-04Near Ashoka CircleLadshmipuram, Mysore"
+},
+"in0311": {
+"lat": 26.3796,
+"lon": 91.2951,
+"geo_src": "PIN 781337 (GeoNames postal codes)",
+"pin": "781337",
+"address": "NAMATI, HATI NAMATI, NALBARI, ASSAM-781337, INDIAP.O.- Hati NamatiDist-Nalbari,Assam"
+},
+"in0312": {
+"lat": 29.3127,
+"lon": 79.4547,
+"geo_src": "PIN 263001 (GeoNames postal codes)",
+"pin": "263001",
+"address": "Sleepy Hallow,Mallital,Nainital"
+},
+"in0313": {
+"lat": 30.0451,
+"lon": 76.7862,
+"geo_src": "PIN 136119 (GeoNames postal codes)",
+"pin": "136119",
+"address": "KurukshetraPIN - 136 119  (HARYANA)"
+},
+"in0314": {
+"lat": 21.2333,
+"lon": 81.6333,
+"geo_src": "PIN 492013 (GeoNames postal codes)",
+"pin": "492013",
+"address": "At: Kathadih, Po: Sunder Nagar, Raipur"
+},
+"in0315": {
+"lat": 14.0861,
+"lon": 74.9959,
+"geo_src": "PIN 577451 (GeoNames postal codes)",
+"pin": "577451",
+"address": "Jnanasahyadri, Shankaraghatta, Shivamogga, KarnatakaPIN -577 451. KARNATAKA."
+},
+"in0316": {
+"lat": 29.1328,
+"lon": 75.6576,
+"geo_src": "PIN 125004 (GeoNames postal codes)",
+"pin": "125004",
+"address": "CCSHAU Campus"
+},
+"in0317": {
+"lat": 26.0192,
+"lon": 85.9621,
+"geo_src": "PIN 846008 (GeoNames postal codes)",
+"pin": "846008",
+"address": "Darbhanga"
+},
+"in0318": {
+"lat": 21.1272,
+"lon": 79.0655,
+"geo_src": "PIN 440033 (GeoNames postal codes)",
+"pin": "440033",
+"address": "LITU Campus, Amaravati Road, Nagpur"
+},
+"in0319": {
+"lat": 26.281,
+"lon": 73.0293,
+"geo_src": "PIN 342011 (GeoNames postal codes)",
+"pin": "342011",
+"address": "Ratanada, Jodhpur"
+},
+"in0320": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462016 (GeoNames postal codes)",
+"pin": "462016",
+"address": "Kolar Road BhopalKolar Road,Bhopal"
+},
+"in0321": {
+"lat": 20.0472,
+"lon": 83.3801,
+"geo_src": "PIN 766001 (GeoNames postal codes)",
+"pin": "766001",
+"address": "Manikya Vihar, Bhawanipatna, Dist.-Kalahandi"
+},
+"in0322": {
+"lat": 27.4906,
+"lon": 82.3745,
+"geo_src": "PIN 271201 (GeoNames postal codes)",
+"pin": "271201",
+"address": "Ghughulpur, Balrampur, UP"
+},
+"in0323": {
+"lat": 30.0846,
+"lon": 77.5833,
+"geo_src": "PIN 247120 (GeoNames postal codes)",
+"pin": "247120",
+"address": "Saharanpur, PunwarkaSaharanpur"
+},
+"in0324": {
+"lat": 24.9583,
+"lon": 82.8492,
+"geo_src": "PIN 231001 (GeoNames postal codes)",
+"pin": "231001",
+"address": "Visundarpur, Mirzapur, UP"
+},
+"in0325": {
+"lat": 26.6916,
+"lon": 83.4455,
+"geo_src": "PIN 273010 (GeoNames postal codes)",
+"pin": "273010",
+"address": "Deoria Road Gorakhpur"
+},
+"in0326": {
+"lat": 27.169,
+"lon": 94.1258,
+"geo_src": "PIN 784164 (GeoNames postal codes)",
+"pin": "784164",
+"address": "Narayanpur, PO: Dikrong, Lakhimpur, AssamNarayanpur,Lakhimpur"
+},
+"in0328": {
+"lat": 23.112,
+"lon": 79.8214,
+"geo_src": "PIN 482003 (GeoNames postal codes)",
+"pin": "482003",
+"address": "NSCB Medical College Campus, Bhedaghat Road, Jabalpur"
+},
+"in0331": {
+"lat": 24.6991,
+"lon": 84.936,
+"geo_src": "PIN 824234 (GeoNames postal codes)",
+"pin": "824234",
+"address": "Bodh Gaya"
+},
+"in0332": {
+"lat": 20.2798,
+"lon": 74.0201,
+"geo_src": "PIN 422004 (GeoNames postal codes)",
+"pin": "422004",
+"address": "Vani Dindori Road, Mhasrul, NashikNashik-422 005"
+},
+"in0334": {
+"lat": 24.7967,
+"lon": 79.6661,
+"geo_src": "PIN 471001 (GeoNames postal codes)",
+"pin": "471001",
+"address": "Police Lines Road, Panna Road, Chhatarpur"
+},
+"in0335": {
+"lat": 28.146,
+"lon": 73.2033,
+"geo_src": "PIN 334004 (GeoNames postal codes)",
+"pin": "334004",
+"address": "NH-15, Jaisalmer Road, Bikaner"
+},
+"in0336": {
+"lat": 21.7343,
+"lon": 72.1126,
+"geo_src": "PIN 364001 (GeoNames postal codes)",
+"pin": "364001",
+"address": "S.V. Patel Campus, Gaurishanker Lake Road, Bhavnagar"
+},
+"in0337": {
+"lat": 30.1826,
+"lon": 75.0416,
+"geo_src": "PIN 151001 (GeoNames postal codes)",
+"pin": "151001",
+"address": "Dabwali Rd, Lal Singh Nagar, Bathinda"
+},
+"in0338": {
+"lat": 22.3218,
+"lon": 73.1663,
+"geo_src": "PIN 390002 (GeoNames postal codes)",
+"pin": "390002",
+"address": "Head Office, Maharaja Fatehsinghrao Gaekwad Road,Fatehgunj,Vadodara"
+},
+"in0339": {
+"lat": 21.8952,
+"lon": 86.4112,
+"geo_src": "PIN 757003 (GeoNames postal codes)",
+"pin": "757003",
+"address": "Sriram Chandra Vihar, Takatpur, Baripada, Bhuabaneswar"
+},
+"in0340": {
+"lat": 26.0099,
+"lon": 82.975,
+"geo_src": "PIN 276001 (GeoNames postal codes)",
+"pin": "276001",
+"address": "Raidopur, Azamgarh"
+},
+"in0341": {
+"lat": 27.2457,
+"lon": 77.2788,
+"geo_src": "PIN 321201 (GeoNames postal codes)",
+"pin": "321201",
+"address": "Chak Sakitara, Kumher, Bharatpur"
+},
+"in0342": {
+"lat": 29.6875,
+"lon": 76.8847,
+"geo_src": "PIN 132001 (GeoNames postal codes)",
+"pin": "132001",
+"address": "Karnal"
+},
+"in0343": {
+"lat": 24.7168,
+"lon": 73.6237,
+"geo_src": "PIN 313001 (GeoNames postal codes)",
+"pin": "313001",
+"address": "Maharana Pratap University of Agriculture & Technology, Udaipur 313001Udaipur-313001"
+},
+"in0344": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560001 (GeoNames postal codes)",
+"pin": "560001",
+"address": "Palace Road Bangalore Bengaluru"
+},
+"in0345": {
+"lat": 21.1365,
+"lon": 79.0912,
+"geo_src": "PIN 440001 (GeoNames postal codes)",
+"pin": "440001",
+"address": "Futala Lake Road, NagpurSeminary Hills, Nagpur-440 006"
+},
+"in0346": {
+"lat": 20.0291,
+"lon": 75.2816,
+"geo_src": "PIN 431005 (GeoNames postal codes)",
+"pin": "431005",
+"address": "Paithan Road, Kanchanwadi, Aurangabad"
+},
+"in0347": {
+"lat": 18.9808,
+"lon": 72.8338,
+"geo_src": "PIN 400076 (GeoNames postal codes)",
+"pin": "400076",
+"address": "CETTM MTNL Building, Hiranandani Gardens, Powai, Mumbai"
+},
+"in0348": {
+"lat": 21.1365,
+"lon": 79.0912,
+"geo_src": "PIN 440001 (GeoNames postal codes)",
+"pin": "440001",
+"address": "Training Institute(JOTI), Civil Lines,  C P Club Road, Nagpur"
+},
+"in0349": {
+"lat": 18.9474,
+"lon": 72.8138,
+"geo_src": "PIN 400001 (GeoNames postal codes)",
+"pin": "400001",
+"address": "1st, Floor, Elphinstone Technical High School3, Mahapalika Marg, Metro ChowkMumbai"
+},
+"in0350": {
+"lat": 29.7869,
+"lon": 76.389,
+"geo_src": "PIN 136027 (GeoNames postal codes)",
+"pin": "136027",
+"address": "Mundri,Kaithal"
+},
+"in0351": {
+"lat": 26.4475,
+"lon": 74.6288,
+"geo_src": "PIN 305001 (GeoNames postal codes)",
+"pin": "305001",
+"address": "Pushkar Bye PassAjmer"
+},
+"in0352": {
+"lat": 28.8917,
+"lon": 76.6118,
+"geo_src": "PIN 124001 (GeoNames postal codes)",
+"pin": "124001",
+"address": "Rohtak"
+},
+"in0353": {
+"lat": 23.1824,
+"lon": 75.7764,
+"geo_src": "PIN 456010 (GeoNames postal codes)",
+"pin": "456010",
+"address": "Dewas Road, Ujjain,  Madhya Pradesh"
+},
+"in0355": {
+"lat": 24.5078,
+"lon": 80.9332,
+"geo_src": "PIN 485334 (GeoNames postal codes)",
+"pin": "485334",
+"address": "ChitrakootDistrict Satna"
+},
+"in0356": {
+"lat": 26.7508,
+"lon": 72.788,
+"geo_src": "PIN 342001 (GeoNames postal codes)",
+"pin": "342001",
+"address": "01, Siddhi Vinayaka Haveli, Shiv Road Ratanada, Jodhpur"
+},
+"in0357": {
+"lat": 15.3978,
+"lon": 75.6381,
+"geo_src": "PIN 582101 (GeoNames postal codes)",
+"pin": "582101",
+"address": "Raitha Bhavana, General Cariappa Circle, Gadag, Karnataka- 582101Regional Office:- Grameenabhivruddhi Bhavan, Ananda Rao Circle,Bengaluru-560009"
+},
+"in0358": {
+"lat": 21.0709,
+"lon": 81.4978,
+"geo_src": "PIN 491111 (GeoNames postal codes)",
+"pin": "491111",
+"address": "Sankra-PatanDistrict- Durg"
+},
+"in0359": {
+"lat": 17.2518,
+"lon": 79.2387,
+"geo_src": "PIN 508254 (GeoNames postal codes)",
+"pin": "508254",
+"address": "Post. Yellareddygudem Panagal, Nalgonda",
+"approx": true,
+"note": "PIN code state differs from listed state"
+},
+"in0360": {
+"lat": 17.2518,
+"lon": 79.2387,
+"geo_src": "PIN 508254 (GeoNames postal codes)",
+"pin": "508254",
+"address": "Post. Yellareddygudem Panagal, Nalgonda"
+},
+"in0364": {
+"lat": 29.1934,
+"lon": 77.5851,
+"geo_src": "PIN 250342 (GeoNames postal codes)",
+"pin": "250342",
+"address": "Salawa, Meerut, UP"
+},
+"in0365": {
+"lat": 27.1844,
+"lon": 94.2395,
+"geo_src": "PIN 787054 (GeoNames postal codes)",
+"pin": "787054",
+"address": "Patharichuk N.C,Majuli"
+},
+"in0366": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462011 (GeoNames postal codes)",
+"pin": "462011",
+"address": "B-38, Vikas Bhavan, Press Complex, MP Nagar, Zone-1Bhopal"
+},
+"in0367": {
+"lat": 12.6252,
+"lon": 76.7246,
+"geo_src": "PIN 571401 (GeoNames postal codes)",
+"pin": "571401",
+"address": "M.C. Road,Mandya"
+},
+"in0368": {
+"lat": 12.8312,
+"lon": 74.9173,
+"geo_src": "PIN 574199 (GeoNames postal codes)",
+"pin": "574199",
+"address": "Mangalore University Mangalagangotri Karnataka State IndiaMangalore - 574 199."
+},
+"in0369": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795004 (GeoNames postal codes)",
+"pin": "795004",
+"address": "Takyelpat, Imphal, Manipur"
+},
+"in0370": {
+"lat": 24.6816,
+"lon": 93.1544,
+"geo_src": "PIN 795001 (GeoNames postal codes)",
+"pin": "795001",
+"address": "Palace Compound, Imphal East, Manipur"
+},
+"in0372": {
+"lat": 21.1997,
+"lon": 77.7317,
+"geo_src": "PIN 444704 (GeoNames postal codes)",
+"pin": "444704",
+"address": "Theme Park, Riddhapur, Tahsil: Morshi, G., Amravati"
+},
+"in0373": {
+"lat": 19.2695,
+"lon": 76.6969,
+"geo_src": "PIN 431402 (GeoNames postal codes)",
+"pin": "431402",
+"address": "Basmat Road, Parbhani"
+},
+"in0374": {
+"lat": 26.7508,
+"lon": 72.788,
+"geo_src": "PIN 342003 (GeoNames postal codes)",
+"pin": "342003",
+"address": "Dr. S. N. Medical College Campus, Jodhpur"
+},
+"in0375": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 700064 (GeoNames postal codes)",
+"pin": "700064",
+"address": "BF-142, Sector-1, Salt Lake city,Sector-I, Kolkata"
+},
+"in0376": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "3 Polo Road, Patna"
+},
+"in0377": {
+"lat": 24.7168,
+"lon": 73.6237,
+"geo_src": "PIN 313001 (GeoNames postal codes)",
+"pin": "313001",
+"address": "Udaipur"
+},
+"in0378": {
+"lat": 10.3898,
+"lon": 77.82,
+"geo_src": "PIN 624101 (GeoNames postal codes)",
+"pin": "624101",
+"address": "Registrar, Mother Teresa Women's University, Attuvampatty, Kodaikanal.T.N. - 624 101."
+},
+"in0379": {
+"lat": 19.0031,
+"lon": 72.8456,
+"geo_src": "PIN 400032 (GeoNames postal codes)",
+"pin": "400032",
+"address": "M.G. Road, Fort, Mumbai Mumbai - 400 032."
+},
+"in0380": {
+"lat": 25.21,
+"lon": 86.5274,
+"geo_src": "PIN 811201 (GeoNames postal codes)",
+"pin": "811201",
+"address": "Munger"
+},
+"in0381": {
+"lat": 24.1107,
+"lon": 88.0112,
+"geo_src": "PIN 742101 (GeoNames postal codes)",
+"pin": "742101",
+"address": "1,No. Sahid Surya Sen RoadP.O.-Berhampore,District Murshidabad"
+},
+"in0382": {
+"lat": 12.2371,
+"lon": 76.5683,
+"geo_src": "PIN 570006 (GeoNames postal codes)",
+"pin": "570006",
+"address": "Manasagangotri, Mysuru,  KarnatakaMysore - 570 005."
+},
+"in0383": {
+"lat": 26.223,
+"lon": 92.8425,
+"geo_src": "PIN 782001 (GeoNames postal codes)",
+"pin": "782001",
+"address": "Old A.T. Road, Nagaon, Assam"
+},
+"in0384": {
+"lat": 25.5891,
+"lon": 85.1171,
+"geo_src": "PIN 800001 (GeoNames postal codes)",
+"pin": "800001",
+"address": "Biscomum Bhawan, West, Gandhi Maidan,  Patna"
+},
+"in0385": {
+"lat": 23.2647,
+"lon": 79.9216,
+"geo_src": "PIN 482004 (GeoNames postal codes)",
+"pin": "482004",
+"address": "Adhartal, Jabalpur-482004, Madhya PradeshJabalpur"
+},
+"in0386": {
+"lat": 17.4171,
+"lon": 78.4772,
+"geo_src": "PIN 500101 (GeoNames postal codes)",
+"pin": "500101",
+"address": "Justice City, Shameerpet, Medchal District, Telangana State, India"
+},
+"in0387": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462044 (GeoNames postal codes)",
+"pin": "462044",
+"address": "Kerwa Dam Road, BhopalBarkeri KalanBhopal"
+},
+"in0388": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560072 (GeoNames postal codes)",
+"pin": "560072",
+"address": "Nagarbhavi, BengaluruBangalore - 560 072."
+},
+"in0389": {
+"lat": 28.6317,
+"lon": 77.0425,
+"geo_src": "PIN 110078 (GeoNames postal codes)",
+"pin": "110078",
+"address": "Sector-14, Dwarka",
+"approx": true,
+"note": "PIN code state differs from listed state"
+},
+"in0390": {
+"lat": 28.6317,
+"lon": 77.0425,
+"geo_src": "PIN 110078 (GeoNames postal codes)",
+"pin": "110078",
+"address": "Sector-14, Dwarka",
+"approx": true,
+"note": "PIN code state differs from listed state"
+},
+"in0391": {
+"lat": 28.6317,
+"lon": 77.0425,
+"geo_src": "PIN 110078 (GeoNames postal codes)",
+"pin": "110078",
+"address": "Sector-14, Dwarka"
+},
+"in0392": {
+"lat": 26.1849,
+"lon": 91.6786,
+"geo_src": "PIN 781031 (GeoNames postal codes)",
+"pin": "781031",
+"address": "Hajo Road, Amingaon, Kamrup (Rural), AssamBholanath Mandir Parh, UlubariGuwahati"
+},
+"in0393": {
+"lat": 23.8903,
+"lon": 91.4025,
+"geo_src": "PIN 799009 (GeoNames postal codes)",
+"pin": "799009",
+"address": "Narsingarh,Tripura"
+},
+"in0394": {
+"lat": 10.1039,
+"lon": 76.4103,
+"geo_src": "PIN 683503 (GeoNames postal codes)",
+"pin": "683503",
+"address": "HMT Colony P.O., Kalamassery, KochiKochi-682017, Kerala"
+},
+"in0395": {
+"lat": 23.4581,
+"lon": 85.2857,
+"geo_src": "PIN 834006 (GeoNames postal codes)",
+"pin": "834006",
+"address": "P.O. Bukru, Kanke Pithoria Road, Kanke - Nagari, Kanke, BIT Mesra,Ranchi"
+},
+"in0396": {
+"lat": 20.9904,
+"lon": 72.8927,
+"geo_src": "PIN 396450 (GeoNames postal codes)",
+"pin": "396450",
+"address": "Navsari Agricultural University, Eru Char Rasta, Dandi Road, Navsari – 396 450 (Gujarat) INDIA"
+},
+"in0397": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 700064 (GeoNames postal codes)",
+"pin": "700064",
+"address": "DD-26, Salt Lake, Sector-1, Kolkata"
+},
+"in0398": {
+"lat": 28.6317,
+"lon": 77.0425,
+"geo_src": "PIN 110078 (GeoNames postal codes)",
+"pin": "110078",
+"address": "Sector 3, Dwarka"
+},
+"in0400": {
+"lat": 17.4253,
+"lon": 78.4581,
+"geo_src": "PIN 500082 (GeoNames postal codes)",
+"pin": "500082",
+"address": "Punjagutta, Hyderabad"
+},
+"in0401": {
+"lat": 27.169,
+"lon": 94.1258,
+"geo_src": "PIN 787031 (GeoNames postal codes)",
+"pin": "787031",
+"address": "P.O. KhelmatiLakhimpur,"
+},
+"in0403": {
+"lat": 20.0605,
+"lon": 85.6594,
+"geo_src": "PIN 752014 (GeoNames postal codes)",
+"pin": "752014",
+"address": "Satyabdi, Puri"
+},
+"in0404": {
+"lat": 21.4925,
+"lon": 83.9853,
+"geo_src": "PIN 768004 (GeoNames postal codes)",
+"pin": "768004",
+"address": "G.M. University Campus, Budharaja, Sambalpur"
+},
+"in0405": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751003 (GeoNames postal codes)",
+"pin": "751003",
+"address": "Surya Nagar, Bhubaneswar"
+},
+"in0406": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751009 (GeoNames postal codes)",
+"pin": "751009",
+"address": "Sishu Bhawan Square, Bhubaneswar"
+},
+"in0407": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751003 (GeoNames postal codes)",
+"pin": "751003",
+"address": "Kalinga Nagar, Ghatikia, P.O. Mahalaxmi Vihar, Bhubaneswer"
+},
+"in0408": {
+"lat": 17.427,
+"lon": 78.5353,
+"geo_src": "PIN 500007 (GeoNames postal codes)",
+"pin": "500007",
+"address": "Administrative Building Osmania University Campus Hyderabad-500007, Telangana State, India.PIN - 500 007."
+},
+"in0409": {
+"lat": 17.4187,
+"lon": 78.4695,
+"geo_src": "PIN 500030 (GeoNames postal codes)",
+"pin": "500030",
+"address": "Administrative Office, Rajendranagar, Hyderabad"
+},
+"in0410": {
+"lat": 16.7915,
+"lon": 77.9797,
+"geo_src": "PIN 509001 (GeoNames postal codes)",
+"pin": "509001",
+"address": "Ayyappa Complex, Opp. Police Head Quarters, Mahabubnagar"
+},
+"in0411": {
+"lat": 27.6101,
+"lon": 75.3944,
+"geo_src": "PIN 332001 (GeoNames postal codes)",
+"pin": "332001",
+"address": "Nawalgarh Rd, Katrathal, Sikar"
+},
+"in0412": {
+"lat": 23.629,
+"lon": 81.4728,
+"geo_src": "PIN 484001 (GeoNames postal codes)",
+"pin": "484001",
+"address": "Nawalpur, Shahdol, M.P."
+},
+"in0413": {
+"lat": 22.3781,
+"lon": 82.0563,
+"geo_src": "PIN 495009 (GeoNames postal codes)",
+"pin": "495009",
+"address": "Koni Birkona Road, Bilaspur, Chhattisgarh, Bilaspur-495001Chhattisgarh"
+},
+"in0414": {
+"lat": 30.7695,
+"lon": 76.7567,
+"geo_src": "PIN 160014 (GeoNames postal codes)",
+"pin": "160014",
+"address": "Sector-14/25Chandigarh"
+},
+"in0415": {
+"lat": 25.5831,
+"lon": 85.1358,
+"geo_src": "PIN 800020 (GeoNames postal codes)",
+"pin": "800020",
+"address": "Kankarbagh Road, Near Rajendra Nagar Terminal, Patna"
+},
+"in0416": {
+"lat": 25.5386,
+"lon": 85.2732,
+"geo_src": "PIN 800005 (GeoNames postal codes)",
+"pin": "800005",
+"address": "Patna"
+},
+"in0417": {
+"lat": 11.7527,
+"lon": 78.2899,
+"geo_src": "PIN 636011 (GeoNames postal codes)",
+"pin": "636011",
+"address": "Periyar Palkalai Nagar,Salem-11Campus,  Salem- 636 011 (T.N.)"
+},
+"in0419": {
+"lat": 22.5553,
+"lon": 88.3558,
+"geo_src": "PIN 700073 (GeoNames postal codes)",
+"pin": "700073",
+"address": "86/1, College Street, KolkataKolkata"
+},
+"in0420": {
+"lat": 25.4502,
+"lon": 81.8832,
+"geo_src": "PIN area 21100x (GeoNames postal codes)",
+"pin": "211009",
+"address": "Prayagraj,Mirzapur Road, Naini,Prayagraj"
+},
+"in0421": {
+"lat": 17.4187,
+"lon": 78.4695,
+"geo_src": "PIN 500030 (GeoNames postal codes)",
+"pin": "500030",
+"address": "Administrative Office, Rajendranagar, Hyderabad"
+},
+"in0423": {
+"lat": 21.1879,
+"lon": 81.6898,
+"geo_src": "PIN 492010 (GeoNames postal codes)",
+"pin": "492010",
+"address": "Pt. Ravishankar Shukla University, Amanaka G. E. Road Raipur, C.G.Chattisgarh"
+},
+"in0424": {
+"lat": 11.9251,
+"lon": 79.5514,
+"geo_src": "PIN 605014 (GeoNames postal codes)",
+"pin": "605014",
+"address": "Pillaichavady, Puducherry"
+},
+"in0425": {
+"lat": 30.8047,
+"lon": 75.8361,
+"geo_src": "PIN 141004 (GeoNames postal codes)",
+"pin": "141004",
+"address": "Ludhiana"
+},
+"in0426": {
+"lat": 30.3793,
+"lon": 76.1644,
+"geo_src": "PIN 147002 (GeoNames postal codes)",
+"pin": "147002",
+"address": "Rajpura road,  Patiala"
+},
+"in0427": {
+"lat": 17.7393,
+"lon": 75.8293,
+"geo_src": "PIN 413255 (GeoNames postal codes)",
+"pin": "413255",
+"address": "Kegaon, Solapur-Pune National Highway, Solapur-413255, Maharashtra (India)Solapur Pune national HighwayKegaon,Solapur-413255 (Maharashtra)"
+},
+"in0428": {
+"lat": 25.7698,
+"lon": 87.481,
+"geo_src": "PIN 854301 (GeoNames postal codes)",
+"pin": "854301",
+"address": "Purnea"
+},
+"in0429": {
+"lat": 22.5553,
+"lon": 88.3558,
+"geo_src": "PIN 700050 (GeoNames postal codes)",
+"pin": "700050",
+"address": "56A, B.T. ROAD, KOLKATA - 700 050Kolkata - 700 050."
+},
+"in0430": {
+"lat": 26.0028,
+"lon": 92.856,
+"geo_src": "PIN 782435 (GeoNames postal codes)",
+"pin": "782435",
+"address": "Hojai,Hojai district"
+},
+"in0431": {
+"lat": 16.0895,
+"lon": 76.8931,
+"geo_src": "PIN 584133 (GeoNames postal codes)",
+"pin": "584133",
+"address": "Jnana Tunga CampusYegrageraRaichur"
+},
+"in0432": {
+"lat": 25.881,
+"lon": 88.1583,
+"geo_src": "PIN 733134 (GeoNames postal codes)",
+"pin": "733134",
+"address": "P.O. Raiganj,Dist. Uttar DinajpurWest Bengal"
+},
+"in0433": {
+"lat": 27.5236,
+"lon": 76.661,
+"geo_src": "PIN 301001 (GeoNames postal codes)",
+"pin": "301001",
+"address": "abu Shobha Ram Govt. Arts College Campus, Alwar"
+},
+"in0434": {
+"lat": 27.9203,
+"lon": 77.9408,
+"geo_src": "PIN 202140 (GeoNames postal codes)",
+"pin": "202140",
+"address": "Palwal Road, Lodha, Aligarh"
+},
+"in0435": {
+"lat": 25.8606,
+"lon": 78.1123,
+"geo_src": "PIN 474009 (GeoNames postal codes)",
+"pin": "474009",
+"address": "Mahadaji Chowk, Achaleshwar Marg, Gwalior"
+},
+"in0436": {
+"lat": 22.0365,
+"lon": 79.0092,
+"geo_src": "PIN 480001 (GeoNames postal codes)",
+"pin": "480001",
+"address": "Library building of Government Autonomous Post Graduate College,Chhindwara,"
+},
+"in0438": {
+"lat": 26.9196,
+"lon": 75.7878,
+"geo_src": "PIN 302004 (GeoNames postal codes)",
+"pin": "302004",
+"address": "J L N Marg, Jaipur"
+},
+"in0439": {
+"lat": 26.7602,
+"lon": 76.0868,
+"geo_src": "PIN 302033 (GeoNames postal codes)",
+"pin": "302033",
+"address": "Kumbha Marg, Pratap Nagar,Sector-18, Tonk Road,Sanganer, Jaipur"
+},
+"in0440": {
+"lat": 28.146,
+"lon": 73.2033,
+"geo_src": "PIN 334001 (GeoNames postal codes)",
+"pin": "334001",
+"address": "Vijay Bhawan Palace Complex, Veterinary University Road, Bikaner"
+},
+"in0441": {
+"lat": 20.5905,
+"lon": 83.1739,
+"geo_src": "PIN 767002 (GeoNames postal codes)",
+"pin": "767002",
+"address": "Prajna Vihar, Balangir"
+},
+"in0442": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462036 (GeoNames postal codes)",
+"pin": "462036",
+"address": "Airport BypassGandhi NagarBhopal (M.P.)"
+},
+"in0444": {
+"lat": 16.4823,
+"lon": 80.5951,
+"geo_src": "PIN 522501 (GeoNames postal codes)",
+"pin": "522501",
+"address": "V. R. Mansions, Kunchanapalli, Guntur District"
+},
+"in0445": {
+"lat": 19.5158,
+"lon": 78.574,
+"geo_src": "PIN 504107 (GeoNames postal codes)",
+"pin": "504107",
+"address": "RGUKT BASAR, MA:BASAR, DT:NIRMAL, TELANGANA, PIN 504107IIIT-H Campus, GachibowliHyderabad"
+},
+"in0446": {
+"lat": 25.8606,
+"lon": 78.1123,
+"geo_src": "PIN 474002 (GeoNames postal codes)",
+"pin": "474002",
+"address": "Opp. Mela GroundRace Course RoadGwalior,Madhya Pradesh"
+},
+"in0447": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751022 (GeoNames postal codes)",
+"pin": "751022",
+"address": "Vidya Vihar, Bhoi Nagar, Bhubaneswar"
+},
+"in0449": {
+"lat": 23.8414,
+"lon": 78.6908,
+"geo_src": "PIN 470002 (GeoNames postal codes)",
+"pin": "470002",
+"address": "Near Central School No-3, Rajghat Road, Sagar"
+},
+"in0450": {
+"lat": 15.7086,
+"lon": 74.7612,
+"geo_src": "PIN 591156 (GeoNames postal codes)",
+"pin": "591156",
+"address": "Rani Channamma University, Vidyasangama Campus, Bhutaramanahatti, PB-NH 04,  Belagavi-Karnataka-IndiaP.B Highway,Belagavi"
+},
+"in0452": {
+"lat": 22.8847,
+"lon": 88.0798,
+"geo_src": "PIN 712409 (GeoNames postal codes)",
+"pin": "712409",
+"address": "At the premises of Singur General Degree College, Singur, Hooghly, West Bengal"
+},
+"in0453": {
+"lat": 21.1365,
+"lon": 79.0912,
+"geo_src": "PIN 440001 (GeoNames postal codes)",
+"pin": "440001",
+"address": "Chhatrapati Shivaji Maharaj Administrative Premises,Ravindranath Tagore Marg,Nagpur"
+},
+"in0454": {
+"lat": 20.4496,
+"lon": 85.7057,
+"geo_src": "PIN 753003 (GeoNames postal codes)",
+"pin": "753003",
+"address": "Cuttack"
+},
+"in0455": {
+"lat": 15.7074,
+"lon": 78.0736,
+"geo_src": "PIN 518002 (GeoNames postal codes)",
+"pin": "518002",
+"address": "Nandyala Road,Kurnool"
+},
+"in0456": {
+"lat": 22.6125,
+"lon": 87.7099,
+"geo_src": "PIN 721507 (GeoNames postal codes)",
+"pin": "721507",
+"address": "Jhargram Raj College, Jhagram"
+},
+"in0457": {
+"lat": 21.5174,
+"lon": 83.8727,
+"geo_src": "PIN 768019 (GeoNames postal codes)",
+"pin": "768019",
+"address": "Jyoti Vihar, Burla, Sambalpur"
+},
+"in0459": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "PIN 462003 (GeoNames postal codes)",
+"pin": "462003",
+"address": "2nd Floor, Institute of Good Governance & Policy AnalysisBhadbhada Square,Bhopal"
+},
+"in0461": {
+"lat": 22.9405,
+"lon": 83.1235,
+"geo_src": "PIN 497001 (GeoNames postal codes)",
+"pin": "497001",
+"address": "Sant Gahira Guru VishwavidyalayaSarguja-Ambikapur- Darripara, Hospital Road Ambikapur Distt. Surguja"
+},
+"in0462": {
+"lat": 31.9507,
+"lon": 75.3623,
+"geo_src": "PIN 143521 (GeoNames postal codes)",
+"pin": "143521",
+"address": "Pathankot Road, Bariar, Gurdaspur"
+},
+"in0463": {
+"lat": 24.4073,
+"lon": 72.3629,
+"geo_src": "PIN 385506 (GeoNames postal codes)",
+"pin": "385506",
+"address": "Sardarkrushinagar, District: Banaskantha"
+},
+"in0464": {
+"lat": 22.5333,
+"lon": 72.9,
+"geo_src": "PIN 388120 (GeoNames postal codes)",
+"pin": "388120",
+"address": "Near Saheed Chowk, Nana Bazar, Vallabh Vidyanagar, Anand, GujaratAnand-388 120. (GUJARAT)"
+},
+"in0465": {
+"lat": 31.7202,
+"lon": 76.9256,
+"geo_src": "PIN 175001 (GeoNames postal codes)",
+"pin": "175001",
+"address": "Vallabh Government College CampusAdministrative BlockMandi Sadar, Mandi"
+},
+"in0466": {
+"lat": 26.7101,
+"lon": 73.478,
+"geo_src": "PIN 342304 (GeoNames postal codes)",
+"pin": "342304",
+"address": "Opp. Gramin Police line, Mathania Road, Daijar, Jodhpur"
+},
+"in0468": {
+"lat": 18.3624,
+"lon": 79.1723,
+"geo_src": "PIN 505002 (GeoNames postal codes)",
+"pin": "505002",
+"address": "SATAVAHANA UNIVERSITY, MALKAPUR ROAD, KARIMNAGAR, TELANGANA STATEAndhra Pradesh-505001"
+},
+"in0469": {
+"lat": 22.02,
+"lon": 70.7455,
+"geo_src": "PIN 360005 (GeoNames postal codes)",
+"pin": "360005",
+"address": "Kalavad RoadRajkot Gujarat"
+},
+"in0470": {
+"lat": 18.5372,
+"lon": 73.8551,
+"geo_src": "PIN 411007 (GeoNames postal codes)",
+"pin": "411007",
+"address": "Ganeshkhind Road,  Pune, Maharashtra, India.Pune"
+},
+"in0471": {
+"lat": 30.8628,
+"lon": 74.6316,
+"geo_src": "PIN 152001 (GeoNames postal codes)",
+"pin": "152001",
+"address": "Moga Road, Firozpur"
+},
+"in0472": {
+"lat": 19.3228,
+"lon": 82.0017,
+"geo_src": "PIN 494001 (GeoNames postal codes)",
+"pin": "494001",
+"address": "Dharampura 2, Jagdalpur, Distt. Bastar, ChhattisgarhChhattisgarh -494005"
+},
+"in0473": {
+"lat": 21.8764,
+"lon": 83.3774,
+"geo_src": "PIN 496001 (GeoNames postal codes)",
+"pin": "496001",
+"address": "Garhumaria, Odisha Road,Raigarh"
+},
+"in0474": {
+"lat": 34.1286,
+"lon": 74.8108,
+"geo_src": "PIN 190025 (GeoNames postal codes)",
+"pin": "190025",
+"address": "Shalimar, srinagar J and K Srinagar-190 001. (J&K)"
+},
+"in0476": {
+"lat": 16.4704,
+"lon": 74.1612,
+"geo_src": "PIN 416004 (GeoNames postal codes)",
+"pin": "416004",
+"address": "Vidyanagar KolhapurKolhapur - 416 004."
+},
+"in0479": {
+"lat": 22.7204,
+"lon": 73.6293,
+"geo_src": "PIN 389001 (GeoNames postal codes)",
+"pin": "389001",
+"address": "Government Polytechnic Campus, RTO Road, Gadukpur, Godhra, Dist. Panchmahal (Gujarat)-389001 Gadukpur,Godhra,Dist. Panchmahals"
+},
+"in0480": {
+"lat": 19.8765,
+"lon": 85.7209,
+"geo_src": "PIN 752003 (GeoNames postal codes)",
+"pin": "752003",
+"address": "Shikha Rd, Penthakata, Puri"
+},
+"in0482": {
+"lat": 33.2074,
+"lon": 74.8223,
+"geo_src": "PIN 182320 (GeoNames postal codes)",
+"pin": "182320",
+"address": "SMVD University, Kakryal, Katra, J&KKatra,J&K"
+},
+"in0483": {
+"lat": 28.3327,
+"lon": 77.3548,
+"geo_src": "PIN 121102 (GeoNames postal codes)",
+"pin": "121102",
+"address": "Dudhola, Palwal"
+},
+"in0484": {
+"lat": 27.1513,
+"lon": 94.7565,
+"geo_src": "PIN 785665 (GeoNames postal codes)",
+"pin": "785665",
+"address": "P.O. Joysagar, Dist. Sivasagar"
+},
+"in0485": {
+"lat": 27.1231,
+"lon": 83.1086,
+"geo_src": "PIN 272202 (GeoNames postal codes)",
+"pin": "272202",
+"address": "Siddharth University Kapilvastu, Siddharth NagarSiddharth Nagar"
+},
+"in0486": {
+"lat": 23.2774,
+"lon": 86.4183,
+"geo_src": "PIN 723104 (GeoNames postal codes)",
+"pin": "723104",
+"address": "Sidho-Kanho-Birsha University, Rachi Road, PO- Sainik School, Dist.- Purulia, PIN-723104, West BengalRanchi Road Campus,Near Sainik School,Purulia"
+},
+"in0487": {
+"lat": 24.5443,
+"lon": 87.1064,
+"geo_src": "PIN 814110 (GeoNames postal codes)",
+"pin": "814110",
+"address": "Dighi Campus, Dumka - Pakur Road, Dumka Dumka,"
+},
+"in0488": {
+"lat": 27.3218,
+"lon": 88.5884,
+"geo_src": "PIN 737101 (GeoNames postal codes)",
+"pin": "737101",
+"address": "Sikkim Government Law CollegeBurtuk(Campus)Gangtok"
+},
+"in0491": {
+"lat": 29.0617,
+"lon": 76.9148,
+"geo_src": "PIN 131029 (GeoNames postal codes)",
+"pin": "131029",
+"address": "Near 20th Mile Stone (Biswa-Mile), NH-44, Rai, Sonipat"
+},
+"in0492": {
+"lat": 9.1167,
+"lon": 76.4833,
+"geo_src": "PIN 691601 (GeoNames postal codes)",
+"pin": "691601",
+"address": "Kollam"
+},
+"in0493": {
+"lat": 30.4374,
+"lon": 78.537,
+"geo_src": "PIN 249199 (GeoNames postal codes)",
+"pin": "249199",
+"address": "Badshahithaul, Tehri Garhwal"
+},
+"in0494": {
+"lat": 31.3469,
+"lon": 74.8563,
+"geo_src": "PIN 143416 (GeoNames postal codes)",
+"pin": "143416",
+"address": "Sarhali Rd, Patti, District, Tarn Taran"
+},
+"in0495": {
+"lat": 26.7169,
+"lon": 76.0256,
+"geo_src": "PIN 303329 (GeoNames postal codes)",
+"pin": "303329",
+"address": "Jobner, District Jaipur"
+},
+"in0496": {
+"lat": 17.9554,
+"lon": 78.2569,
+"geo_src": "PIN 502279 (GeoNames postal codes)",
+"pin": "502279",
+"address": "Mulugu, Siddipet district, Hyderabad"
+},
+"in0497": {
+"lat": 14.2442,
+"lon": 78.1917,
+"geo_src": "PIN 515003 (GeoNames postal codes)",
+"pin": "515003",
+"address": "Sri Venkateswarpuram,Anantapuram"
+},
+"in0498": {
+"lat": 13.4673,
+"lon": 79.0143,
+"geo_src": "PIN 517502 (GeoNames postal codes)",
+"pin": "517502",
+"address": "Padmavathi Nagar, Tirupati,  Chittoor (Dist)"
+},
+"in0499": {
+"lat": 27.3664,
+"lon": 95.0562,
+"geo_src": "PIN 786003 (GeoNames postal codes)",
+"pin": "786003",
+"address": "DICC BUILDING, 2ND FLOOR, ChabuaNEAR DISTRICT LIBRARY, DISTT. DIBRUGARH, Dibrugarh"
+},
+"in0500": {
+"lat": 13.2774,
+"lon": 79.6975,
+"geo_src": "PIN 517507 (GeoNames postal codes)",
+"pin": "517507",
+"address": "Alipiri Road, Tirupati, Chittoor Dist"
+},
+"in0501": {
+"lat": 13.4673,
+"lon": 79.0143,
+"geo_src": "PIN 517502 (GeoNames postal codes)",
+"pin": "517502",
+"address": "Tirupati"
+},
+"in0502": {
+"lat": 13.4673,
+"lon": 79.0143,
+"geo_src": "PIN 517502 (GeoNames postal codes)",
+"pin": "517502",
+"address": "Alipiri-Chandragiri Bypass Road, Tirupati, Chittoor Dist"
+},
+"in0503": {
+"lat": 13.4673,
+"lon": 79.0143,
+"geo_src": "PIN 517502 (GeoNames postal codes)",
+"pin": "517502",
+"address": "Dr. YSR Bhavan, Tirupati"
+},
+"in0504": {
+"lat": 26.118,
+"lon": 91.4061,
+"geo_src": "PIN 781032 (GeoNames postal codes)",
+"pin": "781032",
+"address": "Narakasur Hilltop, BhangagarhGuwahati"
+},
+"in0505": {
+"lat": 28.146,
+"lon": 73.2033,
+"geo_src": "PIN 334006 (GeoNames postal codes)",
+"pin": "334006",
+"address": "Beechwal, Sriganganagar Road, Bikaner"
+},
+"in0506": {
+"lat": 19.0802,
+"lon": 77.2722,
+"geo_src": "PIN 431606 (GeoNames postal codes)",
+"pin": "431606",
+"address": "Vishnupuri, Nanded"
+},
+"in0507": {
+"lat": 27.8555,
+"lon": 79.8681,
+"geo_src": "PIN 242226 (GeoNames postal codes)",
+"pin": "242226",
+"address": "Mumukshu Ashram, Shahjajanpur, UP"
+},
+"in0508": {
+"lat": 23.0976,
+"lon": 72.8913,
+"geo_src": "PIN 382016 (GeoNames postal codes)",
+"pin": "382016",
+"address": "Commerce College Campus, Opp Youth Hostel, Sector 15, Gandhinagar, Gujarat PTC Building Campus, Gandhinagar"
+},
+"in0510": {
+"lat": 10.8549,
+"lon": 79.7716,
+"geo_src": "PIN 611002 (GeoNames postal codes)",
+"pin": "611002",
+"address": "Vettar River View Campus, NagapattinamNagapattinam"
+},
+"in0511": {
+"lat": 13.1096,
+"lon": 80.2146,
+"geo_src": "PIN 600015 (GeoNames postal codes)",
+"pin": "600015",
+"address": "No. 577, Anna Salai,Saidapet,Chennai"
+},
+"in0512": {
+"lat": 13.0754,
+"lon": 80.2737,
+"geo_src": "PIN 600006 (GeoNames postal codes)",
+"pin": "600006",
+"address": "Melakottaiyur, Sampat Maaligai, college Road, Chennai"
+},
+"in0513": {
+"lat": 12.937,
+"lon": 80.1105,
+"geo_src": "PIN 600097 (GeoNames postal codes)",
+"pin": "600097",
+"address": "Gangaiamman koil street, Karapakkam, Chennai,"
+},
+"in0515": {
+"lat": 10.8745,
+"lon": 76.9756,
+"geo_src": "PIN 641003 (GeoNames postal codes)",
+"pin": "641003",
+"address": "Lawley Road, Coimbatore 641003, Tamilnadu"
+},
+"in0517": {
+"lat": 13.0659,
+"lon": 80.2365,
+"geo_src": "PIN 600032 (GeoNames postal codes)",
+"pin": "600032",
+"address": "NO.69, ANNA SALAI, GUINDY, CHENNAI -600 032Chennai- 600 032."
+},
+"in0518": {
+"lat": 10.7643,
+"lon": 78.6079,
+"geo_src": "PIN 620009 (GeoNames postal codes)",
+"pin": "620009",
+"address": "Navalur Kuttapattu,Srirangam Taluk,Tiruchirapalli"
+},
+"in0519": {
+"lat": 13.1501,
+"lon": 80.242,
+"geo_src": "PIN 600051 (GeoNames postal codes)",
+"pin": "600051",
+"address": "Tamil Nadu Veterinary and Animal Sciences University, Madhavaram Milk Colony, Chennai-51, Tamil Nadu"
+},
+"in0520": {
+"lat": 18.6631,
+"lon": 77.9191,
+"geo_src": "PIN 503322 (GeoNames postal codes)",
+"pin": "503322",
+"address": "Vil: Nadpally, Suddapally, Mdl: Dichpally, Dist.: NizamabadNizamabad- 503 322Andhra Pradesh"
+},
+"in0522": {
+"lat": 26.6524,
+"lon": 73.2421,
+"geo_src": "PIN 342037 (GeoNames postal codes)",
+"pin": "342037",
+"address": "Kadwad, Nagaur Highway Road, Jodhpur,"
+},
+"in0523": {
+"lat": 30.3793,
+"lon": 76.1644,
+"geo_src": "PIN 147001 (GeoNames postal codes)",
+"pin": "147001",
+"address": "Mohindra Kothi, Near Fountain Chowk, Patiala"
+},
+"in0524": {
+"lat": 25.5637,
+"lon": 91.9064,
+"geo_src": "PIN 793014 (GeoNames postal codes)",
+"pin": "793014",
+"address": "Mayurbhanj Complex, Nongthymmai, Shillong"
+},
+"in0525": {
+"lat": 26.8626,
+"lon": 75.7633,
+"geo_src": "PIN 302020 (GeoNames postal codes)",
+"pin": "302020",
+"address": "Jobner, Jaipur"
+},
+"in0526": {
+"lat": 30.4108,
+"lon": 76.3315,
+"geo_src": "PIN 147006 (GeoNames postal codes)",
+"pin": "147006",
+"address": "Sidhuwal, Bhadson Road, Patiala"
+},
+"in0527": {
+"lat": 22.5553,
+"lon": 88.3558,
+"geo_src": "PIN 700073 (GeoNames postal codes)",
+"pin": "700073",
+"address": "Bankim Chaterjee StreetKolkata"
+},
+"in0528": {
+"lat": 13.025,
+"lon": 80.2575,
+"geo_src": "PIN 600028 (GeoNames postal codes)",
+"pin": "600028",
+"address": "Dr. D.G.S. Dinakaran SalaiChennai"
+},
+"in0530": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 700064 (GeoNames postal codes)",
+"pin": "700064",
+"address": "DD-36, Secotor-1 Salt LakeKolkata"
+},
+"in0531": {
+"lat": 12.8123,
+"lon": 79.0104,
+"geo_src": "PIN 632115 (GeoNames postal codes)",
+"pin": "632115",
+"address": "Serkkadu, VelloreVellore DistrictTamil Nadu"
+},
+"in0532": {
+"lat": 11.0128,
+"lon": 76.0669,
+"geo_src": "PIN 676502 (GeoNames postal codes)",
+"pin": "676502",
+"address": "Vakad po, Vakad, Tirur, Malappuram DistrictVakkad PO,  Tirur,Malappuram"
+},
+"in0533": {
+"lat": 13.3758,
+"lon": 76.9751,
+"geo_src": "PIN 572103 (GeoNames postal codes)",
+"pin": "572103",
+"address": "Tumkur University B H Road, Tumkur, Karnataka, IndiaB.H. Road, Tumkur"
+},
+"in0534": {
+"lat": 27.4898,
+"lon": 77.8117,
+"geo_src": "PIN 281001 (GeoNames postal codes)",
+"pin": "281001",
+"address": "College of Veterinary Science and Animal Husbandry, DUVASU, MathuraUttar Pradesh"
+},
+"in0535": {
+"lat": 25.3031,
+"lon": 81.9614,
+"geo_src": "PIN 211013 (GeoNames postal codes)",
+"pin": "211013",
+"address": "Shantipuram (Sector-F), Phaphamau, Prayagraj, Uttar Pradesh.(Sector-F)PhaphamauAllahabad-211013"
+},
+"in0537": {
+"lat": 16.1182,
+"lon": 76.8655,
+"geo_src": "PIN 584104 (GeoNames postal codes)",
+"pin": "584104",
+"address": "Lingasuguru Road,Raichur"
+},
+"in0538": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560024 (GeoNames postal codes)",
+"pin": "560024",
+"address": "GKVK -Campus,Bangalore"
+},
+"in0539": {
+"lat": 15.5091,
+"lon": 74.9763,
+"geo_src": "PIN 580005 (GeoNames postal codes)",
+"pin": "580005",
+"address": "University of Agricultural Sciences, Dharwad (Karnataka)Dharwad"
+},
+"in0540": {
+"lat": 12.6104,
+"lon": 76.798,
+"geo_src": "PIN 571405 (GeoNames postal codes)",
+"pin": "571405",
+"address": "V. C. Farm, Mandya"
+},
+"in0541": {
+"lat": 25.1367,
+"lon": 88.0923,
+"geo_src": "PIN 732103 (GeoNames postal codes)",
+"pin": "732103",
+"address": "Post Office - Mokdumpur, District - Malda,  West Bengal, Pin Code - 732103Distt. Malda"
+},
+"in0542": {
+"lat": 15.9374,
+"lon": 76.1284,
+"geo_src": "PIN 587104 (GeoNames postal codes)",
+"pin": "587104",
+"address": "NEAR SEMIKERI CROSS, UDYANAGIRI, NAVANAGAR, BAGALKOTNear Seemikeri Cross,Bagalkot"
+},
+"in0543": {
+"lat": 25.0025,
+"lon": 76.1032,
+"geo_src": "PIN 324005 (GeoNames postal codes)",
+"pin": "324005",
+"address": "Swami Vivekananda Nagar, Kota"
+},
+"in0544": {
+"lat": 34.3669,
+"lon": 75.5907,
+"geo_src": "PIN 194101 (GeoNames postal codes)",
+"pin": "194101",
+"address": "Melongthang, Leh-Ladakh near FRL, Leh"
+},
+"in0545": {
+"lat": 26.7686,
+"lon": 81.0295,
+"geo_src": "PIN 226007 (GeoNames postal codes)",
+"pin": "226007",
+"address": "Babuganj,Hasanganj,Lucknow"
+},
+"in0546": {
+"lat": 26.7111,
+"lon": 88.3462,
+"geo_src": "PIN 734013 (GeoNames postal codes)",
+"pin": "734013",
+"address": "PO: North Bengal University, Dist: Darjeeling, West BengalPO North Bengal University,District Darjeeling"
+},
+"in0547": {
+"lat": 13.2257,
+"lon": 77.575,
+"geo_src": "PIN 560001 (GeoNames postal codes)",
+"pin": "560001",
+"address": "K. R. Circle, Dr Ambedkar Veedhi, Bengaluru"
+},
+"in0548": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "PIN 751004 (GeoNames postal codes)",
+"pin": "751004",
+"address": "Vani Vihar, Bhubaneshwar"
+},
+"in0549": {
+"lat": 20.155,
+"lon": 85.4611,
+"geo_src": "PIN 752054 (GeoNames postal codes)",
+"pin": "752054",
+"address": "SANSKRUTI VIHAR, MADANPUR, Bhubaneswar"
+},
+"in0550": {
+"lat": 26.3599,
+"lon": 89.5546,
+"geo_src": "PIN 736165 (GeoNames postal codes)",
+"pin": "736165",
+"address": "P.O. Pundibari, Dist. Coochbehar, PIN- 736165Cooch Behar, West Bengal-736165"
+},
+"in0551": {
+"lat": 26.8442,
+"lon": 79.0139,
+"geo_src": "PIN 206130 (GeoNames postal codes)",
+"pin": "206130",
+"address": "Saifai,Etawah"
+},
+"in0552": {
+"lat": 30.3213,
+"lon": 78.04,
+"geo_src": "PIN 248001 (GeoNames postal codes)",
+"pin": "248001",
+"address": "Railway Road, Harrawala, DehradunRajpur RoadDehradun"
+},
+"in0553": {
+"lat": 29.1726,
+"lon": 79.5677,
+"geo_src": "PIN 263139 (GeoNames postal codes)",
+"pin": "263139",
+"address": "Teenpani Bypass, Rampur Road, HaldwaniPost Office:- Industrial EstateHaldwani (Nainital)"
+},
+"in0554": {
+"lat": 29.9226,
+"lon": 78.0391,
+"geo_src": "PIN 249402 (GeoNames postal codes)",
+"pin": "249402",
+"address": "NH-58, BHEL More,  Haridwar-Delhi National Highway,P.O. BahadarabadHaridwar"
+},
+"in0555": {
+"lat": 29.1726,
+"lon": 79.5677,
+"geo_src": "PIN 263139 (GeoNames postal codes)",
+"pin": "263139",
+"address": "Haldwani, Uttarakhand"
+},
+"in0556": {
+"lat": 30.2266,
+"lon": 78.1393,
+"geo_src": "PIN 248007 (GeoNames postal codes)",
+"pin": "248007",
+"address": "Uttarakhand Technical University,Suddhowal post office chandan wadi,dehradun Uttarkhandwala, Dehrdun"
+},
+"in0559": {
+"lat": 30.0576,
+"lon": 78.8971,
+"geo_src": "PIN 246123 (GeoNames postal codes)",
+"pin": "246123",
+"address": "VCSG Uttarakhand University of Horticulture & Forestry, Bharsar, Pauri Garhwal , UttarakhandUttrakhand"
+},
+"in0560": {
+"lat": 25.469,
+"lon": 84.5437,
+"geo_src": "PIN 802301 (GeoNames postal codes)",
+"pin": "802301",
+"address": "Ara"
+},
+"in0561": {
+"lat": 21.0556,
+"lon": 72.933,
+"geo_src": "PIN 395007 (GeoNames postal codes)",
+"pin": "395007",
+"address": "Udhna-Magdalla Road, Surat"
+},
+"in0562": {
+"lat": 21.5098,
+"lon": 83.8726,
+"geo_src": "PIN 768017 (GeoNames postal codes)",
+"pin": "768017",
+"address": "Ayuvihar, Burla, Sambalpur"
+},
+"in0563": {
+"lat": 21.5174,
+"lon": 83.8727,
+"geo_src": "PIN 768018 (GeoNames postal codes)",
+"pin": "768018",
+"address": "Siddhi Vihar, Burla,  Dist. Sambalpur"
+},
+"in0564": {
+"lat": 17.4171,
+"lon": 78.4772,
+"geo_src": "PIN 500095 (GeoNames postal codes)",
+"pin": "500095",
+"address": "Koti, Hyderabad"
+},
+"in0565": {
+"lat": 15.9745,
+"lon": 74.5805,
+"geo_src": "PIN 590018 (GeoNames postal codes)",
+"pin": "590018",
+"address": "Jnana Sangama,Belgaum"
+},
+"in0567": {
+"lat": 15.0956,
+"lon": 76.7489,
+"geo_src": "PIN 583105 (GeoNames postal codes)",
+"pin": "583105",
+"address": "BallariVinayaka Nagar,Contonment,Bellary"
+},
+"in0568": {
+"lat": 18.9322,
+"lon": 82.4017,
+"geo_src": "PIN 764001 (GeoNames postal codes)",
+"pin": "764001",
+"address": "NH- 26, P.O. Jeypore, Dist. Koraput,"
+},
+"in0569": {
+"lat": 23.1824,
+"lon": 75.7764,
+"geo_src": "PIN 456010 (GeoNames postal codes)",
+"pin": "456010",
+"address": "Ujjain,"
+},
+"in0570": {
+"lat": 14.3632,
+"lon": 79.8867,
+"geo_src": "PIN area 52432x (GeoNames postal codes)",
+"pin": "524324",
+"address": "kakutur,Venkatachalam (M.D.),Nellore"
+},
+"in0572": {
+"lat": 26.755,
+"lon": 75.5831,
+"geo_src": "PIN 302015 (GeoNames postal codes)",
+"pin": "302015",
+"address": "Jawahar Lal Nehru Marg, Mahesh Nagar Phatak, Tilak Nagar, Jaipur"
+},
+"in0573": {
+"lat": 16.4704,
+"lon": 74.1612,
+"geo_src": "PIN 416113 (GeoNames postal codes)",
+"pin": "416113",
+"address": "Warananagar, Tal Panhala, Dist. Kolhapur"
+},
+"in0574": {
+"lat": 22.4656,
+"lon": 88.7803,
+"geo_src": "PIN 700126 (GeoNames postal codes)",
+"pin": "700126",
+"address": "Berunanpukuria,Malikapur,Barasat, 24 Parganas(North),Kolkata - 700126Building 10knc, Kolkata-700124"
+},
+"in0575": {
+"lat": 22.6,
+"lon": 88.3833,
+"geo_src": "PIN 700037 (GeoNames postal codes)",
+"pin": "700037",
+"address": "37 & 68, ksudiram Bose Sarani, Kolkata-700037"
+},
+"in0576": {
+"lat": 22.529,
+"lon": 88.368,
+"geo_src": "PIN 700019 (GeoNames postal codes)",
+"pin": "700019",
+"address": "25/2 & 25/3, Ballygunge Circular RoadKolkata"
+},
+"in0577": {
+"lat": 20.0296,
+"lon": 73.7156,
+"geo_src": "PIN 422222 (GeoNames postal codes)",
+"pin": "422222",
+"address": "Dnyangangotri Near Gangapur Dam, Nashik,  Maharashtra(India)Gangapur Dam,Nasik-422222"
+},
+"in0578": {
+"lat": 14.4942,
+"lon": 78.7643,
+"geo_src": "PIN 516005 (GeoNames postal codes)",
+"pin": "516005",
+"address": "Vemana Puram,Yogi Vemana University Rd,Ganganapalle"
+},
+"in0579": {
+"lat": 17.1316,
+"lon": 78.4112,
+"geo_src": "PIN 500032 (GeoNames postal codes)",
+"pin": "500032",
+"address": "Nilgiri Block, IIIT-Hyderabad, Prof CR Rao Road, Ganchibowli, Hyderabad"
+},
+"in0084": {
+"lat": 26.7823,
+"lon": 81.0171,
+"geo_src": "Wikipedia: Atal Bihari Vajpayee Medical University"
+},
+"in0133": {
+"lat": 28.97,
+"lon": 77.7415,
+"geo_src": "Wikipedia: Chaudhary Charan Singh University"
+},
+"in0265": {
+"lat": 26.202,
+"lon": 78.197,
+"geo_src": "Wikipedia: Jiwaji University"
+},
+"in0269": {
+"lat": 22.9864,
+"lon": 88.4455,
+"geo_src": "Wikipedia: University of Kalyani"
+},
+"in0277": {
+"lat": 12.9388,
+"lon": 77.5032,
+"geo_src": "Wikipedia: Karnataka State Law University"
+},
+"in0267": {
+"lat": 18.0269,
+"lon": 79.553,
+"geo_src": "OpenStreetMap: Kakatiya University, Hanamkonda, Telangana"
+},
+"in0274": {
+"lat": 23.4827,
+"lon": 88.5215,
+"geo_src": "Place \"Nadia\" (GeoNames postal codes)",
+"approx": true
+},
+"in0291": {
+"lat": 8.5018,
+"lon": 76.9488,
+"geo_src": "OpenStreetMap: University College of Kerala, Thiruvananthapuram, Kerala"
+},
+"in0327": {
+"lat": 20.4721,
+"lon": 85.8507,
+"geo_src": "OpenStreetMap: The Law College (Utkal University & Madhusudan Law University), CDA Sector-1, Odisha"
+},
+"in0329": {
+"lat": 13.0669,
+"lon": 80.2835,
+"geo_src": "OpenStreetMap: Madras University Library, Chennai, Tamil Nadu"
+},
+"in0330": {
+"lat": 9.9437,
+"lon": 78.0099,
+"geo_src": "OpenStreetMap: Madurai Kamraj University, Madurai, Tamil Nadu"
+},
+"in0354": {
+"lat": 25.3192,
+"lon": 82.9893,
+"geo_src": "OpenStreetMap: Mahatma Gandhi Kashi Vidyapeeth, Varanasi, Uttar Pradesh"
+},
+"in0361": {
+"lat": 9.6581,
+"lon": 76.5333,
+"geo_src": "OpenStreetMap: Mahatma Gandhi University, Ettumanoor, Kerala"
+},
+"in0362": {
+"lat": 28.3678,
+"lon": 79.457,
+"geo_src": "OpenStreetMap: Mahatma Jyotiba Phule Rohilkhand University, Bareilly, Uttar Pradesh"
+},
+"in0399": {
+"lat": 23.8294,
+"lon": 85.9609,
+"geo_src": "Place \"Palamu\" (GeoNames postal codes)",
+"approx": true
+},
+"in0402": {
+"lat": 12.973,
+"lon": 77.5856,
+"geo_src": "OpenStreetMap: Nrupathunga University, Bengaluru, Karnataka"
+},
+"in0422": {
+"lat": 28.9046,
+"lon": 76.5795,
+"geo_src": "Place \"Rohtak\" (GeoNames postal codes)",
+"approx": true
+},
+"in0437": {
+"lat": 25.1416,
+"lon": 75.805,
+"geo_src": "OpenStreetMap: Rajasthan Technical University, Kota, Kota, Rajasthan"
+},
+"in0448": {
+"lat": 23.3718,
+"lon": 85.3243,
+"geo_src": "OpenStreetMap: Ranchi University, ranchi, Jharkhand"
+},
+"in0451": {
+"lat": 23.2043,
+"lon": 79.976,
+"geo_src": "Place \"Jabalpur\" (GeoNames postal codes)",
+"approx": true
+},
+"in0458": {
+"lat": 25.3302,
+"lon": 82.998,
+"geo_src": "OpenStreetMap: Sampurnanand Sanskrit University, Varanasi, Uttar Pradesh"
+},
+"in0460": {
+"lat": 20.9389,
+"lon": 77.7996,
+"geo_src": "OpenStreetMap: Sant Gadge Baba Amravti University Canteen, Amravati, Maharashtra"
+},
+"in0467": {
+"lat": 29.0356,
+"lon": 77.7413,
+"geo_src": "Place \"Meerut\" (GeoNames postal codes)",
+"approx": true
+},
+"in0477": {
+"lat": 10.1707,
+"lon": 76.4391,
+"geo_src": "OpenStreetMap: Sree Sankaracharya University of Sanskrit, Kalady, Kerala"
+},
+"in0481": {
+"lat": 30.0451,
+"lon": 76.7862,
+"geo_src": "Place \"Kurukshetra\" (GeoNames postal codes)",
+"approx": true
+},
+"in0490": {
+"lat": 29.216,
+"lon": 79.5296,
+"geo_src": "OpenStreetMap: Soban Singh Jeena Base Hospital, Haldwani, Haldwani, Uttarakhand"
+},
+"in0509": {
+"lat": 25.249,
+"lon": 86.9593,
+"geo_src": "OpenStreetMap: university BGP TMBU mainbuilding, Bhagalpur, Bihar"
+},
+"in0514": {
+"lat": 13.0098,
+"lon": 80.2328,
+"geo_src": "OpenStreetMap: tamil Nadu Open university, Tamil Nadu"
+},
+"in0516": {
+"lat": 12.9772,
+"lon": 80.2412,
+"geo_src": "OpenStreetMap: Dr. Ambedkar Tamilnadu Law University, Tamil Nadu"
+},
+"in0536": {
+"lat": 26.8416,
+"lon": 80.9069,
+"geo_src": "Place \"Lucknow\" (GeoNames postal codes)",
+"approx": true
+},
+"in0557": {
+"lat": 26.8761,
+"lon": 75.8112,
+"geo_src": "OpenStreetMap: Vardhman Mahaveer Open University, Jaipur Municipal Corporation, Rajasthan"
+},
+"in0558": {
+"lat": 25.8317,
+"lon": 82.6801,
+"geo_src": "OpenStreetMap: Veer Bahadur Singh Purvanchal University, Jaunpur, Uttar Pradesh"
+},
+"in0566": {
+"lat": 22.1168,
+"lon": 88.4167,
+"geo_src": "Place \"Sagar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0571": {
+"lat": 24.0217,
+"lon": 85.3715,
+"geo_src": "OpenStreetMap: Vinoba Bhave University, Hazaribagh, Jharkhand"
+},
+"in0580": {
+"lat": 26.4653,
+"lon": 73.1189,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Jodhpur, Jheepasani, Rajasthan"
+},
+"in0581": {
+"lat": 13.7128,
+"lon": 79.59,
+"geo_src": "OpenStreetMap: Indian Institute of Technology, Tirupati, Tirupati, Andhra Pradesh"
+},
+"in0582": {
+"lat": 26.1925,
+"lon": 91.6946,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Guwahati, Assam"
+},
+"in0583": {
+"lat": 25.5424,
+"lon": 84.8516,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Patna, Dayalpur Daulatpur, Bihar"
+},
+"in0584": {
+"lat": 21.2446,
+"lon": 81.3183,
+"geo_src": "OpenStreetMap: Indian Institute of Technology, Bhilai, Khapri, Chhattisgarh"
+},
+"in0585": {
+"lat": 28.545,
+"lon": 77.1892,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Delhi, National Capital Territory of Delhi, Delhi"
+},
+"in0587": {
+"lat": 23.2529,
+"lon": 72.6986,
+"geo_src": "Place \"Gandhinagar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0588": {
+"lat": 31.7063,
+"lon": 76.9386,
+"geo_src": "OpenStreetMap: IIT Mandi - Transit Campus, Mandi, Himachal Pradesh"
+},
+"in0591": {
+"lat": 15.5221,
+"lon": 74.9262,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Dharwad, Dharwad, Karnataka"
+},
+"in0592": {
+"lat": 8.6267,
+"lon": 77.0337,
+"geo_src": "OpenStreetMap: Indian Institute of Space Science and Technology, Trivandrum, Chullimanoor, Kerala"
+},
+"in0593": {
+"lat": 22.5269,
+"lon": 75.9262,
+"geo_src": "OpenStreetMap: Indian Institute Of Technology Indore, Madhya Pradesh"
+},
+"in0595": {
+"lat": 20.1479,
+"lon": 85.676,
+"geo_src": "OpenStreetMap: Indian Institute of Technology, Bhubaneswar, Khordha, Odisha"
+},
+"in0596": {
+"lat": 17.5923,
+"lon": 78.1222,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Hyderabad, Kandi, Telangana"
+},
+"in0597": {
+"lat": 30.966,
+"lon": 76.473,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Ropar, Bari Haveli, Punjab"
+},
+"in0599": {
+"lat": 26.5132,
+"lon": 80.2365,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Kanpur, Kanpur, Uttar Pradesh"
+},
+"in0602": {
+"lat": 22.3147,
+"lon": 87.31,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Kharagpur, Kharagpur, West Bengal, West Bengal"
+},
+"in0603": {
+"lat": 23.0309,
+"lon": 72.5363,
+"geo_src": "OpenStreetMap: Indian Institute of Management Ahmedabad, Gujarat"
+},
+"in0604": {
+"lat": 31.7061,
+"lon": 74.9005,
+"geo_src": "Place \"Amritsar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0605": {
+"lat": 12.8956,
+"lon": 77.6026,
+"geo_src": "OpenStreetMap: Indian Institute of Management Bangalore, Bengaluru, Karnataka"
+},
+"in0606": {
+"lat": 24.6817,
+"lon": 84.9682,
+"geo_src": "OpenStreetMap: Indian Institute of Management Bodh Gaya, Bihar"
+},
+"in0608": {
+"lat": 22.6273,
+"lon": 75.7905,
+"geo_src": "OpenStreetMap: Indian Institute of Management Indore, Pigdamber, Madhya Pradesh"
+},
+"in0610": {
+"lat": 29.1847,
+"lon": 79.0,
+"geo_src": "OpenStreetMap: Indian Institute of Management Kashipur, Uttarakhand"
+},
+"in0611": {
+"lat": 11.293,
+"lon": 75.8736,
+"geo_src": "OpenStreetMap: Indian Institute of Management, Kozhikode, Kunnamangalam, Kerala"
+},
+"in0612": {
+"lat": 26.9363,
+"lon": 80.898,
+"geo_src": "OpenStreetMap: Indian Institute of Management Lucknow, Lucknow, Uttar Pradesh"
+},
+"in0613": {
+"lat": 21.0447,
+"lon": 79.0194,
+"geo_src": "OpenStreetMap: FR9, Faculty Residences, Indian Institute of Management (IIM), Dahegaon, Maharashtra"
+},
+"in0614": {
+"lat": 21.1635,
+"lon": 81.6584,
+"geo_src": "OpenStreetMap: Indian Institute of Management, Raipur, Raipur, Chhattisgarh"
+},
+"in0615": {
+"lat": 23.3401,
+"lon": 85.3299,
+"geo_src": "Place \"Ranchi\" (GeoNames postal codes)",
+"approx": true
+},
+"in0616": {
+"lat": 28.9046,
+"lon": 76.5795,
+"geo_src": "Place \"Rohtak\" (GeoNames postal codes)",
+"approx": true
+},
+"in0617": {
+"lat": 21.4149,
+"lon": 83.9139,
+"geo_src": "OpenStreetMap: Indian Institute of Management, Sambalpur, Sambalpur, Odisha"
+},
+"in0619": {
+"lat": 30.4915,
+"lon": 77.4695,
+"geo_src": "OpenStreetMap: Indian Institute of Management, Sirmaur (New Campus), Dhaula Kuan, Himachal Pradesh"
+},
+"in0620": {
+"lat": 10.6678,
+"lon": 78.7464,
+"geo_src": "OpenStreetMap: Indian Institute of Management Tiruchirappalli, Kolikkaranchattram, Tamil Nadu"
+},
+"in0621": {
+"lat": 24.5031,
+"lon": 73.6598,
+"geo_src": "OpenStreetMap: Bhartiya Prabhandan Sansthan, Udaipur, Rajasthan"
+},
+"in0622": {
+"lat": 17.8806,
+"lon": 83.3629,
+"geo_src": "OpenStreetMap: Indian Institute of Management Visakhapatnam, Itlavanipalem, Andhra Pradesh"
+},
+"in0624": {
+"lat": 26.1925,
+"lon": 91.6946,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Guwahati, Assam"
+},
+"in0625": {
+"lat": 26.0114,
+"lon": 78.2196,
+"geo_src": "Place \"Gwalior\" (GeoNames postal codes)",
+"approx": true
+},
+"in0626": {
+"lat": 23.8903,
+"lon": 91.4025,
+"geo_src": "Place \"Agartala\" (GeoNames postal codes)",
+"approx": true
+},
+"in0627": {
+"lat": 25.4297,
+"lon": 81.7728,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Allahabad, Prayagraj, Uttar Pradesh"
+},
+"in0628": {
+"lat": 25.2705,
+"lon": 87.0844,
+"geo_src": "Place \"Bhagalpur\" (GeoNames postal codes)",
+"approx": true
+},
+"in0629": {
+"lat": 23.478,
+"lon": 77.3961,
+"geo_src": "Place \"Bhopal\" (GeoNames postal codes)",
+"approx": true
+},
+"in0630": {
+"lat": 23.1758,
+"lon": 80.0224,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Design and Manufacturing Jabalpur, Madhya Pradesh"
+},
+"in0631": {
+"lat": 12.8373,
+"lon": 80.137,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Design and Manufacturing Kancheepuram, Tamil Nadu"
+},
+"in0632": {
+"lat": 15.7584,
+"lon": 78.0381,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Design and Manufacturing, Kurnool, Dinnedevarapadu, Andhra Pradesh"
+},
+"in0633": {
+"lat": 15.3919,
+"lon": 75.0248,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Dharwad, Itigatti, Karnataka"
+},
+"in0634": {
+"lat": 26.0804,
+"lon": 91.5605,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology, Guwahati, Assam"
+},
+"in0636": {
+"lat": 25.1241,
+"lon": 76.1293,
+"geo_src": "Place \"Kota\" (GeoNames postal codes)",
+"approx": true
+},
+"in0637": {
+"lat": 9.6,
+"lon": 76.6509,
+"geo_src": "Place \"Kottayam\" (GeoNames postal codes)",
+"approx": true
+},
+"in0638": {
+"lat": 25.4297,
+"lon": 81.7728,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Allahabad, Prayagraj, Uttar Pradesh"
+},
+"in0640": {
+"lat": 21.1649,
+"lon": 79.0519,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology, Nagpur, Maharashtra"
+},
+"in0641": {
+"lat": 18.7652,
+"lon": 73.697,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology, Pune, Induri, Maharashtra"
+},
+"in0642": {
+"lat": 16.0895,
+"lon": 76.8931,
+"geo_src": "Place \"Raichur\" (GeoNames postal codes)",
+"approx": true
+},
+"in0643": {
+"lat": 23.3401,
+"lon": 85.3299,
+"geo_src": "Place \"Ranchi\" (GeoNames postal codes)",
+"approx": true
+},
+"in0646": {
+"lat": 21.2623,
+"lon": 73.0694,
+"geo_src": "Place \"Surat\" (GeoNames postal codes)",
+"approx": true
+},
+"in0647": {
+"lat": 12.8373,
+"lon": 80.137,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology Design and Manufacturing Kancheepuram, Tamil Nadu"
+},
+"in0649": {
+"lat": 22.2454,
+"lon": 73.2327,
+"geo_src": "Place \"Vadodara\" (GeoNames postal codes)",
+"approx": true
+},
+"in0650": {
+"lat": 19.1994,
+"lon": 84.8381,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research Berhampur, Garampeta, Odisha"
+},
+"in0651": {
+"lat": 23.2886,
+"lon": 77.2757,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research, Bhopal, Bhopal, Madhya Pradesh"
+},
+"in0652": {
+"lat": 22.9636,
+"lon": 88.5259,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research Kolkata, Haringhata Municipality, West Bengal"
+},
+"in0653": {
+"lat": 30.6629,
+"lon": 76.7276,
+"geo_src": "OpenStreetMap: IISER Mohali, Chilla, Punjab"
+},
+"in0654": {
+"lat": 18.5456,
+"lon": 73.8072,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research, Pune, Maharashtra"
+},
+"in0655": {
+"lat": 8.6826,
+"lon": 77.1351,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research, Thiruvananthapuram, Thiruvananthapuram, Kerala"
+},
+"in0656": {
+"lat": 13.7468,
+"lon": 79.6014,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research Tirupati, Srinivasapuram, Andhra Pradesh"
+},
+"in0657": {
+"lat": 30.1573,
+"lon": 74.9316,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Bathinda, Bathinda, Punjab"
+},
+"in0658": {
+"lat": 23.2093,
+"lon": 77.4585,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences (AIIMS), Bhopal, Bhopal, Madhya Pradesh"
+},
+"in0659": {
+"lat": 20.09,
+"lon": 85.5114,
+"geo_src": "Place \"Bhubaneswar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0660": {
+"lat": 16.876,
+"lon": 79.2009,
+"geo_src": "Place \"Bibinagar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0661": {
+"lat": 31.285,
+"lon": 76.7829,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Bilaspur, Bilaspur, Himachal Pradesh"
+},
+"in0662": {
+"lat": 24.328,
+"lon": 86.7411,
+"geo_src": "Place \"Deoghar\" (GeoNames postal codes)",
+"approx": true
+},
+"in0663": {
+"lat": 26.7434,
+"lon": 83.4225,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Gorakhpur, Gorakhpur, Uttar Pradesh"
+},
+"in0664": {
+"lat": 26.2528,
+"lon": 91.5362,
+"geo_src": "Place \"Guwahati\" (GeoNames postal codes)",
+"approx": true
+},
+"in0666": {
+"lat": 9.921,
+"lon": 78.0731,
+"geo_src": "Place \"Madurai\" (GeoNames postal codes)",
+"approx": true
+},
+"in0667": {
+"lat": 16.4462,
+"lon": 80.5801,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Mangalagiri, Andhra Pradesh"
+},
+"in0668": {
+"lat": 21.0357,
+"lon": 79.0264,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences , Nagpur, Maharashtra"
+},
+"in0669": {
+"lat": 28.5645,
+"lon": 77.21,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, New Delhi, Delhi"
+},
+"in0670": {
+"lat": 25.5607,
+"lon": 85.0424,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Patna, Bihar"
+},
+"in0671": {
+"lat": 26.2031,
+"lon": 81.191,
+"geo_src": "Place \"Raebareli\" (GeoNames postal codes)",
+"approx": true
+},
+"in0672": {
+"lat": 21.2561,
+"lon": 81.5789,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences (AIIMS), Raipur, raipur, Chhattisgarh"
+},
+"in0673": {
+"lat": 22.3727,
+"lon": 70.7456,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Rajkot, Gauridad, Gujarat"
+},
+"in0674": {
+"lat": 30.078,
+"lon": 78.2844,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Rishikesh, Barrage, Uttarakhand"
+},
+"in0676": {
+"lat": 21.226,
+"lon": 81.8012,
+"geo_src": "OpenStreetMap: Raipur Institute of Technology (RITEE), Nawagaon, Chhattisgarh"
+},
+"in0677": {
+"lat": 22.2502,
+"lon": 84.9067,
+"geo_src": "OpenStreetMap: National Institute of Technology, Odisha"
+},
+"in0679": {
+"lat": 24.7552,
+"lon": 92.7874,
+"geo_src": "OpenStreetMap: National Institute of technology - NIT Silchar, Masimpur, Assam"
+},
+"in0681": {
+"lat": 10.7634,
+"lon": 78.815,
+"geo_src": "OpenStreetMap: National Institute of Technology Trichy, Tiruchirapalli, Tamil Nadu"
+},
+"in0683": {
+"lat": 17.9834,
+"lon": 79.5335,
+"geo_src": "OpenStreetMap: National Institute of Technology, Warangal, Warangal, Telangana"
+},
+"in0684": {
+"lat": 31.3957,
+"lon": 75.5358,
+"geo_src": "OpenStreetMap: Dr. B. R. Ambedkar National Institute of Technology, Jalandhar, Jalandhar, Punjab"
+},
+"in0685": {
+"lat": 26.8618,
+"lon": 75.8099,
+"geo_src": "OpenStreetMap: Malviya National Institute of Technology, Jaipur, Rajasthan"
+},
+"in0686": {
+"lat": 23.2134,
+"lon": 77.4045,
+"geo_src": "OpenStreetMap: Maulana Azad National Institute of Technology, Bhopal, Madhya Pradesh"
+},
+"in0687": {
+"lat": 25.4925,
+"lon": 81.8639,
+"geo_src": "OpenStreetMap: Motilal Nehru National Institute of Technology, Prayagraj, Uttar Pradesh"
+},
+"in0688": {
+"lat": 23.8421,
+"lon": 91.4247,
+"geo_src": "OpenStreetMap: National Institute of Technology, Agartala, Jirania, Tripura"
+},
+"in0692": {
+"lat": 28.545,
+"lon": 77.1892,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Delhi, National Capital Territory of Delhi, Delhi"
+},
+"in0693": {
+"lat": 23.5487,
+"lon": 87.2911,
+"geo_src": "OpenStreetMap: National Institute Of Technology, Durgapur, durgapur, West Bengal"
+},
+"in0695": {
+"lat": 31.7075,
+"lon": 76.5263,
+"geo_src": "OpenStreetMap: National Institute of Technology (NIT), Hamirpur, Hamirpur, Himachal Pradesh"
+},
+"in0696": {
+"lat": 22.7759,
+"lon": 86.1478,
+"geo_src": "OpenStreetMap: National Institute of Technology Jamshedpur, Jharkhand"
+},
+"in0698": {
+"lat": 30.0451,
+"lon": 76.7862,
+"geo_src": "Place \"Kurukshetra\" (GeoNames postal codes)",
+"approx": true
+},
+"in0703": {
+"lat": 25.5809,
+"lon": 84.8332,
+"geo_src": "OpenStreetMap: National Institute Of Technology Patna(Bihta Campus) (Patna, Bihar), Patna, Bihar"
+},
+"in0705": {
+"lat": 21.1261,
+"lon": 79.0498,
+"geo_src": "OpenStreetMap: Visvesvaraya National Institute of Technology, Nagpur, Maharashtra"
+},
+"in0706": {
+"lat": 21.1634,
+"lon": 72.7861,
+"geo_src": "OpenStreetMap: Sardar Vallabhbhai National Institute of Technology, Gujarat"
+},
+"in0707": {
+"lat": 23.009,
+"lon": 72.5704,
+"geo_src": "OpenStreetMap: National Institute of Design (NID), Gujarat"
+},
+"in0713": {
+"lat": 10.7049,
+"lon": 79.2413,
+"geo_src": "Place \"Thanjavur\" (GeoNames postal codes)",
+"approx": true
+},
+"in0714": {
+"lat": 22.7611,
+"lon": 72.2477,
+"geo_src": "Place \"Ahmedabad\" (GeoNames postal codes)",
+"approx": true
+},
+"in0715": {
+"lat": 26.2528,
+"lon": 91.5362,
+"geo_src": "Place \"Guwahati\" (GeoNames postal codes)",
+"approx": true
+},
+"in0716": {
+"lat": 25.6934,
+"lon": 85.2436,
+"geo_src": "OpenStreetMap: NIPER(National Institute of pharmaceutical education and research), Hajipur, Bihar"
+},
+"in0717": {
+"lat": 17.4171,
+"lon": 78.4772,
+"geo_src": "Place \"Hyderabad\" (GeoNames postal codes)",
+"approx": true
+},
+"in0718": {
+"lat": 22.9636,
+"lon": 88.5259,
+"geo_src": "OpenStreetMap: Indian Institute of Science Education and Research Kolkata, Haringhata Municipality, West Bengal"
+},
+"in0719": {
+"lat": 30.6763,
+"lon": 76.7411,
+"geo_src": "Place \"Mohali\" (GeoNames postal codes)",
+"approx": true
+},
+"in0720": {
+"lat": 26.2031,
+"lon": 81.191,
+"geo_src": "Place \"Raebareli\" (GeoNames postal codes)",
+"approx": true
+},
+"in0738": {
+"lat": 26.2646,
+"lon": 81.5091,
+"geo_src": "OpenStreetMap: Rajiv Gandhi Institute of Petroleum Technology (), Amethi, Uttar Pradesh"
+},
+"in0742": {
+"lat": 28.5845,
+"lon": 77.2248,
+"geo_src": "OpenStreetMap: Delhi Public Library, Delhi"
+},
+"in0755": {
+"lat": 18.9808,
+"lon": 72.8338,
+"geo_src": "Place \"Mumbai\" (GeoNames postal codes)",
+"approx": true
+},
+"in0757": {
+"lat": 13.0222,
+"lon": 77.5672,
+"geo_src": "OpenStreetMap: Indian Institute of Science, Bengaluru, Karnataka"
+},
+"in0278": {
+"lat": 12.3159,
+"lon": 76.6241,
+"geo_src": "OpenStreetMap: Karnataka State Open University, Hunsur Road, Jayalakshmipuram, Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570006"
+},
+"in0363": {
+"lat": 19.3491,
+"lon": 74.6461,
+"geo_src": "OpenStreetMap: Mahatma Phule Krishi Vidyapeeth Rahuri, NH160, Rahuri, Ahilyanagar District, Maharashtra, 413705, India"
+},
+"in0418": {
+"lat": 17.3953,
+"lon": 78.4699,
+"geo_src": "OpenStreetMap: Potti Sreeramulu Telugu University, NH44;NH65;NH163, Nampally, Ward 75 Red Hills, Greater Hyderabad Municipal Corporatio"
+},
+"in0586": {
+"lat": 15.4233,
+"lon": 73.9789,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Goa, Workshop Road, Mardol, Veling, Ponda, South Goa, Goa, 403404, India"
+},
+"in0589": {
+"lat": 32.8022,
+"lon": 74.8914,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Jammu, Nargota Bypass, Nagrota Cantonment, Jagti, Jammu, Jammu district, Jammu and Kashmi"
+},
+"in0594": {
+"lat": 19.1326,
+"lon": 72.915,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Bombay, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 4000"
+},
+"in0598": {
+"lat": 12.9942,
+"lon": 80.2367,
+"geo_src": "OpenStreetMap: Indian Institute of Technology - Madras, Adayar, Ward 174, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Guindy, Ch"
+},
+"in0600": {
+"lat": 25.2622,
+"lon": 82.9926,
+"geo_src": "OpenStreetMap: Indian Institute of Technology (BHU), Civil Engineering Road, Kashipuram, Varanasi, Sadar, Varanasi, Uttar Pradesh, 2210"
+},
+"in0601": {
+"lat": 29.8662,
+"lon": 77.8957,
+"geo_src": "OpenStreetMap: Indian Institute of Technology Roorkee, ECE circle, Roorkee, Haridwar, Uttarakhand, 247667, India"
+},
+"in0607": {
+"lat": 22.4441,
+"lon": 88.3017,
+"geo_src": "OpenStreetMap: Indian Institute of Management Calcutta, Diamond Harbour Road, Sarmaster Chak, Kolkata, Greater Kolkata, Thakurpukur Mah"
+},
+"in0609": {
+"lat": 32.8214,
+"lon": 74.8874,
+"geo_src": "OpenStreetMap: Indian Institute of Management, Jammu, Nargota Bypass, Jagti, Jammu, Jammu district, Jammu and Kashmir, 181221, India"
+},
+"in0635": {
+"lat": 22.9572,
+"lon": 88.4364,
+"geo_src": "OpenStreetMap: IIIT Kalyani, Kalyani-Barrackpur expressway, A-5, Kalyani City, Greater Kolkata, Kalyani, Nadia, West Bengal, 741235, In"
+},
+"in0645": {
+"lat": 13.5549,
+"lon": 80.0273,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology, Sri City, Palm Drive, Thondur, Matterimetta, Varadaiahpalem Mandal, Tirupati"
+},
+"in0648": {
+"lat": 31.4813,
+"lon": 76.1903,
+"geo_src": "OpenStreetMap: Indian Institute of Information Technology, Una, NH503A, Una, Himachal Pradesh, 177209, India"
+},
+"in0665": {
+"lat": 22.9755,
+"lon": 88.5297,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Kalyani, Kalyani Road, Greater Kolkata, Kalyani, Nadia, West Bengal, 741245, In"
+},
+"in0675": {
+"lat": 32.5647,
+"lon": 75.0361,
+"geo_src": "OpenStreetMap: All India Institute of Medical Sciences, Jammu, NH44, Vijaypur, Samba, Samba district, Jammu and Kashmir, 184120, India"
+},
+"in0680": {
+"lat": 34.1244,
+"lon": 74.8416,
+"geo_src": "OpenStreetMap: National Institute of Technology, Srinagar, Dargah Road, Hafiz Bagh, Mallabagh, سرينغر, Srinagar, Jammu and Kashmir, 190"
+},
+"in0689": {
+"lat": 16.8332,
+"lon": 81.53,
+"geo_src": "OpenStreetMap: National Institute of Technology Andhra Pradesh, MDR0153, Tadepalligudem Urban, Karri Satyavathi Nagar, Tadepallegudem, "
+},
+"in0690": {
+"lat": 27.0418,
+"lon": 93.464,
+"geo_src": "OpenStreetMap: National Institute of Technology, Arunachal Pradesh, Jote, Sangdupota Basar Nello Circle, Papum Pare, Arunachal Pradesh,"
+},
+"in0691": {
+"lat": 11.3216,
+"lon": 75.9342,
+"geo_src": "OpenStreetMap: National Institute of Technology Calicut, Kattangal-Koduvally Road, Kallanthod, Kattangal, Kozhikode, Kerala, 673601, In"
+},
+"in0694": {
+"lat": 15.1678,
+"lon": 74.0146,
+"geo_src": "OpenStreetMap: National Institute of Technology Goa, NH66, Cuncolim, Salcete, South Goa, Goa, 403703, India"
+},
+"in0697": {
+"lat": 13.0112,
+"lon": 74.7961,
+"geo_src": "OpenStreetMap: National Institute of Technology, Karnataka, NH66, Surathkal, Mangaluru taluk, Dakshina Kannada, Karnataka, 575014, Indi"
+},
+"in0699": {
+"lat": 24.8315,
+"lon": 93.9126,
+"geo_src": "OpenStreetMap: National Institute of Technology, Manipur, Thangmeiband Watham Leirak, Lamphelpat, Imphal, Lamphelpat, Imphal West, Mani"
+},
+"in0700": {
+"lat": 25.5737,
+"lon": 91.8942,
+"geo_src": "OpenStreetMap: National Institute Of Technology Meghalaya, Gordon Road, Laitumkhrah, Shillong, East Khasi Hills, Meghalaya, 793003, Ind"
+},
+"in0701": {
+"lat": 23.7539,
+"lon": 92.741,
+"geo_src": "OpenStreetMap: National Institute of Electronics & Information Technology(NIELIT), NH6, Aizawl, Tlangnuam, Aizawl, Mizoram, 796017, Ind"
+},
+"in0704": {
+"lat": 10.9902,
+"lon": 79.8444,
+"geo_src": "OpenStreetMap: National Institute of Technology Puducherry , karaikal, East Coast Road, Nehru Nagar, Karaikal Taluk, Karaikal, Puducher"
+},
+"in0708": {
+"lat": 16.4986,
+"lon": 80.4937,
+"geo_src": "OpenStreetMap: National Institute of Design, Andhra Pradesh, N11, Ainavolu, Amaravati, Andhra Pradesh Capital Region Development Author"
+},
+"in0722": {
+"lat": 28.6288,
+"lon": 77.2459,
+"geo_src": "OpenStreetMap: School of Planning and Architecture, 4, Indraprastha Marg, Indraprastha Estate, Central, Delhi, South East Delhi, Delhi,"
+},
+"in0724": {
+"lat": 12.9375,
+"lon": 77.5941,
+"geo_src": "OpenStreetMap: National Institute of Mental Health and NeuroSciences, 8th Main Road, Canara Bank Colony, Jayanagar East, BHEL Ward, Ben"
+},
+"in0725": {
+"lat": 30.7644,
+"lon": 76.7763,
+"geo_src": "OpenStreetMap: Postgraduate Institute of Medical Education and Research (PGIMER), Madhya Marg, Ward 2, Chandigarh, 160012, India"
+},
+"in0728": {
+"lat": 22.5549,
+"lon": 88.3511,
+"geo_src": "OpenStreetMap: Old Building of the Asiatic Society, Park Street, Dharmatala, Kolkata, Greater Kolkata, Kolkata, West Bengal, 700016, In"
+},
+"in0729": {
+"lat": 22.5551,
+"lon": 88.3058,
+"geo_src": "OpenStreetMap: Indian Institute of Engineering Science and Technology, Shibpur, Hamilton Avenue, Shibpur, Haora, Greater Kolkata, Howra"
+},
+"in0731": {
+"lat": 12.9886,
+"lon": 80.2624,
+"geo_src": "OpenStreetMap: Kalakshetra Foundation, Anna Street, Sriram Nagar, Ward 181, Zone 13 Adyar, Chennai, Chennai Metropolitan Area, Velacher"
+},
+"in0732": {
+"lat": 22.6478,
+"lon": 88.3766,
+"geo_src": "OpenStreetMap: Indian Statistical Institute Kolkata, 203, Barrackpore Trunk Road, Dunlop, Kolkata, Greater Kolkata, Barrackpur - II, Ko"
+},
+"in0736": {
+"lat": 12.9805,
+"lon": 79.9585,
+"geo_src": "OpenStreetMap: Rajiv Gandhi National Institute of Youth Development, NH48, Sriperumbudur NH4 Toll Plaza, Pennalur, Chennai Metropolitan"
+},
+"in0737": {
+"lat": 28.4048,
+"lon": 77.2539,
+"geo_src": "OpenStreetMap: Regional Centre for Biotechnology, Faridabad-Gurgaon Road, Badkhal, Faridabad, Haryana, 121001, India"
+},
+"in0740": {
+"lat": 17.8306,
+"lon": 83.0855,
+"geo_src": "OpenStreetMap: Indian Institute of Petroleum and Energy, Vangali, Sabbavaram Mandal, Anakapalli District, Andhra Pradesh, 531035, India"
+},
+"in0746": {
+"lat": 25.6193,
+"lon": 85.1626,
+"geo_src": "OpenStreetMap: Khuda Bakhsh Oriental Public Library, Ashok Raj Path, Rajendra Nagar, Danapur, Patna, Patna Rural, Patna, Bihar, 800004,"
+},
+"in0748": {
+"lat": 22.5549,
+"lon": 88.3511,
+"geo_src": "OpenStreetMap: Old Building of the Asiatic Society, Park Street, Dharmatala, Kolkata, Greater Kolkata, Kolkata, West Bengal, 700016, In"
+},
+"in0752": {
+"lat": 8.5064,
+"lon": 76.9523,
+"geo_src": "OpenStreetMap: State Central Library, LMS-Palayam MAHATHMAGANDHI ROAD, Palayam, Thiruvananthapuram, Kerala, 695033, India"
+},
+"in0753": {
+"lat": 15.4219,
+"lon": 73.9784,
+"geo_src": "OpenStreetMap: Central Library, Workshop Road, Mardol, Veling, Ponda, South Goa, Goa, 403404, India"
+},
+"in0333": {
+"lat": 23.8903,
+"lon": 91.5825,
+"geo_src": "State-level position only (Tripura)",
+"approx": true,
+"state_only": true
+},
+"in0371": {
+"lat": 11.0829,
+"lon": 78.5704,
+"geo_src": "State-level position only (Tamil Nadu)",
+"approx": true,
+"state_only": true
+},
+"in0443": {
+"lat": 14.2352,
+"lon": 76.1602,
+"geo_src": "State-level position only (Karnataka)",
+"approx": true,
+"state_only": true
+},
+"in0475": {
+"lat": 32.7625,
+"lon": 74.7884,
+"geo_src": "Town \"Jammu\" (GeoNames postal codes)",
+"approx": true
+},
+"in0478": {
+"lat": 22.3762,
+"lon": 72.6893,
+"geo_src": "State-level position only (Gujarat)",
+"approx": true,
+"state_only": true
+},
+"in0489": {
+"lat": 19.2042,
+"lon": 75.067,
+"geo_src": "State-level position only (Maharashtra)",
+"approx": true,
+"state_only": true
+},
+"in0521": {
+"lat": 23.141,
+"lon": 88.0766,
+"geo_src": "State-level position only (West Bengal)",
+"approx": true,
+"state_only": true
+},
+"in0529": {
+"lat": 23.141,
+"lon": 88.0766,
+"geo_src": "State-level position only (West Bengal)",
+"approx": true,
+"state_only": true
+},
+"in0590": {
+"lat": 23.8293,
+"lon": 86.4719,
+"geo_src": "Town \"Dhanbad\" (GeoNames postal codes)",
+"approx": true
+},
+"in0618": {
+"lat": 25.5675,
+"lon": 91.8645,
+"geo_src": "Town \"Shillong\" (GeoNames postal codes)",
+"approx": true
+},
+"in0623": {
+"lat": 18.9808,
+"lon": 72.8338,
+"geo_src": "Town \"Mumbai\" (GeoNames postal codes)",
+"approx": true
+},
+"in0639": {
+"lat": 24.6816,
+"lon": 93.9142,
+"geo_src": "State-level position only (Manipur)",
+"approx": true,
+"state_only": true
+},
+"in0644": {
+"lat": 29.0617,
+"lon": 76.9115,
+"geo_src": "Town \"Sonipat\" (GeoNames postal codes)",
+"approx": true
+},
+"in0678": {
+"lat": 27.2385,
+"lon": 88.4887,
+"geo_src": "State-level position only (Sikkim)",
+"approx": true,
+"state_only": true
+},
+"in0682": {
+"lat": 29.9989,
+"lon": 79.1812,
+"geo_src": "State-level position only (Uttarakhand)",
+"approx": true,
+"state_only": true
+},
+"in0702": {
+"lat": 25.9568,
+"lon": 94.4896,
+"geo_src": "State-level position only (Nagaland)",
+"approx": true,
+"state_only": true
+},
+"in0709": {
+"lat": 26.3764,
+"lon": 92.7592,
+"geo_src": "State-level position only (Assam)",
+"approx": true,
+"state_only": true
+},
+"in0710": {
+"lat": 29.2151,
+"lon": 76.611,
+"geo_src": "State-level position only (Haryana)",
+"approx": true,
+"state_only": true
+},
+"in0711": {
+"lat": 23.5797,
+"lon": 78.3695,
+"geo_src": "State-level position only (Madhya Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0712": {
+"lat": 29.0617,
+"lon": 76.9115,
+"geo_src": "Town \"Sonipat\" (GeoNames postal codes)",
+"approx": true
+},
+"in0721": {
+"lat": 23.5797,
+"lon": 78.3695,
+"geo_src": "State-level position only (Madhya Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0723": {
+"lat": 16.0542,
+"lon": 80.0762,
+"geo_src": "State-level position only (Andhra Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0726": {
+"lat": 10.245,
+"lon": 76.4257,
+"geo_src": "State-level position only (Kerala)",
+"approx": true,
+"state_only": true
+},
+"in0727": {
+"lat": 11.8768,
+"lon": 79.7558,
+"geo_src": "State-level position only (Puducherry)",
+"approx": true,
+"state_only": true
+},
+"in0730": {
+"lat": 11.0829,
+"lon": 78.5704,
+"geo_src": "State-level position only (Tamil Nadu)",
+"approx": true,
+"state_only": true
+},
+"in0733": {
+"lat": 26.8212,
+"lon": 80.9069,
+"geo_src": "State-level position only (Uttar Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0734": {
+"lat": 26.8212,
+"lon": 80.9069,
+"geo_src": "State-level position only (Uttar Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0735": {
+"lat": 28.6396,
+"lon": 77.1616,
+"geo_src": "State-level position only (Delhi)",
+"approx": true,
+"state_only": true
+},
+"in0739": {
+"lat": 22.3762,
+"lon": 72.6893,
+"geo_src": "State-level position only (Gujarat)",
+"approx": true,
+"state_only": true
+},
+"in0741": {
+"lat": 23.141,
+"lon": 88.0766,
+"geo_src": "State-level position only (West Bengal)",
+"approx": true,
+"state_only": true
+},
+"in0743": {
+"lat": 23.141,
+"lon": 88.0766,
+"geo_src": "State-level position only (West Bengal)",
+"approx": true,
+"state_only": true
+},
+"in0744": {
+"lat": 26.8212,
+"lon": 80.9069,
+"geo_src": "State-level position only (Uttar Pradesh)",
+"approx": true,
+"state_only": true
+},
+"in0745": {
+"lat": 11.0829,
+"lon": 78.5704,
+"geo_src": "State-level position only (Tamil Nadu)",
+"approx": true,
+"state_only": true
+},
+"in0747": {
+"lat": 28.6396,
+"lon": 77.1616,
+"geo_src": "State-level position only (Delhi)",
+"approx": true,
+"state_only": true
+},
+"in0749": {
+"lat": 23.141,
+"lon": 88.0766,
+"geo_src": "State-level position only (West Bengal)",
+"approx": true,
+"state_only": true
+},
+"in0750": {
+"lat": 20.5905,
+"lon": 85.1008,
+"geo_src": "State-level position only (Odisha)",
+"approx": true,
+"state_only": true
+},
+"in0751": {
+"lat": 11.0829,
+"lon": 78.5704,
+"geo_src": "State-level position only (Tamil Nadu)",
+"approx": true,
+"state_only": true
+},
+"in0754": {
+"lat": 28.6396,
+"lon": 77.1616,
+"geo_src": "State-level position only (Delhi)",
+"approx": true,
+"state_only": true
+},
+"in0756": {
+"lat": 28.6396,
+"lon": 77.1616,
+"geo_src": "State-level position only (Delhi)",
+"approx": true,
+"state_only": true
+}
+}
